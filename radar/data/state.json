@@ -2,7 +2,7 @@
  "version": 1,
  "sources": {
   "world-bank-documents": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 100,
@@ -13,11 +13,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 290,
-   "last_ok": "2026-12-05"
+   "ms": 263,
+   "last_ok": "2026-12-06"
   },
   "reliefweb-mauritania-primary": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
@@ -28,11 +28,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 598,
-   "last_ok": "2026-12-05"
+   "ms": 278,
+   "last_ok": "2026-12-06"
   },
   "reliefweb-mauritania-any": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
@@ -43,11 +43,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 580,
-   "last_ok": "2026-12-05"
+   "ms": 232,
+   "last_ok": "2026-12-06"
   },
   "openalex-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 100,
@@ -58,26 +58,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 968,
-   "last_ok": "2026-12-05"
+   "ms": 325,
+   "last_ok": "2026-12-06"
   },
   "openalex-mauritanie": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
-   "raw": 91,
-   "kept": 91,
+   "raw": 90,
+   "kept": 90,
    "newest": "2026-12-03",
    "etag": "",
    "last_modified": "",
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 645,
-   "last_ok": "2026-12-05"
+   "ms": 265,
+   "last_ok": "2026-12-06"
   },
   "crossref-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 100,
@@ -88,41 +88,41 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 2674,
-   "last_ok": "2026-12-05"
+   "ms": 2519,
+   "last_ok": "2026-12-06"
   },
   "hdx-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 100,
    "kept": 100,
-   "newest": "2026-12-05",
+   "newest": "2026-12-06",
    "etag": "",
    "last_modified": "",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 995,
-   "last_ok": "2026-12-05"
+   "ms": 444,
+   "last_ok": "2026-12-06"
   },
   "amnesty-mauritania": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 12,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2023-11-29",
    "etag": "W/\"35463b195195af5e678a509a775ab93a\"",
    "last_modified": "Fri, 04 Dec 2026 17:00:34 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 873,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 508,
+   "last_ok": "2026-12-06"
   },
   "crisis-group": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -133,11 +133,11 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 439,
-   "last_ok": "2026-12-05"
+   "ms": 142,
+   "last_ok": "2026-12-06"
   },
   "afdb-news-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 20,
@@ -152,7 +152,7 @@
    "last_ok": "2026-09-26"
   },
   "ansade-publications-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -163,11 +163,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 717,
-   "last_ok": "2026-12-05"
+   "ms": 480,
+   "last_ok": "2026-12-06"
   },
   "mauritania-finance-ministry-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -178,11 +178,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 2451,
-   "last_ok": "2026-12-05"
+   "ms": 1180,
+   "last_ok": "2026-12-06"
   },
   "mauritania-economy-ministry-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
@@ -193,11 +193,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1702,
-   "last_ok": "2026-12-05"
+   "ms": 849,
+   "last_ok": "2026-12-06"
   },
   "nrgi-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -208,11 +208,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 801,
-   "last_ok": "2026-12-05"
+   "ms": 95,
+   "last_ok": "2026-12-06"
   },
   "wto-news-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -223,86 +223,86 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 212,
-   "last_ok": "2026-12-05"
+   "ms": 117,
+   "last_ok": "2026-12-06"
   },
   "uneca-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
    "kept": 0,
    "newest": "2026-06-23",
-   "etag": "\"1796476801\"",
-   "last_modified": "Sat, 05 Dec 2026 13:20:01 GMT",
+   "etag": "\"1796566170\"",
+   "last_modified": "Sun, 06 Dec 2026 14:09:30 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1303,
-   "last_ok": "2026-12-05"
+   "ms": 676,
+   "last_ok": "2026-12-06"
   },
   "un-mauritania-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
    "kept": 2,
    "newest": "2026-09-18",
-   "etag": "\"1796472043\"",
-   "last_modified": "Sat, 05 Dec 2026 12:00:43 GMT",
+   "etag": "\"1796568144\"",
+   "last_modified": "Sun, 06 Dec 2026 14:42:24 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 647,
-   "last_ok": "2026-12-05"
+   "ms": 113,
+   "last_ok": "2026-12-06"
   },
   "hrw-news-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
    "kept": 0,
    "newest": "2026-12-04",
-   "etag": "\"1796427990\"",
-   "last_modified": "Fri, 04 Dec 2026 23:46:30 GMT",
+   "etag": "\"1796490062\"",
+   "last_modified": "Sat, 05 Dec 2026 17:01:02 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 70,
-   "last_ok": "2026-12-05"
+   "ms": 77,
+   "last_ok": "2026-12-06"
   },
   "amnesty-research-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 12,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2026-12-04",
    "etag": "\"35463b195195af5e678a509a775ab93a\"",
    "last_modified": "Fri, 04 Dec 2026 17:00:34 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 201,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 124,
+   "last_ok": "2026-12-06"
   },
   "freedom-house-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 10,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2026-12-02",
    "etag": "W/\"1796415932\"",
    "last_modified": "Fri, 04 Dec 2026 20:25:32 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 232,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 44,
+   "last_ok": "2026-12-06"
   },
   "rsf-mauritania-rss-en": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 50,
@@ -313,11 +313,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 853,
-   "last_ok": "2026-12-05"
+   "ms": 624,
+   "last_ok": "2026-12-06"
   },
   "rsf-mauritania-rss-fr": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 50,
@@ -328,71 +328,71 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 825,
-   "last_ok": "2026-12-05"
+   "ms": 285,
+   "last_ok": "2026-12-06"
   },
   "anti-slavery-international-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 10,
-   "kept": 2,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
+   "kept": 0,
    "newest": "2026-11-25",
    "etag": "\"df5e018f320dba7e599abfe64ab1bd86\"",
    "last_modified": "Fri, 04 Dec 2026 20:54:34 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 338,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 65,
+   "last_ok": "2026-12-06"
   },
   "cpj-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 10,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2026-12-03",
    "etag": "W/\"2bd542e5c0bdd64d360af10bbd926d93\"",
    "last_modified": "Fri, 04 Dec 2026 19:25:33 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 67,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 124,
+   "last_ok": "2026-12-06"
   },
   "crisis-group-mauritania-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 7,
-   "kept": 4,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
+   "kept": 0,
    "newest": "2026-11-20",
    "etag": "W/\"1796391059\"",
    "last_modified": "Fri, 04 Dec 2026 13:30:59 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 158,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 96,
+   "last_ok": "2026-12-06"
   },
   "crisis-group-sahel-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 10,
-   "kept": 7,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
+   "kept": 0,
    "newest": "2026-11-20",
    "etag": "W/\"1796454993\"",
    "last_modified": "Sat, 05 Dec 2026 07:16:33 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 588,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 102,
+   "last_ok": "2026-12-06"
   },
   "crisis-group-africa-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -403,26 +403,26 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 156,
-   "last_ok": "2026-12-05"
+   "ms": 288,
+   "last_ok": "2026-12-06"
   },
   "gitoc-analysis-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 12,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2026-12-02",
    "etag": "W/\"514f02a7b25d78107c0178af9c9423ef\"",
    "last_modified": "Fri, 04 Dec 2026 15:03:20 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 714,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 412,
+   "last_ok": "2026-12-06"
   },
   "africa-center-spotlights-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 403,
    "raw": 10,
@@ -431,13 +431,13 @@
    "etag": "W/\"50da2130b3f6fe28a6aef849856c9d5e\"",
    "last_modified": "Fri, 09 Oct 2026 15:23:56 GMT",
    "error": "no usable response (fetch 403; fetch:browser-ua 403; curl 403)",
-   "failures": 54,
+   "failures": 55,
    "via": "fetch",
-   "ms": 2071,
+   "ms": 112,
    "last_ok": "2026-10-11"
   },
   "sipri-combined-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -448,26 +448,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 899,
-   "last_ok": "2026-12-05"
+   "ms": 554,
+   "last_ok": "2026-12-06"
   },
   "aljazeera-studies-ar-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 30,
    "kept": 1,
-   "newest": "2026-12-03",
+   "newest": "2026-12-02",
    "etag": "",
    "last_modified": "",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 136,
-   "last_ok": "2026-12-05"
+   "ms": 81,
+   "last_ok": "2026-12-06"
   },
   "eu-iss-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -478,11 +478,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1074,
-   "last_ok": "2026-12-05"
+   "ms": 615,
+   "last_ok": "2026-12-06"
   },
   "wathi-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -493,26 +493,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 2008,
-   "last_ok": "2026-12-05"
+   "ms": 1415,
+   "last_ok": "2026-12-06"
   },
   "jamestown-foundation-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 10,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2026-12-04",
    "etag": "\"cefe62c04dba911e43fc2b5d96c89740\"",
    "last_modified": "Fri, 04 Dec 2026 22:44:57 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 720,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 129,
+   "last_ok": "2026-12-06"
   },
   "iep-vision-of-humanity-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -523,11 +523,11 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 135,
-   "last_ok": "2026-12-05"
+   "ms": 81,
+   "last_ok": "2026-12-06"
   },
   "ipss-addis-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -538,41 +538,41 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 566,
-   "last_ok": "2026-12-05"
+   "ms": 406,
+   "last_ok": "2026-12-06"
   },
   "ids-sussex-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 10,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2026-12-04",
    "etag": "\"e2693bad01e90cb8cd25b3fcd2c0c49d\"",
    "last_modified": "Fri, 04 Dec 2026 14:56:56 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 357,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 110,
+   "last_ok": "2026-12-06"
   },
   "rand-new-publications-atom": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 20,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2026-12-04",
    "etag": "W/\"5543-661d36630c214\"",
    "last_modified": "Fri, 04 Dec 2026 18:54:00 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 228,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 49,
+   "last_ok": "2026-12-06"
   },
   "courdescomptes-mr-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -583,11 +583,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 260,
-   "last_ok": "2026-12-05"
+   "ms": 553,
+   "last_ok": "2026-12-06"
   },
   "ami-ar-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 404,
    "raw": 10,
@@ -596,13 +596,13 @@
    "etag": "",
    "last_modified": "Fri, 20 Nov 2026 13:56:55 GMT",
    "error": "no usable response (fetch:browser-ua 404)",
-   "failures": 14,
+   "failures": 15,
    "via": "fetch:browser-ua",
-   "ms": 3843,
+   "ms": 1704,
    "last_ok": "2026-11-20"
   },
   "ami-fr-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 404,
    "raw": 10,
@@ -611,13 +611,13 @@
    "etag": "",
    "last_modified": "Fri, 20 Nov 2026 13:49:41 GMT",
    "error": "no usable response (fetch:browser-ua 404)",
-   "failures": 14,
+   "failures": 15,
    "via": "fetch:browser-ua",
-   "ms": 2493,
+   "ms": 882,
    "last_ok": "2026-11-20"
   },
   "aprm-au-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -628,26 +628,26 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 981,
-   "last_ok": "2026-12-05"
+   "ms": 195,
+   "last_ok": "2026-12-06"
   },
   "ecowas-mauritania-search-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 20,
-   "kept": 4,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
+   "kept": 0,
    "newest": "2026-11-02",
    "etag": "W/\"a7436f1409ae2c9abcfc334fdae7549d\"",
    "last_modified": "Fri, 04 Dec 2026 19:52:28 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 3361,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 1850,
+   "last_ok": "2026-12-06"
   },
   "escwa-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 8,
@@ -662,22 +662,22 @@
    "last_ok": "2026-09-26"
   },
   "arab-barometer-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 15,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
    "kept": 0,
    "newest": "2026-11-23",
    "etag": "\"1c7b6d966fd8a4b2dc6f74b62f2b6dba\"",
    "last_modified": "Fri, 04 Dec 2026 21:03:10 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 712,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 506,
+   "last_ok": "2026-12-06"
   },
   "ira-mauritanie-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -688,11 +688,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1151,
-   "last_ok": "2026-12-05"
+   "ms": 623,
+   "last_ok": "2026-12-06"
   },
   "saharamedias-report-search-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 403,
    "raw": 10,
@@ -701,88 +701,88 @@
    "etag": "\"a04fc6e2cc31c49f1db632308723ad9e-gzip\"",
    "last_modified": "Thu, 03 Dec 2026 19:07:46 GMT",
    "error": "no usable response (fetch 403; fetch:browser-ua 403; curl 403)",
-   "failures": 1,
+   "failures": 2,
    "via": "fetch",
-   "ms": 217,
+   "ms": 82,
    "last_ok": "2026-12-04"
   },
   "alakhbar-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 15,
    "kept": 0,
-   "newest": "2026-12-05",
-   "etag": "W/\"1f65d-zUoGQ7RM2xas6Vh7oZM9x70EQbU\"",
+   "newest": "2026-12-06",
+   "etag": "W/\"3c12c-0lwrvYAD3jbnrvAShWSgnpqCHPQ\"",
    "last_modified": "",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 340,
-   "last_ok": "2026-12-05"
+   "ms": 204,
+   "last_ok": "2026-12-06"
   },
   "lecalame-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 10,
-   "kept": 2,
-   "newest": "2026-12-04",
-   "etag": "\"1796479076-1\"",
-   "last_modified": "Sat, 05 Dec 2026 13:57:56 GMT",
-   "error": "",
-   "failures": 0,
-   "via": "fetch",
-   "ms": 361,
-   "last_ok": "2026-12-05"
-  },
-  "taqadoumy-ar-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
    "kept": 1,
    "newest": "2026-12-05",
-   "etag": "W/\"9dea6bec64f0254172afbb953f86eeed\"",
-   "last_modified": "Sat, 05 Dec 2026 14:12:37 GMT",
+   "etag": "\"1796558819-1\"",
+   "last_modified": "Sun, 06 Dec 2026 12:06:59 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 2297,
-   "last_ok": "2026-12-05"
+   "ms": 356,
+   "last_ok": "2026-12-06"
   },
-  "alwiam-rss": {
-   "last_run": "2026-12-05",
+  "taqadoumy-ar-rss": {
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
    "kept": 0,
-   "newest": "2026-12-05",
-   "etag": "\"1796481812-1\"",
-   "last_modified": "Sat, 05 Dec 2026 14:43:32 GMT",
+   "newest": "2026-12-06",
+   "etag": "W/\"72c68af7346609d575b9211b7e1d89e8\"",
+   "last_modified": "Sun, 06 Dec 2026 09:45:41 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 335,
-   "last_ok": "2026-12-05"
+   "ms": 447,
+   "last_ok": "2026-12-06"
+  },
+  "alwiam-rss": {
+   "last_run": "2026-12-06",
+   "status": "ok",
+   "http": 200,
+   "raw": 10,
+   "kept": 0,
+   "newest": "2026-12-06",
+   "etag": "\"1796564603-1\"",
+   "last_modified": "Sun, 06 Dec 2026 13:43:23 GMT",
+   "error": "",
+   "failures": 0,
+   "via": "fetch",
+   "ms": 453,
+   "last_ok": "2026-12-06"
   },
   "mauriweb-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
    "kept": 1,
    "newest": "2026-11-06",
-   "etag": "\"1796480601-1\"",
-   "last_modified": "Sat, 05 Dec 2026 14:23:21 GMT",
+   "etag": "\"1796567135-1\"",
+   "last_modified": "Sun, 06 Dec 2026 14:25:35 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 393,
-   "last_ok": "2026-12-05"
+   "ms": 231,
+   "last_ok": "2026-12-06"
   },
   "frontex-news-releases-atom": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 20,
@@ -797,7 +797,7 @@
    "last_ok": "2026-09-26"
   },
   "caminando-fronteras-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 50,
@@ -808,11 +808,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 2676,
-   "last_ok": "2026-12-05"
+   "ms": 2365,
+   "last_ok": "2026-12-06"
   },
   "equality-now-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 200,
    "raw": 10,
@@ -821,13 +821,13 @@
    "etag": "\"bac87f50d64865c5cf3cc234452dfa53\"",
    "last_modified": "Wed, 04 Nov 2026 16:38:56 GMT",
    "error": "no usable response (fetch 200 text/html 121364 chars; fetch:browser-ua 200 text/html 121364 chars; curl 200 text/html 121364 chars)",
-   "failures": 29,
+   "failures": 30,
    "via": "fetch",
-   "ms": 2408,
+   "ms": 1278,
    "last_ok": "2026-11-05"
   },
   "world-bank-documents-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 100,
@@ -838,11 +838,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 375,
-   "last_ok": "2026-12-05"
+   "ms": 292,
+   "last_ok": "2026-12-06"
   },
   "world-bank-projects-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 50,
@@ -853,11 +853,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 207,
-   "last_ok": "2026-12-05"
+   "ms": 115,
+   "last_ok": "2026-12-06"
   },
   "bcm-news-jsonapi": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 403,
    "raw": 30,
@@ -866,13 +866,13 @@
    "etag": "\"1795623699\"",
    "last_modified": "Wed, 25 Nov 2026 16:21:39 GMT",
    "error": "no usable response (fetch 403; fetch:browser-ua 403; curl 403)",
-   "failures": 9,
+   "failures": 10,
    "via": "fetch",
-   "ms": 155,
+   "ms": 342,
    "last_ok": "2026-11-25"
   },
   "bcm-documents-jsonapi": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 403,
    "raw": 0,
@@ -881,13 +881,13 @@
    "etag": "\"1795452198\"",
    "last_modified": "Mon, 23 Nov 2026 16:43:18 GMT",
    "error": "no usable response (fetch 403; fetch:browser-ua 403; curl 403)",
-   "failures": 9,
+   "failures": 10,
    "via": "fetch",
-   "ms": 116,
+   "ms": 276,
    "last_ok": "2026-11-25"
   },
   "ansade-publications-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 50,
@@ -898,11 +898,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 920,
-   "last_ok": "2026-12-05"
+   "ms": 399,
+   "last_ok": "2026-12-06"
   },
   "openalex-mauritania-works": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 28,
@@ -913,11 +913,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 371,
-   "last_ok": "2026-12-05"
+   "ms": 122,
+   "last_ok": "2026-12-06"
   },
   "imf-elibrary-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 405,
    "raw": 50,
@@ -932,7 +932,7 @@
    "last_ok": "2026-09-26"
   },
   "afdb-mauritania-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 18,
@@ -947,7 +947,7 @@
    "last_ok": "2026-09-26"
   },
   "afdb-mauritania-project-documents": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 18,
@@ -962,7 +962,7 @@
    "last_ok": "2026-09-26"
   },
   "eiti-mauritania-country-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 0,
@@ -977,22 +977,22 @@
    "last_ok": "2026-09-26"
   },
   "isdb-mauritania-country-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 4,
    "kept": 0,
    "newest": "2024-04-29",
-   "etag": "\"1796482207\"",
-   "last_modified": "Sat, 05 Dec 2026 14:50:07 GMT",
+   "etag": "\"1796568548\"",
+   "last_modified": "Sun, 06 Dec 2026 14:49:08 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1403,
-   "last_ok": "2026-12-05"
+   "ms": 836,
+   "last_ok": "2026-12-06"
   },
   "afd-mauritanie-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 19,
@@ -1003,26 +1003,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1220,
-   "last_ok": "2026-12-05"
+   "ms": 450,
+   "last_ok": "2026-12-06"
   },
   "imf-press-apo-newsroom": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
    "kept": 0,
    "newest": "2026-11-26",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:07 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:08 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1680,
-   "last_ok": "2026-12-05"
+   "ms": 1289,
+   "last_ok": "2026-12-06"
   },
   "coface-mauritania-country-risk": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
@@ -1033,11 +1033,11 @@
    "error": "",
    "failures": 0,
    "via": "curl",
-   "ms": 927,
-   "last_ok": "2026-12-05"
+   "ms": 48,
+   "last_ok": "2026-12-06"
   },
   "reliefweb-mauritania-updates": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
@@ -1048,11 +1048,11 @@
    "error": "",
    "failures": 0,
    "via": "curl",
-   "ms": 743,
-   "last_ok": "2026-12-05"
+   "ms": 310,
+   "last_ok": "2026-12-06"
   },
   "unhcr-odp-mauritania-documents": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -1063,26 +1063,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 1044,
-   "last_ok": "2026-12-05"
+   "ms": 572,
+   "last_ok": "2026-12-06"
   },
   "who-afro-mauritania-publications": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
+   "last_run": "2026-12-06",
+   "status": "error",
+   "http": 500,
    "raw": 5,
    "kept": 2,
    "newest": "2026-07-21",
    "etag": "\"1796482208\"",
    "last_modified": "Sat, 05 Dec 2026 14:50:08 GMT",
-   "error": "",
-   "failures": 0,
+   "error": "no usable response (fetch 500; fetch:browser-ua 500; curl 500)",
+   "failures": 1,
    "via": "fetch",
-   "ms": 1277,
+   "ms": 10739,
    "last_ok": "2026-12-05"
   },
   "fao-giews-country-brief-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 0,
@@ -1093,11 +1093,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 313,
-   "last_ok": "2026-12-05"
+   "ms": 222,
+   "last_ok": "2026-12-06"
   },
   "iom-dtm-mauritania-reports": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 0,
@@ -1112,7 +1112,7 @@
    "last_ok": "2026-09-26"
   },
   "ohchr-treaty-bodies-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 324,
@@ -1123,56 +1123,56 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 5049,
-   "last_ok": "2026-12-05"
+   "ms": 3107,
+   "last_ok": "2026-12-06"
   },
   "unsdg-mauritania-key-documents": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 13,
    "kept": 1,
    "newest": "2026-03-31",
-   "etag": "W/\"1796482209\"",
-   "last_modified": "Sat, 05 Dec 2026 14:50:09 GMT",
+   "etag": "W/\"1796568550\"",
+   "last_modified": "Sun, 06 Dec 2026 14:49:10 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 1404,
-   "last_ok": "2026-12-05"
+   "ms": 2828,
+   "last_ok": "2026-12-06"
   },
   "unfpa-mauritania-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 9,
    "kept": 9,
    "newest": null,
-   "etag": "W/\"1796460838\"",
-   "last_modified": "Sat, 05 Dec 2026 08:53:58 GMT",
+   "etag": "W/\"1796568549\"",
+   "last_modified": "Sun, 06 Dec 2026 14:49:09 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 313,
-   "last_ok": "2026-12-05"
+   "ms": 2512,
+   "last_ok": "2026-12-06"
   },
   "unicef-mauritania-research-reports": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 14,
    "kept": 13,
    "newest": "2020-03-13",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:09 GMT",
+   "last_modified": "Sun, 06 Dec 2026 10:19:11 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 3604,
-   "last_ok": "2026-12-05"
+   "ms": 56,
+   "last_ok": "2026-12-06"
   },
   "un-women-publications-search": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 20,
@@ -1187,22 +1187,22 @@
    "last_ok": "2026-09-26"
   },
   "ilo-mauritania-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
    "kept": 1,
    "newest": "2026-09-30",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:09 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:12 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1325,
-   "last_ok": "2026-12-05"
+   "ms": 1209,
+   "last_ok": "2026-12-06"
   },
   "iom-publications-search": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 0,
@@ -1217,22 +1217,22 @@
    "last_ok": "2026-09-26"
   },
   "fews-net-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 4,
    "kept": 0,
    "newest": "2024-10-01",
-   "etag": "\"1796445123-gzip\"",
-   "last_modified": "Sat, 05 Dec 2026 04:32:03 GMT",
+   "etag": "\"1796531564-gzip\"",
+   "last_modified": "Sun, 06 Dec 2026 04:32:44 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 477,
-   "last_ok": "2026-12-05"
+   "ms": 97,
+   "last_ok": "2026-12-06"
   },
   "acaps-mauritania-crisis": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 6,
@@ -1243,11 +1243,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1311,
-   "last_ok": "2026-12-05"
+   "ms": 829,
+   "last_ok": "2026-12-06"
   },
   "fao-giews-mauritania-country-brief": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 0,
@@ -1258,11 +1258,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 375,
-   "last_ok": "2026-12-05"
+   "ms": 207,
+   "last_ok": "2026-12-06"
   },
   "wfp-mauritania-country-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 6,
@@ -1273,11 +1273,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 819,
-   "last_ok": "2026-12-05"
+   "ms": 55,
+   "last_ok": "2026-12-06"
   },
   "africa-cdc-epidemic-intelligence": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 0,
    "raw": 18,
@@ -1292,7 +1292,7 @@
    "last_ok": "2026-09-26"
   },
   "eu-mauritania-sfpa-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 7,
@@ -1303,26 +1303,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1392,
-   "last_ok": "2026-12-05"
+   "ms": 1929,
+   "last_ok": "2026-12-06"
   },
   "global-hunger-index-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 0,
    "kept": 0,
    "newest": "2025-10-09",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:12 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:13 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 852,
-   "last_ok": "2026-12-05"
+   "ms": 423,
+   "last_ok": "2026-12-06"
   },
   "nd-gain-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 0,
    "raw": 1,
@@ -1337,7 +1337,7 @@
    "last_ok": "2026-09-26"
   },
   "fsin-global-report-food-crises": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 16,
@@ -1348,41 +1348,41 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 1135,
-   "last_ok": "2026-12-05"
+   "ms": 703,
+   "last_ok": "2026-12-06"
   },
   "fewsnet-mauritania-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
    "kept": 1,
    "newest": "2026-07-23",
-   "etag": "\"1796445197-gzip\"",
-   "last_modified": "Sat, 05 Dec 2026 04:33:17 GMT",
+   "etag": "\"1796531597-gzip\"",
+   "last_modified": "Sun, 06 Dec 2026 04:33:17 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 301,
-   "last_ok": "2026-12-05"
+   "ms": 50,
+   "last_ok": "2026-12-06"
   },
   "agrhymet-cilss-rss": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 10,
-   "kept": 3,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
+   "kept": 0,
    "newest": "2026-12-05",
    "etag": "W/\"9c2680466ca6fdc179cf724ef54f21c1\"",
    "last_modified": "Sat, 05 Dec 2026 08:31:17 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 1385,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 592,
+   "last_ok": "2026-12-06"
   },
   "irena-publications-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 9,
@@ -1397,7 +1397,7 @@
    "last_ok": "2026-09-26"
   },
   "kosmos-energy-news-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -1408,26 +1408,26 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 394,
-   "last_ok": "2026-12-05"
+   "ms": 377,
+   "last_ok": "2026-12-06"
   },
   "mauritania-environment-ministry-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 3,
    "kept": 1,
    "newest": "2026-08-12",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:14 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:14 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 938,
-   "last_ok": "2026-12-05"
+   "ms": 755,
+   "last_ok": "2026-12-06"
   },
   "world-weather-attribution-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -1438,11 +1438,11 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 1133,
-   "last_ok": "2026-12-05"
+   "ms": 1688,
+   "last_ok": "2026-12-06"
   },
   "who-iris-mauritania-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 50,
@@ -1453,11 +1453,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1108,
-   "last_ok": "2026-12-05"
+   "ms": 478,
+   "last_ok": "2026-12-06"
   },
   "who-publications-mauritania-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 4,
@@ -1468,11 +1468,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 602,
-   "last_ok": "2026-12-05"
+   "ms": 528,
+   "last_ok": "2026-12-06"
   },
   "who-disease-outbreak-news-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 50,
@@ -1483,11 +1483,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 643,
-   "last_ok": "2026-12-05"
+   "ms": 434,
+   "last_ok": "2026-12-06"
   },
   "fao-knowledge-repository-mauritania-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 100,
@@ -1498,41 +1498,41 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 3024,
-   "last_ok": "2026-12-05"
+   "ms": 2822,
+   "last_ok": "2026-12-06"
   },
   "gcf-projects-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 24,
    "kept": 6,
    "newest": "2026-07-23",
-   "etag": "W/\"1796482215\"",
-   "last_modified": "Sat, 05 Dec 2026 14:50:15 GMT",
+   "etag": "W/\"1796568555\"",
+   "last_modified": "Sun, 06 Dec 2026 14:49:15 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 4046,
-   "last_ok": "2026-12-05"
+   "ms": 4184,
+   "last_ok": "2026-12-06"
   },
   "sea-around-us-mauritania-eez-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 2,
    "kept": 0,
    "newest": "2021-03-31",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:40:14 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:39:14 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 387,
-   "last_ok": "2026-12-05"
+   "ms": 513,
+   "last_ok": "2026-12-06"
   },
   "ansade-press-releases-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 8,
@@ -1543,11 +1543,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 832,
-   "last_ok": "2026-12-05"
+   "ms": 547,
+   "last_ok": "2026-12-06"
   },
   "bcm-revue-economique-jsonapi": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 403,
    "raw": 1,
@@ -1556,13 +1556,13 @@
    "etag": "\"1795623712\"",
    "last_modified": "Wed, 25 Nov 2026 16:21:52 GMT",
    "error": "no usable response (fetch 403; fetch:browser-ua 403; curl 403)",
-   "failures": 9,
+   "failures": 10,
    "via": "fetch",
-   "ms": 123,
+   "ms": 100,
    "last_ok": "2026-11-25"
   },
   "cndh-mr-content-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 12,
@@ -1573,11 +1573,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 942,
-   "last_ok": "2026-12-05"
+   "ms": 381,
+   "last_ok": "2026-12-06"
   },
   "ami-ar-wp-search-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 404,
    "raw": 20,
@@ -1586,13 +1586,13 @@
    "etag": "",
    "last_modified": "",
    "error": "no usable response (fetch:browser-ua 404)",
-   "failures": 14,
+   "failures": 15,
    "via": "fetch:browser-ua",
-   "ms": 2832,
+   "ms": 2517,
    "last_ok": "2026-11-20"
   },
   "arab-barometer-mauritania-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 16,
@@ -1603,11 +1603,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 724,
-   "last_ok": "2026-12-05"
+   "ms": 666,
+   "last_ok": "2026-12-06"
   },
   "repec-oecd-west-african-papers": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 4,
@@ -1618,41 +1618,41 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 506,
-   "last_ok": "2026-12-05"
+   "ms": 14,
+   "last_ok": "2026-12-06"
   },
   "hal-api-mauritanie": {
-   "last_run": "2026-12-05",
-   "status": "error",
-   "http": 0,
+   "last_run": "2026-12-06",
+   "status": "ok",
+   "http": 200,
    "raw": 28,
    "kept": 28,
    "newest": "2026-09-06",
    "etag": "",
    "last_modified": "",
-   "error": "no usable response (fetch fetch failed; fetch:browser-ua fetch failed; curl curl: curl: (28) Connection timed out after 40001 milliseconds)",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "via": "fetch",
-   "ms": 111859,
-   "last_ok": "2026-12-04"
+   "ms": 735,
+   "last_ok": "2026-12-06"
   },
   "doaj-api-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 49,
    "kept": 49,
-   "newest": "2026-12-05",
+   "newest": "2026-12-06",
    "etag": "",
    "last_modified": "",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 305,
-   "last_ok": "2026-12-05"
+   "ms": 484,
+   "last_ok": "2026-12-06"
   },
   "semantic-scholar-api-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 429,
    "raw": 50,
@@ -1661,13 +1661,13 @@
    "etag": "",
    "last_modified": "",
    "error": "no usable response (fetch 429; fetch:browser-ua 429; curl 429)",
-   "failures": 5,
+   "failures": 6,
    "via": "fetch",
-   "ms": 9498,
+   "ms": 9891,
    "last_ok": "2026-11-29"
   },
   "theses-fr-mauritanie": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 0,
    "raw": 50,
@@ -1682,7 +1682,7 @@
    "last_ok": "2026-09-26"
   },
   "nber-working-papers-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 5,
@@ -1693,26 +1693,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 267,
-   "last_ok": "2026-12-05"
+   "ms": 218,
+   "last_ok": "2026-12-06"
   },
   "core-api-mauritania": {
-   "last_run": "2026-12-05",
-   "status": "error",
-   "http": 429,
+   "last_run": "2026-12-06",
+   "status": "ok",
+   "http": 200,
    "raw": 50,
    "kept": 50,
-   "newest": "2026-11-20",
+   "newest": "2026-11-30",
    "etag": "",
    "last_modified": "",
-   "error": "no usable response (curl 429; fetch 429; fetch:browser-ua 429)",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "via": "curl",
-   "ms": 10343,
-   "last_ok": "2026-12-04"
+   "ms": 1111,
+   "last_ok": "2026-12-06"
   },
   "africa-youth-portal-saiia-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -1723,11 +1723,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 3480,
-   "last_ok": "2026-12-05"
+   "ms": 4002,
+   "last_ok": "2026-12-06"
   },
   "the-conversation-mauritanie-atom": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 25,
@@ -1738,11 +1738,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 749,
-   "last_ok": "2026-12-05"
+   "ms": 323,
+   "last_ok": "2026-12-06"
   },
   "frontex-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 115,
@@ -1757,7 +1757,7 @@
    "last_ok": "2026-09-26"
   },
   "frontex-migratory-map-monthly-detections": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 403,
    "raw": 1,
@@ -1772,7 +1772,7 @@
    "last_ok": "2026-09-26"
   },
   "mixed-migration-centre-mauritania-search": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 403,
    "raw": 8,
@@ -1781,13 +1781,13 @@
    "etag": "",
    "last_modified": "",
    "error": "no usable response (fetch 403; fetch:browser-ua 403; curl 403)",
-   "failures": 37,
+   "failures": 38,
    "via": "fetch",
-   "ms": 291,
+   "ms": 133,
    "last_ok": "2026-10-28"
   },
   "who-iris-mauritania-subject": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 41,
@@ -1798,11 +1798,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 507,
-   "last_ok": "2026-12-05"
+   "ms": 217,
+   "last_ok": "2026-12-06"
   },
   "uneca-repository-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 0,
    "raw": 43,
@@ -1817,52 +1817,52 @@
    "last_ok": "2026-09-26"
   },
   "hrw-mauritania-country-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 14,
    "kept": 0,
    "newest": "2025-08-27",
-   "etag": "W/\"1796423415\"",
-   "last_modified": "Fri, 04 Dec 2026 22:30:15 GMT",
+   "etag": "W/\"1796517956\"",
+   "last_modified": "Sun, 06 Dec 2026 00:45:56 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 41,
-   "last_ok": "2026-12-05"
+   "ms": 43,
+   "last_ok": "2026-12-06"
   },
   "amnesty-mauritania-country-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 8,
    "kept": 0,
    "newest": "2020-12-10",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:24 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:20 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 317,
-   "last_ok": "2026-12-05"
+   "ms": 143,
+   "last_ok": "2026-12-06"
   },
   "freedom-house-fiw-mauritania": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 1,
-   "kept": 1,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
+   "kept": 0,
    "newest": "2026-01-01",
    "etag": "",
    "last_modified": "Fri, 04 Dec 2026 21:07:28 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 54,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 47,
+   "last_ok": "2026-12-06"
   },
   "civicus-monitor-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 6,
@@ -1873,26 +1873,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 949,
-   "last_ok": "2026-12-05"
+   "ms": 772,
+   "last_ok": "2026-12-06"
   },
   "transparency-international-mauritania": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 8,
-   "kept": 1,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
+   "kept": 0,
    "newest": "2025-02-11",
    "etag": "",
    "last_modified": "Sat, 05 Dec 2026 14:50:25 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 276,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 121,
+   "last_ok": "2026-12-06"
   },
   "walk-free-gsi-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 4,
@@ -1903,41 +1903,41 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 2651,
-   "last_ok": "2026-12-05"
+   "ms": 2808,
+   "last_ok": "2026-12-06"
   },
   "fidh-mauritania-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 8,
    "kept": 1,
    "newest": "2026-07-30",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:28 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:22 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 488,
-   "last_ok": "2026-12-05"
+   "ms": 568,
+   "last_ok": "2026-12-06"
   },
   "front-line-defenders-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 7,
    "kept": 0,
    "newest": "2025-11-21",
-   "etag": "W/\"1796482228\"",
-   "last_modified": "Sat, 05 Dec 2026 14:50:28 +0000",
+   "etag": "W/\"1796568562\"",
+   "last_modified": "Sun, 06 Dec 2026 14:49:22 +0000",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 815,
-   "last_ok": "2026-12-05"
+   "ms": 540,
+   "last_ok": "2026-12-06"
   },
   "us-state-hrr-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
@@ -1948,11 +1948,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 157,
-   "last_ok": "2026-12-05"
+   "ms": 39,
+   "last_ok": "2026-12-06"
   },
   "us-state-tip-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
@@ -1963,11 +1963,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 21,
-   "last_ok": "2026-12-05"
+   "ms": 11,
+   "last_ok": "2026-12-06"
   },
   "us-state-irf-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
@@ -1978,11 +1978,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 24,
-   "last_ok": "2026-12-05"
+   "ms": 9,
+   "last_ok": "2026-12-06"
   },
   "us-state-hrr-editions": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 9,
@@ -1993,11 +1993,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 615,
-   "last_ok": "2026-12-05"
+   "ms": 14,
+   "last_ok": "2026-12-06"
   },
   "us-state-tip-editions": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -2008,11 +2008,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 700,
-   "last_ok": "2026-12-05"
+   "ms": 16,
+   "last_ok": "2026-12-06"
   },
   "us-state-irf-editions": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 8,
@@ -2023,11 +2023,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 621,
-   "last_ok": "2026-12-05"
+   "ms": 13,
+   "last_ok": "2026-12-06"
   },
   "gpe-mauritania-country-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 202,
    "raw": 0,
@@ -2038,26 +2038,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 159,
-   "last_ok": "2026-12-05"
+   "ms": 86,
+   "last_ok": "2026-12-06"
   },
   "unesco-gem-report-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 37,
    "kept": 1,
    "newest": null,
-   "etag": "W/\"1796472991\"",
-   "last_modified": "Sat, 05 Dec 2026 12:16:31 GMT",
+   "etag": "W/\"1796565992\"",
+   "last_modified": "Sun, 06 Dec 2026 14:06:32 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1264,
-   "last_ok": "2026-12-05"
+   "ms": 511,
+   "last_ok": "2026-12-06"
   },
   "ep-thinktank-mauritania-search": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 202,
    "raw": 0,
@@ -2068,26 +2068,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 231,
-   "last_ok": "2026-12-05"
+   "ms": 17,
+   "last_ok": "2026-12-06"
   },
   "eeas-delegation-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 13,
    "kept": 0,
    "newest": null,
-   "etag": "\"1796461604-gzip\"",
-   "last_modified": "Sat, 05 Dec 2026 09:06:44 GMT",
+   "etag": "\"1796568563-gzip\"",
+   "last_modified": "Sun, 06 Dec 2026 14:49:23 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 566,
-   "last_ok": "2026-12-05"
+   "ms": 1301,
+   "last_ok": "2026-12-06"
   },
   "ec-intpa-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 2,
@@ -2098,26 +2098,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 467,
-   "last_ok": "2026-12-05"
+   "ms": 207,
+   "last_ok": "2026-12-06"
   },
   "ilo-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 6,
    "kept": 1,
    "newest": "2026-09-30",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 12:15:36 GMT",
+   "last_modified": "Sun, 06 Dec 2026 12:02:07 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 383,
-   "last_ok": "2026-12-05"
+   "ms": 205,
+   "last_ok": "2026-12-06"
   },
   "giwps-wps-index": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 4,
@@ -2128,11 +2128,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 368,
-   "last_ok": "2026-12-05"
+   "ms": 63,
+   "last_ok": "2026-12-06"
   },
   "dhs-program-mauritania-publications-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 7,
@@ -2143,11 +2143,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 385,
-   "last_ok": "2026-12-05"
+   "ms": 77,
+   "last_ok": "2026-12-06"
   },
   "ep-thinktank-rss": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "skipped",
    "http": 202,
    "raw": 25,
@@ -2162,7 +2162,7 @@
    "last_ok": "2026-09-26"
   },
   "us-dol-child-labor-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
@@ -2173,11 +2173,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 2757,
-   "last_ok": "2026-12-05"
+   "ms": 68,
+   "last_ok": "2026-12-06"
   },
   "bti-mauritania-country-report": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
@@ -2188,26 +2188,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 2631,
-   "last_ok": "2026-12-05"
+   "ms": 1220,
+   "last_ok": "2026-12-06"
   },
   "mo-ibrahim-foundation-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 12,
    "kept": 0,
    "newest": "2026-11-27",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 12:48:09 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:35:24 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 387,
-   "last_ok": "2026-12-05"
+   "ms": 139,
+   "last_ok": "2026-12-06"
   },
   "international-idea-democracy-tracker-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 4,
@@ -2218,11 +2218,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1794,
-   "last_ok": "2026-12-05"
+   "ms": 1296,
+   "last_ok": "2026-12-06"
   },
   "afrobarometer-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -2233,26 +2233,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1174,
-   "last_ok": "2026-12-05"
+   "ms": 753,
+   "last_ok": "2026-12-06"
   },
   "ecoi-net-mauritania": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
-   "raw": 6,
-   "kept": 6,
+   "last_run": "2026-12-06",
+   "status": "not-modified",
+   "http": 304,
+   "raw": 0,
+   "kept": 0,
    "newest": "2026-12-01",
    "etag": "5241a0fa47a560ecf300acef18cd9a08bcbf5c6b",
    "last_modified": "Sat, 26 Sep 2026 05:24:56 GMT",
    "error": "",
    "failures": 0,
-   "via": "fetch",
-   "ms": 878,
-   "last_ok": "2026-12-05"
+   "via": "http",
+   "ms": 705,
+   "last_ok": "2026-12-06"
   },
   "ocindex-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
@@ -2263,26 +2263,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 960,
-   "last_ok": "2026-12-05"
+   "ms": 591,
+   "last_ok": "2026-12-06"
   },
   "acled-mauritania-country-page": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 2,
    "kept": 1,
    "newest": "2026-10-29",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 05:06:22 GMT",
+   "last_modified": "Sun, 06 Dec 2026 03:57:24 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 297,
-   "last_ok": "2026-12-05"
+   "ms": 249,
+   "last_ok": "2026-12-06"
   },
   "iss-africa-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 12,
@@ -2293,11 +2293,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 408,
-   "last_ok": "2026-12-05"
+   "ms": 218,
+   "last_ok": "2026-12-06"
   },
   "iss-africa-iss-today": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 7,
@@ -2308,26 +2308,26 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 389,
-   "last_ok": "2026-12-05"
+   "ms": 162,
+   "last_ok": "2026-12-06"
   },
   "iss-african-futures-mauritania": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 1,
    "kept": 1,
    "newest": "2026-06-12",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:35 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:26 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 861,
-   "last_ok": "2026-12-05"
+   "ms": 667,
+   "last_ok": "2026-12-06"
   },
   "carnegie-search-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 17,
@@ -2338,11 +2338,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1068,
-   "last_ok": "2026-12-05"
+   "ms": 458,
+   "last_ok": "2026-12-06"
   },
   "ecfr-posts-search-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
@@ -2353,11 +2353,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1163,
-   "last_ok": "2026-12-05"
+   "ms": 911,
+   "last_ok": "2026-12-06"
   },
   "atlantic-council-search-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
@@ -2368,41 +2368,41 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 4827,
-   "last_ok": "2026-12-05"
+   "ms": 4444,
+   "last_ok": "2026-12-06"
   },
   "iris-france-search-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
    "kept": 2,
    "newest": "2026-09-15",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:38 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:29 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch:browser-ua",
-   "ms": 2807,
-   "last_ok": "2026-12-05"
+   "ms": 2311,
+   "last_ok": "2026-12-06"
   },
   "pomeps-search-api": {
-   "last_run": "2026-12-05",
-   "status": "ok",
-   "http": 200,
+   "last_run": "2026-12-06",
+   "status": "error",
+   "http": 202,
    "raw": 20,
    "kept": 6,
    "newest": "2026-05-11",
    "etag": "",
    "last_modified": "",
-   "error": "",
-   "failures": 0,
+   "error": "no usable response (fetch 202 text/html 315 chars; fetch:browser-ua 202 text/html 315 chars; curl 202 text/html 315 chars)",
+   "failures": 1,
    "via": "fetch",
-   "ms": 661,
+   "ms": 156,
    "last_ok": "2026-12-05"
   },
   "egmont-institute-posts-api": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 20,
@@ -2413,11 +2413,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1164,
-   "last_ok": "2026-12-05"
+   "ms": 521,
+   "last_ok": "2026-12-06"
   },
   "csis-africa-program": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "error",
    "http": 403,
    "raw": 7,
@@ -2426,28 +2426,28 @@
    "etag": "",
    "last_modified": "Wed, 18 Nov 2026 14:26:38 GMT",
    "error": "no usable response (fetch 403; fetch:browser-ua 403; curl 403)",
-   "failures": 16,
+   "failures": 17,
    "via": "fetch",
-   "ms": 117,
+   "ms": 61,
    "last_ok": "2026-11-18"
   },
   "brookings-africa-region": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 3,
    "kept": 0,
    "newest": "2026-12-01",
    "etag": "",
-   "last_modified": "Sat, 05 Dec 2026 14:50:38 GMT",
+   "last_modified": "Sun, 06 Dec 2026 14:49:07 GMT",
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 184,
-   "last_ok": "2026-12-05"
+   "ms": 58,
+   "last_ok": "2026-12-06"
   },
   "small-arms-survey-resources": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "not-modified",
    "http": 304,
    "raw": 0,
@@ -2458,11 +2458,11 @@
    "error": "",
    "failures": 0,
    "via": "http",
-   "ms": 579,
-   "last_ok": "2026-12-05"
+   "ms": 365,
+   "last_ok": "2026-12-06"
   },
   "timbuktu-institute-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 78,
@@ -2473,11 +2473,11 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1290,
-   "last_ok": "2026-12-05"
+   "ms": 1049,
+   "last_ok": "2026-12-06"
   },
   "kas-sahel-publications": {
-   "last_run": "2026-12-05",
+   "last_run": "2026-12-06",
    "status": "ok",
    "http": 200,
    "raw": 10,
@@ -2488,8 +2488,8 @@
    "error": "",
    "failures": 0,
    "via": "fetch",
-   "ms": 1844,
-   "last_ok": "2026-12-05"
+   "ms": 1513,
+   "last_ok": "2026-12-06"
   }
  },
  "runs": [
@@ -3417,6 +3417,18 @@
    "new": 18,
    "seen": 826,
    "mirrors": 62,
+   "dry": false
+  },
+  {
+   "at": "2026-12-06T14:49:31.101Z",
+   "today": "2026-12-06",
+   "runner": "github",
+   "sources": 148,
+   "skipped": 18,
+   "ok": 134,
+   "new": 2,
+   "seen": 862,
+   "mirrors": 81,
    "dry": false
   }
  ]
