@@ -5,63 +5,151 @@
 <link></link>
 <description>أحدث التقارير الموثوقة عن موريتانيا، تُجمع آليًا من مصادر مؤسسية وبحثية</description>
 <language>ar</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
 <item>
-<title>CORE Sudan: Sudanese Returns from Abroad - 30 November 2026</title>
-<link>https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026</link>
-<guid isPermaLink="false">3b3a20711ddd</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UN High Commissioner for Refugees</dc:creator>
-<description>UN High Commissioner for Refugees — Please refer to the attached Infographic.</description>
-<category>حقوق الإنسان</category>
-<enclosure url="https://reliefweb.int/attachments/8eb7b889-925b-5c07-a2ae-1f4abf29db43/CORE%20Return%20Sudan%20v3%2030%2011%202026.pdf" type="application/pdf" length="0"/>
+<title>Mauritania - geoBoundaries Subnational Administrative Boundaries</title>
+<link>https://data.humdata.org/dataset/mrt-geoboundaries-subnational-administrative-boundaries</link>
+<guid isPermaLink="false">1bb4201c273a</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>geoBoundaries</dc:creator>
+<description>geoBoundaries — dataset — This dataset contains the following administrative boundaries: ADM0, ADM1, ADM2. Release: geoBoundaries gbOpen 8.0. Source, year and license by level: * **ADM0**: source World Food Programme and OCHA; year represented 2020; license Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO) ([license source](https://data.humdata.org/dataset/mauritania-administrative-boundaries)) * **ADM1**: source Princeton University Library; year represented 2015; license Creative Commons Attribution-ShareAlike 3.0 Unported ([license…</description>
+<category>تعليم</category>
 </item>
 <item>
-<title>Development of a Digital Cardiology Registry Embedded in Routine Care in Mauritania: Design, Implementation, and Lessons for Resource-Constrained Settings</title>
-<link>https://doi.org/10.3390/app162412472</link>
-<guid isPermaLink="false">ac3c8f6af861</guid>
+<title>وزارة المعادن: عائدات رخص البحث الممنوحة اليوم تفوق 113 مليونا</title>
+<link>https://www.alakhbar.info/6b233317d0bdbb0001960238/</link>
+<guid isPermaLink="false">c4284d0e366a</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) – قالت وزارة المعادن والصناعة إن عائدات رخص</description>
+</item>
+<item>
+<title>نواذيبو ؛ جماهير مقاطعة الشامي برئاسة النائب لمرابط ولد الطنجي تخطف الأضواء وتصنع الحدث في استقبالات فخامة الرئيس صباح اليوم ( تقرير مصور )</title>
+<link>https://alwiam.info/ar/54111</link>
+<guid isPermaLink="false">6daebc57e2ca</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+</item>
+<item>
+<title>AI Startup Creation and Digital Innovation in Mauritania: From Customer Problem to Minimum Viable Product with Frugal AI</title>
+<link>https://doi.org/10.5281/zenodo.25294520</link>
+<guid isPermaLink="false">29d5bde9957f</guid>
 <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>MDPI AG</dc:creator>
-<description>MDPI AG — journal-article — Cardiovascular disease is among the leading causes of death in sub-Saharan Africa, yet most health systems there have no national dataset with which to monitor care. We built a cardiology registry from the electronic health record in daily use at the Centre National de Cardiologie, Mauritania’s national referral centre in Nouakchott. Electronic capture began in the emergency department in April 2022 and reached the full medical record in July 2024. Data are entered in structured fields at the bedside and organised in eleven modules defined according to European Society of Cardiology…</description>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — other</description>
+</item>
+<item>
+<title>Physical drivers of interannual biogeochemical variability in the southern Senegal-Mauritanian Upwelling System (SMUS)</title>
+<link>https://doi.org/10.5194/egusphere-2026-7910</link>
+<guid isPermaLink="false">1f345f2c4d8b</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>OpenAlex</dc:creator>
+<description>أوبن أليكس — preprint</description>
+</item>
+<item>
+<title>Frugal AI Software Development in the Mauritanian Context: From First Prompt to Production Code with Local LLMs and Open-Source Tools</title>
+<link>https://doi.org/10.5281/zenodo.25294716</link>
+<guid isPermaLink="false">4ffc6d1db6d7</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — other</description>
 <category>تنمية</category>
-<category>صحة</category>
-<category>مجتمع</category>
 </item>
 <item>
-<title>Mauritania - HydroATLAS Rivers, Lakes and Sub-Basins</title>
-<link>https://data.humdata.org/dataset/hydroatlas-mrt</link>
-<guid isPermaLink="false">fd9794c0e535</guid>
+<title>Data and code for: Persistent erosion hotspots and their association with deep-water ports on the West African coast, c. 1988–2024</title>
+<link>https://doi.org/10.5281/zenodo.25285476</link>
+<guid isPermaLink="false">da0e30984cba</guid>
 <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>HydroSHEDS</dc:creator>
-<description>HydroSHEDS — dataset — [HydroATLAS](https://www.hydrosheds.org/hydroatlas) offers a global compendium of hydro-environmental characteristics for all sub-basins of HydroBASINS, all river reaches of HydroRIVERS, and all lake polygons of HydroLAKES. The HydroATLAS database is divided into three distinct sub-datasets: BasinATLAS, RiverATLAS, and LakeATLAS which represent sub-basin delineations (polygons), the river network (lines), and lake shorelines (polygons), respectively. In total, HydroATLAS contains 1.0 million sub-basins, 8.5 million river reaches, and 1.4 million lakes. HydroATLAS has been created by compiling…</description>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — dataset</description>
 <category>بيئة</category>
 </item>
 <item>
-<title>Mauritania - Population Density</title>
-<link>https://data.humdata.org/dataset/worldpop-population-density-for-mauritania</link>
-<guid isPermaLink="false">c3d37320bab0</guid>
+<title>Hyalomma dromedarii Koch 1844</title>
+<link>https://doi.org/10.5281/zenodo.25306213</link>
+<guid isPermaLink="false">80d43d384b96</guid>
 <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>WorldPop</dc:creator>
-<description>WorldPop — dataset — WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. Please make sure you have read our Mapping Populations overview page before choosing and downloading a dataset. Datasets are available to download in Geotiff and ASCII XYZ format at a resolution of 30 arc-seconds (approximately 1km at the equator) -Unconstrained individual countries 2000-2020: Population density datasets for all countries of the World for each year 2000-2020 – derived from the corresponding Unconstrained individual countries 2000-2020 population count…</description>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+</item>
+<item>
+<title>Integration Project in Frugal AI: From Local Dataset to Deployed Prototype in the Mauritanian Context</title>
+<link>https://doi.org/10.5281/zenodo.25294645</link>
+<guid isPermaLink="false">18f208f95929</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — other</description>
+</item>
+<item>
+<title>Hyalomma excavatum Koch 1844</title>
+<link>https://doi.org/10.5281/zenodo.25306201</link>
+<guid isPermaLink="false">67c02fcdf0ad</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+</item>
+<item>
+<title>Hyalomma rufipes Koch 1844</title>
+<link>https://doi.org/10.5281/zenodo.25306229</link>
+<guid isPermaLink="false">796c15c5c2e3</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+</item>
+<item>
+<title>Supplementary material to &quot;Physical drivers of interannual biogeochemical variability in the southern Senegal-Mauritanian Upwelling System (SMUS)&quot;</title>
+<link>https://doi.org/10.5194/egusphere-2026-7910-supplement</link>
+<guid isPermaLink="false">29ec7cccab4b</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>OpenAlex</dc:creator>
+<description>أوبن أليكس — supplementary-materials</description>
+</item>
+<item>
+<title>Directed Reading and Research Seminars for Frugal AI: Reading, Critiquing and Writing Scientific Papers in the Mauritanian Context</title>
+<link>https://doi.org/10.5281/zenodo.25293783</link>
+<guid isPermaLink="false">3a51931d50e1</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — other</description>
+</item>
+<item>
+<title>[Emission : le projet européen d'assistance médicale en mer et conflit rencontré par les langoustiers français au large de la Mauritanie (Le Journal de la Mer)]</title>
+<link>https://doi.org/10.34847/nkl.daeex2k5</link>
+<guid isPermaLink="false">c905d4f2602a</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>NAKALA</dc:creator>
+<description>NAKALA — other</description>
+</item>
+<item>
+<title>مجلس الوزراء يصادق على منح أربع رخص جديدة للبحث المعدني</title>
+<link>https://ar.taqadoumy.mr/archives/91812</link>
+<guid isPermaLink="false">45ceeafef093</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — صادق مجلس الوزراء على مشروع مرسوم يقضي بمنح أربع رخص للبحث عن مواد المجموعة الثانية لصالح شركات معدنية، في إطار جهود الحكومة لتطوير القطاع المعدني وتشجيع الاستثمار في مجال الاستكشاف. وبحسب بيان مجلس الوزراء، تهدف الرخص الجديدة إلى تعزيز أنشطة البحث المعدني واستقطاب استثمارات إضافية، وفتح المجال أمام اكتشاف مكامن معدنية جديدة. وأضاف البيان أن […] The post مجلس الوزراء يصادق على منح أربع رخص جديدة للبحث المعدني appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>اقتصاد</category>
+<category>صحة</category>
+</item>
+<item>
+<title>نواذيبو : تمهيدا لاستقبال فخامة الرئيس ..نائب الشامي لمرابط ولد الطنجي على رأس مسيرة حاشدة يدخل مدينة نواذيبو (تقرير مصور )</title>
+<link>https://alwiam.info/ar/54106</link>
+<guid isPermaLink="false">ae084820be2b</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+<category>مالية عامة</category>
 <category>مجتمع</category>
 </item>
 <item>
-<title>الموجز الإخباري 16/12/2026</title>
-<link>https://ar.taqadoumy.mr/archives/91778</link>
-<guid isPermaLink="false">93d65c34870e</guid>
+<title>Refugees in Mauritania face constraints in accessing services and livelihoods, keeping many families dependent on humanitarian assistance.</title>
+<link>https://reliefweb.int/report/mauritania/unhcr-mauritania-economic-inclusion-factsheet-december-2026</link>
+<guid isPermaLink="false">5b5228c0e699</guid>
 <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 16/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-</item>
-<item>
-<title>مركز أبحاث إفريقي: موريتانيا تعزز انتشار جيشها على حدود الصحراء</title>
-<link>https://ar.taqadoumy.mr/archives/91770</link>
-<guid isPermaLink="false">7bd04abf4768</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — قال معهد الدراسات الأمنية الإفريقي (ISS) إن موريتانيا عززت انتشار جيشها على الحدود مع الصحراء، في إطار تدابير احترازية لمواجهة مخاطر امتداد المواجهات بين المغرب وجبهة البوليساريو إلى أراضيها. وأوضح المركز، في تحليل نشره مطلع ديسمبر الجاري، أن السلطات الموريتانية دعت المواطنين المقيمين بالقرب من الحدود، خصوصاً الرحل، إلى الابتعاد عن المناطق المعرضة للخطر، بالتزامن […] The post مركز أبحاث إفريقي: موريتانيا تعزز انتشار جيشها على حدود الصحراء appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
+<dc:creator>ACAPS</dc:creator>
+<description>أكابس (مشروع تقييم القدرات) — Refugees in Mauritania face constraints in accessing services and livelihoods, keeping many families dependent on humanitarian assistance. Although 42% of refugees in Mauritania are of working age, economic inclusion remains limited. Only 5% hold salaried jobs, compared with 16% of host community members. 68% of refugees are also unable to access formal financial services, as accounts require a National Identification Number. Refugees in and around Mbera camp, Hodh Al Chargui region, often work in small-scale trade, tailoring, market gardening, and herding. By 30 November 2026, Mauritania was…</description>
+<category>اقتصاد</category>
+<category>تنمية</category>
 <category>هجرة</category>
 </item>
 <item>
@@ -75,21 +163,153 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>نواذيبو : اتحادية حزب الإنصاف تنظم مهرجانا شعبيا تحسيسيا حاشدا لتحضير استقبال فخامة الرئيس محمد ولد الشيخ الغزواني ( تقرير مصور)</title>
-<link>https://alwiam.info/ar/54078</link>
-<guid isPermaLink="false">d34f3c60c525</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
+<title>مركز أبحاث إفريقي: موريتانيا تعزز انتشار جيشها على حدود الصحراء</title>
+<link>https://ar.taqadoumy.mr/archives/91770</link>
+<guid isPermaLink="false">7bd04abf4768</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — قال معهد الدراسات الأمنية الإفريقي (ISS) إن موريتانيا عززت انتشار جيشها على الحدود مع الصحراء، في إطار تدابير احترازية لمواجهة مخاطر امتداد المواجهات بين المغرب وجبهة البوليساريو إلى أراضيها. وأوضح المركز، في تحليل نشره مطلع ديسمبر الجاري، أن السلطات الموريتانية دعت المواطنين المقيمين بالقرب من الحدود، خصوصاً الرحل، إلى الابتعاد عن المناطق المعرضة للخطر، بالتزامن […] The post مركز أبحاث إفريقي: موريتانيا تعزز انتشار جيشها على حدود الصحراء appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+<category>هجرة</category>
 </item>
 <item>
-<title>وزيرة التربية تستعرض أمام البرلمان حصيلة القطاع ومشروع ميزانيته لعام 2027</title>
-<link>https://alwiam.info/ar/54079</link>
-<guid isPermaLink="false">bb54657c8e2d</guid>
+<title>الموجز الإخباري 16/12/2026</title>
+<link>https://ar.taqadoumy.mr/archives/91778</link>
+<guid isPermaLink="false">93d65c34870e</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 16/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+</item>
+<item>
+<title>Mauritania - Population Density</title>
+<link>https://data.humdata.org/dataset/worldpop-population-density-for-mauritania</link>
+<guid isPermaLink="false">c3d37320bab0</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>WorldPop</dc:creator>
+<description>WorldPop — dataset — WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. Please make sure you have read our Mapping Populations overview page before choosing and downloading a dataset. Datasets are available to download in Geotiff and ASCII XYZ format at a resolution of 30 arc-seconds (approximately 1km at the equator) -Unconstrained individual countries 2000-2020: Population density datasets for all countries of the World for each year 2000-2020 – derived from the corresponding Unconstrained individual countries 2000-2020 population count…</description>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Mauritania - HydroATLAS Rivers, Lakes and Sub-Basins</title>
+<link>https://data.humdata.org/dataset/hydroatlas-mrt</link>
+<guid isPermaLink="false">fd9794c0e535</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>HydroSHEDS</dc:creator>
+<description>HydroSHEDS — dataset — [HydroATLAS](https://www.hydrosheds.org/hydroatlas) offers a global compendium of hydro-environmental characteristics for all sub-basins of HydroBASINS, all river reaches of HydroRIVERS, and all lake polygons of HydroLAKES. The HydroATLAS database is divided into three distinct sub-datasets: BasinATLAS, RiverATLAS, and LakeATLAS which represent sub-basin delineations (polygons), the river network (lines), and lake shorelines (polygons), respectively. In total, HydroATLAS contains 1.0 million sub-basins, 8.5 million river reaches, and 1.4 million lakes. HydroATLAS has been created by compiling…</description>
+<category>بيئة</category>
+</item>
+<item>
+<title>Development of a Digital Cardiology Registry Embedded in Routine Care in Mauritania: Design, Implementation, and Lessons for Resource-Constrained Settings</title>
+<link>https://doi.org/10.3390/app162412472</link>
+<guid isPermaLink="false">ac3c8f6af861</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>MDPI AG</dc:creator>
+<description>MDPI AG — journal-article — Cardiovascular disease is among the leading causes of death in sub-Saharan Africa, yet most health systems there have no national dataset with which to monitor care. We built a cardiology registry from the electronic health record in daily use at the Centre National de Cardiologie, Mauritania’s national referral centre in Nouakchott. Electronic capture began in the emergency department in April 2022 and reached the full medical record in July 2024. Data are entered in structured fields at the bedside and organised in eleven modules defined according to European Society of Cardiology…</description>
+<category>تنمية</category>
+<category>صحة</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>CORE Sudan: Sudanese Returns from Abroad - 30 November 2026</title>
+<link>https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-30-november-2026</link>
+<guid isPermaLink="false">3b3a20711ddd</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>UN High Commissioner for Refugees</dc:creator>
+<description>UN High Commissioner for Refugees — Please refer to the attached Infographic.</description>
+<category>حقوق الإنسان</category>
+<enclosure url="https://reliefweb.int/attachments/8eb7b889-925b-5c07-a2ae-1f4abf29db43/CORE%20Return%20Sudan%20v3%2030%2011%202026.pdf" type="application/pdf" length="0"/>
+</item>
+<item>
+<title>L’Ouest Saharien 2026/1 n° 22 : Architecture, confort thermique et pratiques habitantes</title>
+<link>https://doi.org/10.58079/17bc5</link>
+<guid isPermaLink="false">a437f1889b1b</guid>
 <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-<category>حوكمة وشفافية</category>
+<dc:creator>OpenEdition (OpenEdition)</dc:creator>
+<description>OpenEdition (OpenEdition) — other</description>
+</item>
+<item>
+<title>Z-Library officiel (Mauritanie) : le seul domaine authentique est z-lib.id</title>
+<link>https://doi.org/10.5281/zenodo.25255153</link>
+<guid isPermaLink="false">5889260f7dcd</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — dataset</description>
+</item>
+<item>
+<title>Éducation et santé font-elles croître la Mauritanie ? Un indice de capital humain et une estimation ARDL, 1995-2024</title>
+<link>https://doi.org/10.83817/rfreg.v7i12.3206</link>
+<guid isPermaLink="false">e62536ff93ca</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Initiative Francophone pour la Recherche Scientifique</dc:creator>
+<description>Initiative Francophone pour la Recherche Scientifique — journal-article — Cet article examine si les efforts de la Mauritanie en éducation et en santé sont associés à une hausse du PIB par habitant. À partir de données annuelles (1995-2024), un indice de capital humain est construit par analyse en composantes principales, puis intégré à un modèle de Solow augmenté, estimé par l’approche ARDL et le test des bornes.Les résultats révèlent une relation de long terme, avec une correction d’environ 39 % du déséquilibre chaque année. Le capital humain est associé à un effet positif à court terme, mais non cumulatif : à long terme, il n’est pas significatif et ne devient…</description>
+<category>اقتصاد</category>
+<category>عدالة</category>
+</item>
+<item>
+<title>Mauritania - Births</title>
+<link>https://data.humdata.org/dataset/worldpop-births-for-mauritania</link>
+<guid isPermaLink="false">05af90c3be96</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>WorldPop</dc:creator>
+<description>WorldPop — dataset — The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of live births to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age and age-specific fertility rates to map the estimated distributions of births for each 1x1km grid square across all low and middle income countries. Further details on the methods can be found in Tatem et al. and James et al. . Data for earlier dates is available directly from…</description>
+<category>صحة</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Mauritania - Age and gender structures</title>
+<link>https://data.humdata.org/dataset/worldpop-age-and-gender-structures-for-mauritania</link>
+<guid isPermaLink="false">4b0822d3efb2</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>WorldPop</dc:creator>
+<description>WorldPop — dataset — WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. Please make sure you have read our Mapping Populations overview page before choosing and downloading a dataset. A description of the modelling methods used for age and gender structures can be found in Tatem et al and Pezzulo et al . Details of the input population count datasets used can be found here , and age/gender structure proportion datasets here . Both top-down 'unconstrained' and 'constrained' versions of the datasets are available, and the differences between…</description>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Mauritania - Pregnancies</title>
+<link>https://data.humdata.org/dataset/worldpop-pregnancies-for-mauritania</link>
+<guid isPermaLink="false">e8c75098c522</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>WorldPop</dc:creator>
+<description>WorldPop — dataset — The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of pregnancies to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age, age-specific fertility rates, still births and abortions to map the estimated distributions of pregnancies for each 1x1km grid square across all low and middle income countries. Further details on the methods can be found in Tatem et al and James et al. . Data for earlier dates is…</description>
+<category>صحة</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Mauritania - Population Counts</title>
+<link>https://data.humdata.org/dataset/worldpop-population-counts-for-mauritania</link>
+<guid isPermaLink="false">bbe98053a648</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>WorldPop</dc:creator>
+<description>WorldPop — dataset — WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. Please make sure you have read our Mapping Populations overview page before choosing and downloading a dataset. Bespoke methods used to produce datasets for specific individual countries are available through the WorldPop Open Population Repository (WOPR) link below. These are 100m resolution gridded population estimates using customized methods (&quot; bottom-up &quot; and/or &quot; top-down &quot;) developed for the latest data available from each country. They can also be visualised and…</description>
+<category>تعدين وطاقة</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Note D’Alerte :Stop à l’intolérance et à l’impunité</title>
+<link>https://www.ira-mauritanie.org/note-dalerte-stop-a-lintolerance-et-a-limpunite/</link>
+<guid isPermaLink="false">fdded1c3432f</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>IRA Mauritanie (Initiative pour la Résurgence du mouvement Abolitionniste)</dc:creator>
+<description>مبادرة انبعاث الحركة الانعتاقية — Parti pour la Refondation et l’Action Globale en Mauritanie (RAG) Le parti Refondation pour et une Action Globale (RAG) a appris avec beaucoup d’inquiétude pour la paix et la stabilité de la Mauritanie, qu’un certain Nour Lafdal, célèbre pour son racisme et son discours haineux à l’endroit des Haratines et des Negro-Mauritaniens, puisse se rendre […]</description>
+<category>عدالة</category>
+</item>
+<item>
+<title>موريتانيا والسنغال توقعان 15 اتفاقية ومذكرة تفاهم في ختام أشغال اللجنة المشتركة</title>
+<link>https://www.alakhbar.info/6b2157ff6b5c1f00012e1594/</link>
+<guid isPermaLink="false">a3b3e42cb82a</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) وقعت موريتانيا والسنغال اليوم الثلاثاء في</description>
+</item>
+<item>
+<title>الموجز الإخباري 15/12/2026</title>
+<link>https://ar.taqadoumy.mr/archives/91737</link>
+<guid isPermaLink="false">8aacc83fda91</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 15/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
 </item>
 <item>
 <title>موريتانيا والسنغال توقعان 15 اتفاقية ومذكرة تفاهم لتعزيز التعاون الثنائي</title>
@@ -106,95 +326,21 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>الموجز الإخباري 15/12/2026</title>
-<link>https://ar.taqadoumy.mr/archives/91737</link>
-<guid isPermaLink="false">8aacc83fda91</guid>
+<title>وزيرة التربية تستعرض أمام البرلمان حصيلة القطاع ومشروع ميزانيته لعام 2027</title>
+<link>https://alwiam.info/ar/54079</link>
+<guid isPermaLink="false">bb54657c8e2d</guid>
 <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 15/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+<category>حوكمة وشفافية</category>
 </item>
 <item>
-<title>موريتانيا والسنغال توقعان 15 اتفاقية ومذكرة تفاهم في ختام أشغال اللجنة المشتركة</title>
-<link>https://www.alakhbar.info/6b2157ff6b5c1f00012e1594/</link>
-<guid isPermaLink="false">a3b3e42cb82a</guid>
+<title>نواذيبو : اتحادية حزب الإنصاف تنظم مهرجانا شعبيا تحسيسيا حاشدا لتحضير استقبال فخامة الرئيس محمد ولد الشيخ الغزواني ( تقرير مصور)</title>
+<link>https://alwiam.info/ar/54078</link>
+<guid isPermaLink="false">d34f3c60c525</guid>
 <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) وقعت موريتانيا والسنغال اليوم الثلاثاء في</description>
-</item>
-<item>
-<title>Note D’Alerte :Stop à l’intolérance et à l’impunité</title>
-<link>https://www.ira-mauritanie.org/note-dalerte-stop-a-lintolerance-et-a-limpunite/</link>
-<guid isPermaLink="false">fdded1c3432f</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>IRA Mauritanie (Initiative pour la Résurgence du mouvement Abolitionniste)</dc:creator>
-<description>مبادرة انبعاث الحركة الانعتاقية — Parti pour la Refondation et l’Action Globale en Mauritanie (RAG) Le parti Refondation pour et une Action Globale (RAG) a appris avec beaucoup d’inquiétude pour la paix et la stabilité de la Mauritanie, qu’un certain Nour Lafdal, célèbre pour son racisme et son discours haineux à l’endroit des Haratines et des Negro-Mauritaniens, puisse se rendre […]</description>
-<category>عدالة</category>
-</item>
-<item>
-<title>Mauritania - Population Counts</title>
-<link>https://data.humdata.org/dataset/worldpop-population-counts-for-mauritania</link>
-<guid isPermaLink="false">bbe98053a648</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>WorldPop</dc:creator>
-<description>WorldPop — dataset — WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. Please make sure you have read our Mapping Populations overview page before choosing and downloading a dataset. Bespoke methods used to produce datasets for specific individual countries are available through the WorldPop Open Population Repository (WOPR) link below. These are 100m resolution gridded population estimates using customized methods (&quot; bottom-up &quot; and/or &quot; top-down &quot;) developed for the latest data available from each country. They can also be visualised and…</description>
-<category>تعدين وطاقة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>Mauritania - Pregnancies</title>
-<link>https://data.humdata.org/dataset/worldpop-pregnancies-for-mauritania</link>
-<guid isPermaLink="false">e8c75098c522</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>WorldPop</dc:creator>
-<description>WorldPop — dataset — The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of pregnancies to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age, age-specific fertility rates, still births and abortions to map the estimated distributions of pregnancies for each 1x1km grid square across all low and middle income countries. Further details on the methods can be found in Tatem et al and James et al. . Data for earlier dates is…</description>
-<category>صحة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>Mauritania - Age and gender structures</title>
-<link>https://data.humdata.org/dataset/worldpop-age-and-gender-structures-for-mauritania</link>
-<guid isPermaLink="false">4b0822d3efb2</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>WorldPop</dc:creator>
-<description>WorldPop — dataset — WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. Please make sure you have read our Mapping Populations overview page before choosing and downloading a dataset. A description of the modelling methods used for age and gender structures can be found in Tatem et al and Pezzulo et al . Details of the input population count datasets used can be found here , and age/gender structure proportion datasets here . Both top-down 'unconstrained' and 'constrained' versions of the datasets are available, and the differences between…</description>
-<category>مجتمع</category>
-</item>
-<item>
-<title>Mauritania - Births</title>
-<link>https://data.humdata.org/dataset/worldpop-births-for-mauritania</link>
-<guid isPermaLink="false">05af90c3be96</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>WorldPop</dc:creator>
-<description>WorldPop — dataset — The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of live births to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age and age-specific fertility rates to map the estimated distributions of births for each 1x1km grid square across all low and middle income countries. Further details on the methods can be found in Tatem et al. and James et al. . Data for earlier dates is available directly from…</description>
-<category>صحة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>Éducation et santé font-elles croître la Mauritanie ? Un indice de capital humain et une estimation ARDL, 1995-2024</title>
-<link>https://doi.org/10.83817/rfreg.v7i12.3206</link>
-<guid isPermaLink="false">e62536ff93ca</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Initiative Francophone pour la Recherche Scientifique</dc:creator>
-<description>Initiative Francophone pour la Recherche Scientifique — journal-article — Cet article examine si les efforts de la Mauritanie en éducation et en santé sont associés à une hausse du PIB par habitant. À partir de données annuelles (1995-2024), un indice de capital humain est construit par analyse en composantes principales, puis intégré à un modèle de Solow augmenté, estimé par l’approche ARDL et le test des bornes.Les résultats révèlent une relation de long terme, avec une correction d’environ 39 % du déséquilibre chaque année. Le capital humain est associé à un effet positif à court terme, mais non cumulatif : à long terme, il n’est pas significatif et ne devient…</description>
-<category>اقتصاد</category>
-<category>عدالة</category>
-</item>
-<item>
-<title>Z-Library officiel (Mauritanie) : le seul domaine authentique est z-lib.id</title>
-<link>https://doi.org/10.5281/zenodo.25255153</link>
-<guid isPermaLink="false">5889260f7dcd</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — dataset</description>
-</item>
-<item>
-<title>From Early Warning to Financial Action: Measuring Forecast-Window Capture in Anticipatory Finance</title>
-<link>https://doi.org/10.5281/zenodo.25182904</link>
-<guid isPermaLink="false">ecb1eae1eec1</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
 </item>
 <item>
 <title>Nigeria: West and Central Africa: 2026 Monitoring of the Flooding Situation - As of 30 November 2026</title>
@@ -211,6 +357,96 @@
 <enclosure url="https://reliefweb.int/attachments/9b7f5294-df2b-4fcd-9b43-7faa5fe771c0/WCA%202026%20Flooding%20Snapshot_nov%202026.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
+<title>From Early Warning to Financial Action: Measuring Forecast-Window Capture in Anticipatory Finance</title>
+<link>https://doi.org/10.5281/zenodo.25182904</link>
+<guid isPermaLink="false">ecb1eae1eec1</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+</item>
+<item>
+<title>نواذيبو : دعما لفخامة الرئيس محمد ولد الشيخ الغزواني منزل صاحب المعالي سيد أحمد ولد بنان عضو المكتب الدائم لحزب الإنصاف يحتضن أكبر تظاهرة تحسيسية ( تقرير موفد الوئام )</title>
+<link>https://alwiam.info/ar/54055</link>
+<guid isPermaLink="false">5a5f883c3933</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+</item>
+<item>
+<title>تحالف دول الساحل وإيران يتفقان على شراكة استراتيجية في الأمن والدفاع</title>
+<link>https://ar.taqadoumy.mr/archives/91604</link>
+<guid isPermaLink="false">363d09d264dc</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — أعلنت دول تحالف الساحل وإيران الاتفاق على إقامة شراكة استراتيجية وعملية وتضامنية في مجالي الأمن والدفاع، وتعزيز القدرات العملياتية للقوة الموحدة التابعة للتحالف، وذلك خلال أول اجتماع للمشاورات الدبلوماسية بين الجانبين، احتضنته العاصمة النيجرية نيامي اليوم الاثنين 14 ديسمبر 2026. وقال بيان مشترك صادر في ختام الاجتماع إن وزراء خارجية الدول الأعضاء في كونفدرالية دول […] The post تحالف دول الساحل وإيران يتفقان على شراكة استراتيجية في الأمن والدفاع appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>نواكشوط تحتضن اجتماعا عربيا رفيع المستوى لبحث مستقبل التعليم</title>
+<link>https://ar.taqadoumy.mr/archives/91657</link>
+<guid isPermaLink="false">76cfb6e3e69c</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — احتضنت العاصمة نواكشوط، اليوم، أعمال الاجتماع الثاني للجنة الدائمة للمجالس والهيئات العليا للتربية والتعليم في الدول العربية، بمشاركة مسؤولين وخبراء وأكاديميين عرب، وممثلين عن منظمة الألكسو وجامعة الدول العربية. ويناقش الاجتماع، الذي يستمر يومين، الخطة الاستشرافية لتطوير التعليم وتحسين نوعيته في الوطن العربي للفترة 2026-2035، وآفاق توظيف الذكاء الاصطناعي والتكنولوجيات الحديثة في التعليم، فضلا عن […] The post نواكشوط تحتضن اجتماعا عربيا رفيع المستوى لبحث مستقبل التعليم appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+<category>تعليم</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>السفارة الأمريكية تحتفي بحصول الموريتانية مريم عبد الله على الماستر في علوم البيانات</title>
+<link>https://ar.taqadoumy.mr/archives/91660</link>
+<guid isPermaLink="false">83ca8b410e6c</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — أشادت السفارة الأمريكية في نواكشوط بالإنجاز الأكاديمي للموريتانية مريم عبد الله، التي حصلت على شهادة الماستر في علوم البيانات وتحليلها من جامعة ميزوري الأمريكية، بعد عامين من الدراسة في إطار برنامج «فولبرايت» للمنح الدراسية. وسلمت القائمة بالأعمال بالإنابة في السفارة، كورينا ساندرز، الشهادة لمريم، فيما اعتبرت السفارة نجاحها دليلا على قدرة الكفاءات الموريتانية على المنافسة […] The post السفارة الأمريكية تحتفي بحصول الموريتانية مريم عبد الله على الماستر في علوم البيانات appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+<category>تعليم</category>
+</item>
+<item>
+<title>موريتانيا والناتو: شراكة استراتيجية &quot;اضطرارية&quot; وتبادل اعتماد محسوب</title>
+<link>https://www.alakhbar.info/6b20218bc860800001d2c6f0/</link>
+<guid isPermaLink="false">37dc7589df98</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — عرفت علاقات موريتانيا وحلف شمال الأطلسي &quot;الناتو&quot; تطورا متس</description>
+</item>
+<item>
+<title>وزارة التربية تحدد معايير التعيين والترتيب بمفتشيات التعليم الأساسي</title>
+<link>https://www.alakhbar.info/6b20391ec860800001d2c72f/</link>
+<guid isPermaLink="false">62ee04fae856</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) أصدرت وزيرة التربية وإصلاح النظام التعليم</description>
+<category>تعليم</category>
+</item>
+<item>
+<title>والدة قاصر تطالب السلطات بمساعدتها في البحث عنه بعد اختفائه منذ 4 أشهر</title>
+<link>https://www.alakhbar.info/6b205c4e6b5c1f00012e141e/</link>
+<guid isPermaLink="false">1f2dbbc8057b</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) – طالبت عيش بنت شيخن، والدة الطفل القاصر صيا</description>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Avis</title>
+<link>http://www.finances.gov.mr/fr/node/905</link>
+<guid isPermaLink="false">4b4cf80527b3</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Ministère des Finances (Mauritanie)</dc:creator>
+<description>وزارة المالية — إعلان اثنين 14/12/2026 - 10:07 عن انتقاء لائحة مؤهلين لشغل منصب رئيس لجنة إبرام الصفقات العمومية في القطاعات الوزارية وما يماثلها وفي الولايات أو عضو لجنة إبرام الصفقات العمومية في القطاعات الوزارية وما يماثلها Fichier اعلان انتقاء لجان الصفقات.pdf</description>
+<category>مالية عامة</category>
+</item>
+<item>
+<title>Medicinal plants and plant genetic resources at the Sahel–Sahara interface: Trarza (Mauritania) compared with North Africa</title>
+<link>https://doi.org/10.1007/s10722-026-02999-y</link>
+<guid isPermaLink="false">76ecc07e7193</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Springer Science and Business Media LLC</dc:creator>
+<description>Springer Science and Business Media LLC — journal-article</description>
+</item>
+<item>
 <title>DR Congo: West and Central Africa: 2026 Monitoring of the Flooding Situation - As of 30 November 2026</title>
 <link>https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-2026-monitoring-flooding-situation-30-november-2026</link>
 <guid isPermaLink="false">2d5136c991f7</guid>
@@ -225,88 +461,6 @@
 <enclosure url="https://reliefweb.int/attachments/9b7f5294-df2b-4fcd-9b43-7faa5fe771c0/WCA%202026%20Flooding%20Snapshot_nov%202026.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Medicinal plants and plant genetic resources at the Sahel–Sahara interface: Trarza (Mauritania) compared with North Africa</title>
-<link>https://doi.org/10.1007/s10722-026-02999-y</link>
-<guid isPermaLink="false">76ecc07e7193</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Springer Science and Business Media LLC</dc:creator>
-<description>Springer Science and Business Media LLC — journal-article</description>
-</item>
-<item>
-<title>Avis</title>
-<link>http://www.finances.gov.mr/fr/node/905</link>
-<guid isPermaLink="false">4b4cf80527b3</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Ministère des Finances (Mauritanie)</dc:creator>
-<description>وزارة المالية — إعلان اثنين 14/12/2026 - 10:07 عن انتقاء لائحة مؤهلين لشغل منصب رئيس لجنة إبرام الصفقات العمومية في القطاعات الوزارية وما يماثلها وفي الولايات أو عضو لجنة إبرام الصفقات العمومية في القطاعات الوزارية وما يماثلها Fichier اعلان انتقاء لجان الصفقات.pdf</description>
-<category>مالية عامة</category>
-</item>
-<item>
-<title>والدة قاصر تطالب السلطات بمساعدتها في البحث عنه بعد اختفائه منذ 4 أشهر</title>
-<link>https://www.alakhbar.info/6b205c4e6b5c1f00012e141e/</link>
-<guid isPermaLink="false">1f2dbbc8057b</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) – طالبت عيش بنت شيخن، والدة الطفل القاصر صيا</description>
-<category>مجتمع</category>
-</item>
-<item>
-<title>وزارة التربية تحدد معايير التعيين والترتيب بمفتشيات التعليم الأساسي</title>
-<link>https://www.alakhbar.info/6b20391ec860800001d2c72f/</link>
-<guid isPermaLink="false">62ee04fae856</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) أصدرت وزيرة التربية وإصلاح النظام التعليم</description>
-<category>تعليم</category>
-</item>
-<item>
-<title>موريتانيا والناتو: شراكة استراتيجية &quot;اضطرارية&quot; وتبادل اعتماد محسوب</title>
-<link>https://www.alakhbar.info/6b20218bc860800001d2c6f0/</link>
-<guid isPermaLink="false">37dc7589df98</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — عرفت علاقات موريتانيا وحلف شمال الأطلسي &quot;الناتو&quot; تطورا متس</description>
-</item>
-<item>
-<title>السفارة الأمريكية تحتفي بحصول الموريتانية مريم عبد الله على الماستر في علوم البيانات</title>
-<link>https://ar.taqadoumy.mr/archives/91660</link>
-<guid isPermaLink="false">83ca8b410e6c</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — أشادت السفارة الأمريكية في نواكشوط بالإنجاز الأكاديمي للموريتانية مريم عبد الله، التي حصلت على شهادة الماستر في علوم البيانات وتحليلها من جامعة ميزوري الأمريكية، بعد عامين من الدراسة في إطار برنامج «فولبرايت» للمنح الدراسية. وسلمت القائمة بالأعمال بالإنابة في السفارة، كورينا ساندرز، الشهادة لمريم، فيما اعتبرت السفارة نجاحها دليلا على قدرة الكفاءات الموريتانية على المنافسة […] The post السفارة الأمريكية تحتفي بحصول الموريتانية مريم عبد الله على الماستر في علوم البيانات appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-<category>تعليم</category>
-</item>
-<item>
-<title>نواكشوط تحتضن اجتماعا عربيا رفيع المستوى لبحث مستقبل التعليم</title>
-<link>https://ar.taqadoumy.mr/archives/91657</link>
-<guid isPermaLink="false">76cfb6e3e69c</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — احتضنت العاصمة نواكشوط، اليوم، أعمال الاجتماع الثاني للجنة الدائمة للمجالس والهيئات العليا للتربية والتعليم في الدول العربية، بمشاركة مسؤولين وخبراء وأكاديميين عرب، وممثلين عن منظمة الألكسو وجامعة الدول العربية. ويناقش الاجتماع، الذي يستمر يومين، الخطة الاستشرافية لتطوير التعليم وتحسين نوعيته في الوطن العربي للفترة 2026-2035، وآفاق توظيف الذكاء الاصطناعي والتكنولوجيات الحديثة في التعليم، فضلا عن […] The post نواكشوط تحتضن اجتماعا عربيا رفيع المستوى لبحث مستقبل التعليم appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-<category>تعليم</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>تحالف دول الساحل وإيران يتفقان على شراكة استراتيجية في الأمن والدفاع</title>
-<link>https://ar.taqadoumy.mr/archives/91604</link>
-<guid isPermaLink="false">363d09d264dc</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — أعلنت دول تحالف الساحل وإيران الاتفاق على إقامة شراكة استراتيجية وعملية وتضامنية في مجالي الأمن والدفاع، وتعزيز القدرات العملياتية للقوة الموحدة التابعة للتحالف، وذلك خلال أول اجتماع للمشاورات الدبلوماسية بين الجانبين، احتضنته العاصمة النيجرية نيامي اليوم الاثنين 14 ديسمبر 2026. وقال بيان مشترك صادر في ختام الاجتماع إن وزراء خارجية الدول الأعضاء في كونفدرالية دول […] The post تحالف دول الساحل وإيران يتفقان على شراكة استراتيجية في الأمن والدفاع appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>نواذيبو : دعما لفخامة الرئيس محمد ولد الشيخ الغزواني منزل صاحب المعالي سيد أحمد ولد بنان عضو المكتب الدائم لحزب الإنصاف يحتضن أكبر تظاهرة تحسيسية ( تقرير موفد الوئام )</title>
-<link>https://alwiam.info/ar/54055</link>
-<guid isPermaLink="false">5a5f883c3933</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-</item>
-<item>
 <title>Le Sable et l'Infini</title>
 <link>https://hal.science/hal-05907335</link>
 <guid isPermaLink="false">22905d140826</guid>
@@ -314,14 +468,6 @@
 <dc:creator>HAL</dc:creator>
 <description>HAL — other</description>
 <enclosure url="https://zenodo.org/records/25163273/files/memoire_autobiographique_mohamed_alfaki-v9.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Le Sable et l'Infini</title>
-<link>https://doi.org/10.5281/zenodo.25163272</link>
-<guid isPermaLink="false">257c980cadbe</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — book</description>
 </item>
 <item>
 <title>When water cooperation and violent escalation coexist: The Senegal–Mauritania crisis of 1989</title>
@@ -333,12 +479,30 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>حزب نماء يستعرض حصيلة الإنجازات خلال السنوات السبع الماضية</title>
-<link>https://alwiam.info/ar/54023</link>
-<guid isPermaLink="false">fa27c02c6deb</guid>
+<title>Le Sable et l'Infini</title>
+<link>https://doi.org/10.5281/zenodo.25163272</link>
+<guid isPermaLink="false">257c980cadbe</guid>
 <pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — book</description>
+</item>
+<item>
+<title>ثانوية بولنوار.. 12 عاما و13 مديرا: خلل يستحق البحث!</title>
+<link>https://www.alakhbar.info/6b1df51ef9a47400019cc67f/</link>
+<guid isPermaLink="false">053f7aaf0f7b</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — إن ثانوية بولنوار ليست مجرد مؤسسة تعليمية، بل هي صرح تربوي وع</description>
+<category>تعليم</category>
+</item>
+<item>
+<title>الموجز الإخباري 13/12/2026</title>
+<link>https://ar.taqadoumy.mr/archives/91552</link>
+<guid isPermaLink="false">4b2180fce859</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 13/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
 </item>
 <item>
 <title>افتتاح القنصلية الفخرية للجمهورية التركية بمدينة نواذيبو.. خطوة جديدة لتعزيز العلاقات الموريتانية التركية وتوسيع آفاق التعاون المشترك ( صور).</title>
@@ -351,33 +515,48 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>الموجز الإخباري 13/12/2026</title>
-<link>https://ar.taqadoumy.mr/archives/91552</link>
-<guid isPermaLink="false">4b2180fce859</guid>
+<title>حزب نماء يستعرض حصيلة الإنجازات خلال السنوات السبع الماضية</title>
+<link>https://alwiam.info/ar/54023</link>
+<guid isPermaLink="false">fa27c02c6deb</guid>
 <pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 13/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
 </item>
 <item>
-<title>ثانوية بولنوار.. 12 عاما و13 مديرا: خلل يستحق البحث!</title>
-<link>https://www.alakhbar.info/6b1df51ef9a47400019cc67f/</link>
-<guid isPermaLink="false">053f7aaf0f7b</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — إن ثانوية بولنوار ليست مجرد مؤسسة تعليمية، بل هي صرح تربوي وع</description>
-<category>تعليم</category>
+<title>Coastline evolution and erosion control works at Friendship port in Mauritania</title>
+<link>http://slsy.nhri.cn/article/id/201506014</link>
+<guid isPermaLink="false">2fc67de3e1ec</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Shuili Shuiyun Gongcheng Xuebao</dc:creator>
+<description>Shuili Shuiyun Gongcheng Xuebao — journal-article — The Friendship port(port of Nouakchott) in Mauritania is located on the east coast of the Atlantic Ocean,a typical sandy beach having mean sediment diameter 0.25 mm.Tidal currents are weak,while strong longshore transport from the north to the south induced by wave actions plays a main role in sediment movement.Previous studies show that the annual longshore sediment transport was about one million cubic meters.The construction of the port intercepted longshore sediment transport,which caused serious upstream accretion and downstream erosion and changed the original straight coastline.To…</description>
+<category>بيئة</category>
 </item>
 <item>
-<title>خبير المحاسبة ولد گواد: تأخر نشر التقارير الرقابية عشر سنوات قد يفرغها من مضمونها</title>
-<link>https://ar.taqadoumy.mr/archives/91521</link>
-<guid isPermaLink="false">20263ce2f37c</guid>
+<title>المندوب العام للأمن المدني وتسيير الأزمات يشارك بميلانو (إيطاليا ) في اجتماع اللجنة التوجيهية. لمشروع الدراسة متعددة البلدان. Multy country study</title>
+<link>https://alwiam.info/ar/54009</link>
+<guid isPermaLink="false">c9aa59f15f76</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+</item>
+<item>
+<title>الموجز الإخباري 12/12/2026</title>
+<link>https://ar.taqadoumy.mr/archives/91495</link>
+<guid isPermaLink="false">2e073bbab3dd</guid>
 <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
 <dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — قال خبير المحاسبة مولاي ولد گواد إن تأخر نشر التقارير الرقابية عشر سنوات قد يفرغها من مضمونها ويحد من فعاليتها في مكافحة الفساد، مشيرا إلى أن تقارير محكمة الحسابات والمفتشية العامة للدولة ظلت في السابق محاطة بسرية تامة، قبل أن يتم نشرها خلال السنوات الأخيرة. وأوضح گواد، خلال ندوة نظمها حزب الإنصاف مساء اليوم، أن […] The post خبير المحاسبة ولد گواد: تأخر نشر التقارير الرقابية عشر سنوات قد يفرغها من مضمونها appeared first on صحيفة تقدمي الألكترونية .</description>
+<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 12/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+</item>
+<item>
+<title>سبع سنوات من محاربة الفساد.. حزب الإنصاف أمام اختبار الحصيلة</title>
+<link>https://ar.taqadoumy.mr/archives/91503</link>
+<guid isPermaLink="false">f623dcebb049</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — يضع حزب الإنصاف الحاكم، بعد قليل، تجربة سبع سنوات من الحكم تحت مجهر النقاش، من خلال ندوة سياسية وفكرية اختار لها عنوان «محاربة الفساد.. حصيلة سبع سنوات من الإصلاح وتحصين دولة المؤسسات». ويكتسي اختيار الحزب لمفهوم «الحصيلة» أهمية خاصة، إذ يتجاوز الحديث عن النوايا والتعهدات السياسية إلى تقييم النتائج وقياس أثر السياسات المتبعة في حماية […] The post سبع سنوات من محاربة الفساد.. حزب الإنصاف أمام اختبار الحصيلة appeared first on صحيفة تقدمي الألكترونية .</description>
 <category>حوكمة وشفافية</category>
 <category>صحة</category>
-<category>عدالة</category>
 </item>
 <item>
 <title>رابطة تراث آدرار تطرح خطة لتنمية الولاية وتبحث عن شركاء لتنفيذها</title>
@@ -393,40 +572,15 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>سبع سنوات من محاربة الفساد.. حزب الإنصاف أمام اختبار الحصيلة</title>
-<link>https://ar.taqadoumy.mr/archives/91503</link>
-<guid isPermaLink="false">f623dcebb049</guid>
+<title>خبير المحاسبة ولد گواد: تأخر نشر التقارير الرقابية عشر سنوات قد يفرغها من مضمونها</title>
+<link>https://ar.taqadoumy.mr/archives/91521</link>
+<guid isPermaLink="false">20263ce2f37c</guid>
 <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
 <dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — يضع حزب الإنصاف الحاكم، بعد قليل، تجربة سبع سنوات من الحكم تحت مجهر النقاش، من خلال ندوة سياسية وفكرية اختار لها عنوان «محاربة الفساد.. حصيلة سبع سنوات من الإصلاح وتحصين دولة المؤسسات». ويكتسي اختيار الحزب لمفهوم «الحصيلة» أهمية خاصة، إذ يتجاوز الحديث عن النوايا والتعهدات السياسية إلى تقييم النتائج وقياس أثر السياسات المتبعة في حماية […] The post سبع سنوات من محاربة الفساد.. حزب الإنصاف أمام اختبار الحصيلة appeared first on صحيفة تقدمي الألكترونية .</description>
+<description>صحيفة تقدمي الإلكترونية — قال خبير المحاسبة مولاي ولد گواد إن تأخر نشر التقارير الرقابية عشر سنوات قد يفرغها من مضمونها ويحد من فعاليتها في مكافحة الفساد، مشيرا إلى أن تقارير محكمة الحسابات والمفتشية العامة للدولة ظلت في السابق محاطة بسرية تامة، قبل أن يتم نشرها خلال السنوات الأخيرة. وأوضح گواد، خلال ندوة نظمها حزب الإنصاف مساء اليوم، أن […] The post خبير المحاسبة ولد گواد: تأخر نشر التقارير الرقابية عشر سنوات قد يفرغها من مضمونها appeared first on صحيفة تقدمي الألكترونية .</description>
 <category>حوكمة وشفافية</category>
 <category>صحة</category>
-</item>
-<item>
-<title>الموجز الإخباري 12/12/2026</title>
-<link>https://ar.taqadoumy.mr/archives/91495</link>
-<guid isPermaLink="false">2e073bbab3dd</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 12/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-</item>
-<item>
-<title>المندوب العام للأمن المدني وتسيير الأزمات يشارك بميلانو (إيطاليا ) في اجتماع اللجنة التوجيهية. لمشروع الدراسة متعددة البلدان. Multy country study</title>
-<link>https://alwiam.info/ar/54009</link>
-<guid isPermaLink="false">c9aa59f15f76</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-</item>
-<item>
-<title>Coastline evolution and erosion control works at Friendship port in Mauritania</title>
-<link>http://slsy.nhri.cn/article/id/201506014</link>
-<guid isPermaLink="false">2fc67de3e1ec</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Shuili Shuiyun Gongcheng Xuebao</dc:creator>
-<description>Shuili Shuiyun Gongcheng Xuebao — journal-article — The Friendship port(port of Nouakchott) in Mauritania is located on the east coast of the Atlantic Ocean,a typical sandy beach having mean sediment diameter 0.25 mm.Tidal currents are weak,while strong longshore transport from the north to the south induced by wave actions plays a main role in sediment movement.Previous studies show that the annual longshore sediment transport was about one million cubic meters.The construction of the port intercepted longshore sediment transport,which caused serious upstream accretion and downstream erosion and changed the original straight coastline.To…</description>
-<category>بيئة</category>
+<category>عدالة</category>
 </item>
 <item>
 <title>Multifactorial determinants associated with polycystic ovary syndrome among women in North Africa: A systematic review</title>
@@ -438,21 +592,58 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>Towards a thriving Maghreb: How UN support for Morocco’s Autonomy Plan could transform regional trade and growth</title>
-<link>https://www.frontiersin.org/articles/10.3389/fpos.2026.1935714/full</link>
-<guid isPermaLink="false">2c2e65dfa938</guid>
+<title>Distribution of nutritional, behavioral and BMI-based anthropometric indicators related to cancer risk among adults in a quota-based sample in Nouakchott, Mauritania: A cross-sectional study</title>
+<link>https://doi.org/10.1371/journal.pone.0351016</link>
+<guid isPermaLink="false">e5e39e837716</guid>
 <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Frontiers in Political Science</dc:creator>
-<description>Frontiers in Political Science — journal-article — This article analyzes the potential economic effects of a lasting settlement of the Moroccan Sahara dispute, as outlined by United Nations Security Council Resolution 2797, which takes Morocco’s 2007 Autonomy Proposal as a basis for negotiations, on economic integration within the Arab Maghreb Union (AMU). The methodology combines a gravity model, estimating the gap between observed and potential intra-Maghreb trade, and a dynamic computable general equilibrium (CGE) model (PEP-w-t, GTAP v11) covering the four AMU members represented as distinct regions in GTAP 11—Morocco, Algeria, Tunisia,…</description>
-<category>اقتصاد</category>
+<dc:creator>Public Library of Science (PLoS)</dc:creator>
+<description>Public Library of Science (PLoS) — journal-article — Background Cancer is a growing public health challenge in low- and middle-income countries undergoing nutritional transition. In Mauritania, population-based data on modifiable risk factors associated with cancer remain limited. Objective To describe nutritional, behavioral and BMI indicators among adults in a quota-based sample in Nouakchott. Methods This cross-sectional study included 1,000 adults recruited in the three wilayas using household visits and age- and sex-quota targets. Households were approached along field routes in four operational zones per moughataa; individual selection…</description>
+<category>صحة</category>
+<category>مجتمع</category>
 </item>
 <item>
-<title>نواذيبو تحتضن اجتماعا تحسيسيا حاشدا برئاسة المنسق الدائم لحزب الإنصاف يرب ولد المانه تمهيدا لزيارة فخامة الرئيس ( تقرير مصور لموفد الوئام )</title>
-<link>https://alwiam.info/ar/53989</link>
-<guid isPermaLink="false">73bc6e7a8a30</guid>
+<title>De l’architecture tissée au bâti ventilé : variations saisonnières de l’habitat nomade maure et des pratiques de confort en Mauritanie</title>
+<link>https://doi.org/10.3917/ousa.022.0017</link>
+<guid isPermaLink="false">fc9abb7c64cf</guid>
 <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
+<dc:creator>CAIRN.INFO</dc:creator>
+<description>CAIRN.INFO — journal-article — Cet article interroge les conceptions et pratiques du confort thermique chez les pasteurs nomades maures de Mauritanie. Documentées lors d’un long terrain ethnographique en 1999 et 2000, les adaptations de la tente noire aux conditions climatiques supposent toute une palette de gestes et de dispositions techniques quotidiennes qui font du vélum et des parois qui l’entourent une réponse architecturale singulière aux perceptions du chaud et du froid dans cette société. Elles supposent également le recours à des habitats alternatifs au fil des saisons et des périodes de sédentarité plus ou moins…</description>
+</item>
+<item>
+<title>Combler les lacunes et forger les aspirations : l’initiative Relance pour élargir les possibilités d’éducation et d’emploi pour les jeunes au Tchad et en Mauritanie, Groupe de la Banque mondiale, 2025</title>
+<link>https://www.wathi.org/wathinotes-systemes-educatifs/combler-les-lacunes-et-forger-les-aspirations-linitiative-relance-pour-elargir-les-possibilites-deducation-et-demploi-pour-les-jeunes-au-tchad-et-en-mauritanie-groupe-de/</link>
+<guid isPermaLink="false">9abadaf5641a</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>WATHI</dc:creator>
+<description>واثي — Auteur: Groupe de la Banque mondiale Site de publication: Groupe de la Banque mondiale Type de publication : Article Date de publication : Mars 2025 Lien vers le document original La Banque mondiale a approuvé le Projet d’intervention régionale du Sahel pour l’apprentissage et la collaboration dans l’éducation , une initiative phare conçue... L’article Combler les lacunes et forger les aspirations : l’initiative Relance pour élargir les possibilités d’éducation et d’emploi pour les jeunes au Tchad et en Mauritanie, Groupe de la Banque mondiale, 2025 est apparu en premier sur WATHI .</description>
+<category>اقتصاد</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>سبع سنوات من «التآزر»… حفل يروي حصيلة العمل وأثره في حياة الناس</title>
+<link>https://www.alakhbar.info/6b1c16db934dd60001c2e2a5/</link>
+<guid isPermaLink="false">a81ef3d04bbe</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — في حفل الذكرى السابعة لإنشاء المندوبية العامة للتضامن الوط</description>
+<category>مجتمع</category>
+</item>
+<item>
+<title>ولد الرباني: مراجعة المعاشات من أهم القرارات بعهد غزواني</title>
+<link>https://www.alakhbar.info/6b1bf566ddd2a700013fed45/</link>
+<guid isPermaLink="false">83f9949ccd82</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) - وصف الأمين العام للكونفدرالية الوطنية للش</description>
+</item>
+<item>
+<title>الموجز الإخباري 11/12/2026</title>
+<link>https://ar.taqadoumy.mr/archives/91460</link>
+<guid isPermaLink="false">db5dc5e78f63</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 11/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
 </item>
 <item>
 <title>شركة أسترالية تعلن مؤشرات جديدة للنحاس في مشروع استكشافي بجنوب موريتانيا</title>
@@ -468,58 +659,21 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>الموجز الإخباري 11/12/2026</title>
-<link>https://ar.taqadoumy.mr/archives/91460</link>
-<guid isPermaLink="false">db5dc5e78f63</guid>
+<title>نواذيبو تحتضن اجتماعا تحسيسيا حاشدا برئاسة المنسق الدائم لحزب الإنصاف يرب ولد المانه تمهيدا لزيارة فخامة الرئيس ( تقرير مصور لموفد الوئام )</title>
+<link>https://alwiam.info/ar/53989</link>
+<guid isPermaLink="false">73bc6e7a8a30</guid>
 <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري 11/12/2026 appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
 </item>
 <item>
-<title>ولد الرباني: مراجعة المعاشات من أهم القرارات بعهد غزواني</title>
-<link>https://www.alakhbar.info/6b1bf566ddd2a700013fed45/</link>
-<guid isPermaLink="false">83f9949ccd82</guid>
+<title>Towards a thriving Maghreb: How UN support for Morocco’s Autonomy Plan could transform regional trade and growth</title>
+<link>https://www.frontiersin.org/articles/10.3389/fpos.2026.1935714/full</link>
+<guid isPermaLink="false">2c2e65dfa938</guid>
 <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) - وصف الأمين العام للكونفدرالية الوطنية للش</description>
-</item>
-<item>
-<title>سبع سنوات من «التآزر»… حفل يروي حصيلة العمل وأثره في حياة الناس</title>
-<link>https://www.alakhbar.info/6b1c16db934dd60001c2e2a5/</link>
-<guid isPermaLink="false">a81ef3d04bbe</guid>
-<pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — في حفل الذكرى السابعة لإنشاء المندوبية العامة للتضامن الوط</description>
-<category>مجتمع</category>
-</item>
-<item>
-<title>Combler les lacunes et forger les aspirations : l’initiative Relance pour élargir les possibilités d’éducation et d’emploi pour les jeunes au Tchad et en Mauritanie, Groupe de la Banque mondiale, 2025</title>
-<link>https://www.wathi.org/wathinotes-systemes-educatifs/combler-les-lacunes-et-forger-les-aspirations-linitiative-relance-pour-elargir-les-possibilites-deducation-et-demploi-pour-les-jeunes-au-tchad-et-en-mauritanie-groupe-de/</link>
-<guid isPermaLink="false">9abadaf5641a</guid>
-<pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>WATHI</dc:creator>
-<description>واثي — Auteur: Groupe de la Banque mondiale Site de publication: Groupe de la Banque mondiale Type de publication : Article Date de publication : Mars 2025 Lien vers le document original La Banque mondiale a approuvé le Projet d’intervention régionale du Sahel pour l’apprentissage et la collaboration dans l’éducation , une initiative phare conçue... L’article Combler les lacunes et forger les aspirations : l’initiative Relance pour élargir les possibilités d’éducation et d’emploi pour les jeunes au Tchad et en Mauritanie, Groupe de la Banque mondiale, 2025 est apparu en premier sur WATHI .</description>
+<dc:creator>Frontiers in Political Science</dc:creator>
+<description>Frontiers in Political Science — journal-article — This article analyzes the potential economic effects of a lasting settlement of the Moroccan Sahara dispute, as outlined by United Nations Security Council Resolution 2797, which takes Morocco’s 2007 Autonomy Proposal as a basis for negotiations, on economic integration within the Arab Maghreb Union (AMU). The methodology combines a gravity model, estimating the gap between observed and potential intra-Maghreb trade, and a dynamic computable general equilibrium (CGE) model (PEP-w-t, GTAP v11) covering the four AMU members represented as distinct regions in GTAP 11—Morocco, Algeria, Tunisia,…</description>
 <category>اقتصاد</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>De l’architecture tissée au bâti ventilé : variations saisonnières de l’habitat nomade maure et des pratiques de confort en Mauritanie</title>
-<link>https://doi.org/10.3917/ousa.022.0017</link>
-<guid isPermaLink="false">fc9abb7c64cf</guid>
-<pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>CAIRN.INFO</dc:creator>
-<description>CAIRN.INFO — journal-article — Cet article interroge les conceptions et pratiques du confort thermique chez les pasteurs nomades maures de Mauritanie. Documentées lors d’un long terrain ethnographique en 1999 et 2000, les adaptations de la tente noire aux conditions climatiques supposent toute une palette de gestes et de dispositions techniques quotidiennes qui font du vélum et des parois qui l’entourent une réponse architecturale singulière aux perceptions du chaud et du froid dans cette société. Elles supposent également le recours à des habitats alternatifs au fil des saisons et des périodes de sédentarité plus ou moins…</description>
-</item>
-<item>
-<title>Distribution of nutritional, behavioral and BMI-based anthropometric indicators related to cancer risk among adults in a quota-based sample in Nouakchott, Mauritania: A cross-sectional study</title>
-<link>https://doi.org/10.1371/journal.pone.0351016</link>
-<guid isPermaLink="false">e5e39e837716</guid>
-<pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Public Library of Science (PLoS)</dc:creator>
-<description>Public Library of Science (PLoS) — journal-article — Background Cancer is a growing public health challenge in low- and middle-income countries undergoing nutritional transition. In Mauritania, population-based data on modifiable risk factors associated with cancer remain limited. Objective To describe nutritional, behavioral and BMI indicators among adults in a quota-based sample in Nouakchott. Methods This cross-sectional study included 1,000 adults recruited in the three wilayas using household visits and age- and sex-quota targets. Households were approached along field routes in four operational zones per moughataa; individual selection…</description>
-<category>صحة</category>
-<category>مجتمع</category>
 </item>
 <item>
 <title>La seguridad en el Sahel Occidental: de la cooperación euroafricana a la Alianza de los Estados del Sahel</title>
@@ -530,28 +684,90 @@
 <description>Perspectivas en Inteligencia — article</description>
 </item>
 <item>
-<title>UNHCR Mauritania - Economic Inclusion Factsheet - December 2026</title>
-<link>https://reliefweb.int/report/mauritania/unhcr-mauritania-economic-inclusion-factsheet-december-2026</link>
-<guid isPermaLink="false">1a3bed1f01b9</guid>
+<title>UNHCR Mauritanie - Point de situation opérationnel | Trimestre 3 2026</title>
+<link>https://data.unhcr.org/en/documents/details/125191</link>
+<guid isPermaLink="false">306ac33e8741</guid>
 <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UN High Commissioner for Refugees</dc:creator>
-<description>UN High Commissioner for Refugees — CONTEXT UNHCR Mauritania works to include refugees in national systems so they can access economic opportunities, become self-reliant and live in dignity. This is a stated priority of the Government, reaffirmed at the 2019 and 2023 Global Refugee Forums and reflected in the National Financial Inclusion Strategy 2023–2028, which explicitly targets displaced populations. Refugees are an asset for the local economy. 42% are of working age, a significant stock of skills and human capital. Refugees already contribute to local and national economic development through increased demand for goods and …</description>
-<category>حقوق الإنسان</category>
-<category>تنمية</category>
+<dc:creator>UNHCR</dc:creator>
+<description>المفوضية السامية للأمم المتحدة لشؤون اللاجئين — La région de Hodh Chargui (HEC) accueille plus de 290 000 réfugiés, originaires principalement des régions maliennes de Tombouctou, Ségou et Mopti. Plus de 120 000 vivent dans le camp de Mbera, et un ...</description>
 <category>هجرة</category>
-<enclosure url="https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Mauritania: UNHCR Mauritanie - Stratégie pluriannuelle 2027-2030</title>
-<link>https://reliefweb.int/report/mauritania/unhcr-mauritanie-strategie-pluriannuelle-2027-2030</link>
-<guid isPermaLink="false">c36e71887c3c</guid>
+<title>UNHCR Mauritanie - Stratégie pluriannuelle 2027-2030</title>
+<link>https://data.unhcr.org/en/documents/details/125198</link>
+<guid isPermaLink="false">783e71b26ba9</guid>
 <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UN High Commissioner for Refugees</dc:creator>
-<description>UN High Commissioner for Refugees — OBJECTIF 50by35 L’initiative 50by35 du HCR vise à réduire de moitié, d’ici à 2035, le nombre de réfugiés en situation de déplacement prolongé qui dépendent de l’aide humanitaire pour leurs besoins fondamentaux. Elle cherche à réduire la dépendance à l’aide en favorisant l’inclusion, sous l’égide des gouvernements, dans les systèmes nationaux grâce à un statut légal, des documents d’identité, l’éducation et l’accès à l’emploi, tout en poursuivant des solutions durables telles que le retour volontaire, l’intégration locale, la réinstallation et des voies complémentaires. Fondamentalement, 50by35…</description>
+<dc:creator>UNHCR</dc:creator>
+<description>المفوضية السامية للأمم المتحدة لشؤون اللاجئين — L’initiative 50by35 du HCR vise à réduire de moitié, d’ici à 2035, le nombre de réfugiés en situation de déplacement prolongé qui dépendent de l’aide humanitaire pour leurs besoins fondamentaux. Elle ...</description>
 <category>تنمية</category>
 <category>هجرة</category>
+</item>
+<item>
+<title>UNHCR Mauritania - Economic Inclusion Factsheet</title>
+<link>https://data.unhcr.org/en/documents/details/125200</link>
+<guid isPermaLink="false">a2d5fbdd9f76</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>UNHCR</dc:creator>
+<description>المفوضية السامية للأمم المتحدة لشؤون اللاجئين — UNHCR Mauritania works to include refugees in national systems so they can access economic opportunities, become self-reliant and live in dignity. This is a stated priority of the Government, reaffirm...</description>
+</item>
+<item>
+<title>لجنة المالية بالجمعية الوطنية تناقش ميزانية وزارة التعليم العالي والبحث العلمي لسنة 2027</title>
+<link>https://alwiam.info/ar/53966</link>
+<guid isPermaLink="false">87d3f6fb53f1</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+<category>مالية عامة</category>
+<category>تعليم</category>
+</item>
+<item>
+<title>مالي والنيجر.. تقارير عن سقوط ضحايا مدنيين وتدمير منازل في هجومين منفصلين</title>
+<link>https://ar.taqadoumy.mr/archives/91396</link>
+<guid isPermaLink="false">9e3ee2975a43</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — أفادت معلومات ميدانية بأن ضربة نفذتها طائرة مسيّرة تابعة للجيش المالي استهدفت، صباح اليوم الخميس، تقاطع سونغوبيا على محور باندياجارا – بانكاس، في منطقة موبتي، ما أسفر عن سقوط نحو عشرة ضحايا مدنيين، جميعهم من أبناء مجتمع الدوغون. وفي النيجر، تتواصل منذ عدة أيام أعمال استهداف أفراد من الأقلية العربية المحاميد في منطقة ديفا، حيث […] The post مالي والنيجر.. تقارير عن سقوط ضحايا مدنيين وتدمير منازل في هجومين منفصلين appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>حقوق الإنسان</category>
+<category>صحة</category>
 <category>مجتمع</category>
-<enclosure url="https://reliefweb.int/attachments/c26e92ad-c96d-510b-a155-5338f5f064b8/HCR%20Mauritanie%20-%20Strate%CC%81gie%20pluriannuelle%202027-2030.pdf" type="application/pdf" length="0"/>
+</item>
+<item>
+<title>الحوض المائي الجوفي السنغالي الموريتاني وضرورة بناء قاعدة بيانات مائية وطنية مستقلة أولا</title>
+<link>https://www.alakhbar.info/6b1aaca80b61f80001a64280/</link>
+<guid isPermaLink="false">25e057d0e225</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — في الثاني من دجنبر 2026 قدمت وزيرة المياه والصرف الصحي بيانا حول</description>
+<category>صحة</category>
+<category>بيئة</category>
+</item>
+<item>
+<title>Indice national des prix à la consommation – novembre 2026</title>
+<link>https://admin.ansade.mr/publications/indice-national-des-prix-a-la-consommation-novembre-2026/</link>
+<guid isPermaLink="false">87da29989b9f</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>ANSADE</dc:creator>
+<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
+</item>
+<item>
+<title>Prevalence of Uncontrolled Secondary Hyperparathyroidism Among Patients Receiving Maintenance Hemodialysis With Limited Access to Mineral and Bone Disorder Treatments: A Cross-Sectional Study in Nouakchott, Mauritania</title>
+<link>https://doi.org/10.7759/cureus.120985</link>
+<guid isPermaLink="false">fef78e614b08</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Springer Science and Business Media LLC</dc:creator>
+<description>Springer Science and Business Media LLC — journal-article</description>
+</item>
+<item>
+<title>Mauritania: Mauritanie : Investissements responsables dans l’agriculture et les systèmes alimentaires - Les contributions de l’Agri‑accélérateur 2.0 à la cohésion sociale</title>
+<link>https://reliefweb.int/report/mauritania/mauritanie-investissements-responsables-dans-lagriculture-et-les-systemes-alimentaires-les-contributions-de-lagri-accelerateur-20-la-cohesion-sociale</link>
+<guid isPermaLink="false">987aee0f2a19</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
+<description>Food and Agriculture Organization of the United Nations — Synopsis (résumé court) L’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO), en partenariat avec l’Organisation internationale du Travail et avec le soutien du Fonds des Nations Unies pour la consolidation de la paix, a lancé le projet «Renforcement de la paix et de la résilience socioéconomique à travers la création d’emplois décents verts pour les jeunes en zones rurales et périurbaines» en Mauritanie. Mis en œuvre depuis décembre 2023, ce projet vise à renforcer la cohésion sociale et la prévention des conflits grâce à un meilleur accès aux ressources naturelles et à…</description>
+<category>تنمية</category>
+<category>عدالة</category>
+<category>مجتمع</category>
+<enclosure url="https://reliefweb.int/attachments/461173da-6bce-488d-bd23-37c2377cd84b/ce2093fr.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
 <title>Mauritania: UNHCR Mauritanie - Point de situation opérationnel | Trimestre 3 2026</title>
@@ -567,90 +783,36 @@
 <enclosure url="https://reliefweb.int/attachments/bd63af3e-d232-5d27-bff3-3358e983a9ef/Point%20de%20situation%20operationnel%20Hodh%20Chargui%20T3%202026.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Mauritania: Mauritanie : Investissements responsables dans l’agriculture et les systèmes alimentaires - Les contributions de l’Agri‑accélérateur 2.0 à la cohésion sociale</title>
-<link>https://reliefweb.int/report/mauritania/mauritanie-investissements-responsables-dans-lagriculture-et-les-systemes-alimentaires-les-contributions-de-lagri-accelerateur-20-la-cohesion-sociale</link>
-<guid isPermaLink="false">987aee0f2a19</guid>
+<title>Mauritania: UNHCR Mauritanie - Stratégie pluriannuelle 2027-2030</title>
+<link>https://reliefweb.int/report/mauritania/unhcr-mauritanie-strategie-pluriannuelle-2027-2030</link>
+<guid isPermaLink="false">c36e71887c3c</guid>
 <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
-<description>Food and Agriculture Organization of the United Nations — Synopsis (résumé court) L’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO), en partenariat avec l’Organisation internationale du Travail et avec le soutien du Fonds des Nations Unies pour la consolidation de la paix, a lancé le projet «Renforcement de la paix et de la résilience socioéconomique à travers la création d’emplois décents verts pour les jeunes en zones rurales et périurbaines» en Mauritanie. Mis en œuvre depuis décembre 2023, ce projet vise à renforcer la cohésion sociale et la prévention des conflits grâce à un meilleur accès aux ressources naturelles et à…</description>
+<dc:creator>UN High Commissioner for Refugees</dc:creator>
+<description>UN High Commissioner for Refugees — OBJECTIF 50by35 L’initiative 50by35 du HCR vise à réduire de moitié, d’ici à 2035, le nombre de réfugiés en situation de déplacement prolongé qui dépendent de l’aide humanitaire pour leurs besoins fondamentaux. Elle cherche à réduire la dépendance à l’aide en favorisant l’inclusion, sous l’égide des gouvernements, dans les systèmes nationaux grâce à un statut légal, des documents d’identité, l’éducation et l’accès à l’emploi, tout en poursuivant des solutions durables telles que le retour volontaire, l’intégration locale, la réinstallation et des voies complémentaires. Fondamentalement, 50by35…</description>
 <category>تنمية</category>
-<category>عدالة</category>
+<category>هجرة</category>
 <category>مجتمع</category>
-<enclosure url="https://reliefweb.int/attachments/461173da-6bce-488d-bd23-37c2377cd84b/ce2093fr.pdf" type="application/pdf" length="0"/>
+<enclosure url="https://reliefweb.int/attachments/c26e92ad-c96d-510b-a155-5338f5f064b8/HCR%20Mauritanie%20-%20Strate%CC%81gie%20pluriannuelle%202027-2030.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Prevalence of Uncontrolled Secondary Hyperparathyroidism Among Patients Receiving Maintenance Hemodialysis With Limited Access to Mineral and Bone Disorder Treatments: A Cross-Sectional Study in Nouakchott, Mauritania</title>
-<link>https://doi.org/10.7759/cureus.120985</link>
-<guid isPermaLink="false">fef78e614b08</guid>
+<title>UNHCR Mauritania - Economic Inclusion Factsheet - December 2026</title>
+<link>https://reliefweb.int/report/mauritania/unhcr-mauritania-economic-inclusion-factsheet-december-2026</link>
+<guid isPermaLink="false">1a3bed1f01b9</guid>
 <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Springer Science and Business Media LLC</dc:creator>
-<description>Springer Science and Business Media LLC — journal-article</description>
-</item>
-<item>
-<title>Indice national des prix à la consommation – novembre 2026</title>
-<link>https://admin.ansade.mr/publications/indice-national-des-prix-a-la-consommation-novembre-2026/</link>
-<guid isPermaLink="false">87da29989b9f</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>ANSADE</dc:creator>
-<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
-</item>
-<item>
-<title>الحوض المائي الجوفي السنغالي الموريتاني وضرورة بناء قاعدة بيانات مائية وطنية مستقلة أولا</title>
-<link>https://www.alakhbar.info/6b1aaca80b61f80001a64280/</link>
-<guid isPermaLink="false">25e057d0e225</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — في الثاني من دجنبر 2026 قدمت وزيرة المياه والصرف الصحي بيانا حول</description>
-<category>صحة</category>
-<category>بيئة</category>
-</item>
-<item>
-<title>مالي والنيجر.. تقارير عن سقوط ضحايا مدنيين وتدمير منازل في هجومين منفصلين</title>
-<link>https://ar.taqadoumy.mr/archives/91396</link>
-<guid isPermaLink="false">9e3ee2975a43</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — أفادت معلومات ميدانية بأن ضربة نفذتها طائرة مسيّرة تابعة للجيش المالي استهدفت، صباح اليوم الخميس، تقاطع سونغوبيا على محور باندياجارا – بانكاس، في منطقة موبتي، ما أسفر عن سقوط نحو عشرة ضحايا مدنيين، جميعهم من أبناء مجتمع الدوغون. وفي النيجر، تتواصل منذ عدة أيام أعمال استهداف أفراد من الأقلية العربية المحاميد في منطقة ديفا، حيث […] The post مالي والنيجر.. تقارير عن سقوط ضحايا مدنيين وتدمير منازل في هجومين منفصلين appeared first on صحيفة تقدمي الألكترونية .</description>
+<dc:creator>UN High Commissioner for Refugees</dc:creator>
+<description>UN High Commissioner for Refugees — CONTEXT UNHCR Mauritania works to include refugees in national systems so they can access economic opportunities, become self-reliant and live in dignity. This is a stated priority of the Government, reaffirmed at the 2019 and 2023 Global Refugee Forums and reflected in the National Financial Inclusion Strategy 2023–2028, which explicitly targets displaced populations. Refugees are an asset for the local economy. 42% are of working age, a significant stock of skills and human capital. Refugees already contribute to local and national economic development through increased demand for goods and …</description>
 <category>حقوق الإنسان</category>
-<category>صحة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>لجنة المالية بالجمعية الوطنية تناقش ميزانية وزارة التعليم العالي والبحث العلمي لسنة 2027</title>
-<link>https://alwiam.info/ar/53966</link>
-<guid isPermaLink="false">87d3f6fb53f1</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-<category>مالية عامة</category>
-<category>تعليم</category>
-</item>
-<item>
-<title>UNHCR Mauritania - Economic Inclusion Factsheet</title>
-<link>https://data.unhcr.org/en/documents/details/125200</link>
-<guid isPermaLink="false">a2d5fbdd9f76</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UNHCR</dc:creator>
-<description>المفوضية السامية للأمم المتحدة لشؤون اللاجئين — UNHCR Mauritania works to include refugees in national systems so they can access economic opportunities, become self-reliant and live in dignity. This is a stated priority of the Government, reaffirm...</description>
-</item>
-<item>
-<title>UNHCR Mauritanie - Stratégie pluriannuelle 2027-2030</title>
-<link>https://data.unhcr.org/en/documents/details/125198</link>
-<guid isPermaLink="false">783e71b26ba9</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UNHCR</dc:creator>
-<description>المفوضية السامية للأمم المتحدة لشؤون اللاجئين — L’initiative 50by35 du HCR vise à réduire de moitié, d’ici à 2035, le nombre de réfugiés en situation de déplacement prolongé qui dépendent de l’aide humanitaire pour leurs besoins fondamentaux. Elle ...</description>
 <category>تنمية</category>
 <category>هجرة</category>
+<enclosure url="https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>UNHCR Mauritanie - Point de situation opérationnel | Trimestre 3 2026</title>
-<link>https://data.unhcr.org/en/documents/details/125191</link>
-<guid isPermaLink="false">306ac33e8741</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UNHCR</dc:creator>
-<description>المفوضية السامية للأمم المتحدة لشؤون اللاجئين — La région de Hodh Chargui (HEC) accueille plus de 290 000 réfugiés, originaires principalement des régions maliennes de Tombouctou, Ségou et Mopti. Plus de 120 000 vivent dans le camp de Mbera, et un ...</description>
-<category>هجرة</category>
+<title>Field phenotyping of mammary conformation in lactating dromedary camels</title>
+<link>https://doi.org/10.1080/1828051x.2026.2773889</link>
+<guid isPermaLink="false">942e3b13ee95</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Italian Journal of Animal Science</dc:creator>
+<description>Italian Journal of Animal Science — article</description>
 </item>
 <item>
 <title>Appel à candidatures | Centre Jacques-Berque Bourses de mobilité d’une durée d’1 à 3 mois 2027 — LIMITE : 15/12/2026</title>
@@ -661,12 +823,12 @@
 <description>OpenEdition (OpenEdition) — other</description>
 </item>
 <item>
-<title>Field phenotyping of mammary conformation in lactating dromedary camels</title>
-<link>https://doi.org/10.1080/1828051x.2026.2773889</link>
-<guid isPermaLink="false">942e3b13ee95</guid>
+<title>Clés d'identification des moustiques adultes de la région afrotropicale, adaptée pour un usage en Afrique de l'Ouest</title>
+<link>https://doi.org/10.5281/zenodo.24034643</link>
+<guid isPermaLink="false">8a242939911f</guid>
 <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Italian Journal of Animal Science</dc:creator>
-<description>Italian Journal of Animal Science — article</description>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
 </item>
 <item>
 <title>The Child’s Right to Protection From Violence in the Sahrawi Arab Democratic Republic (SADR)</title>
@@ -678,29 +840,13 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>Clés d'identification des moustiques adultes de la région afrotropicale, adaptée pour un usage en Afrique de l'Ouest</title>
-<link>https://doi.org/10.5281/zenodo.24034643</link>
-<guid isPermaLink="false">8a242939911f</guid>
+<title>منتخب السيدات يدخل تصنيف الفيفا لأول مرة</title>
+<link>https://ar.taqadoumy.mr/archives/91342</link>
+<guid isPermaLink="false">a524c6ad90ac</guid>
 <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
-</item>
-<item>
-<title>A Comparative Investigation on the Rights of Non- Muslims in the Constitutions of Iran and Pakistan</title>
-<link>https://jsr.usb.ac.ir/article_622_3871bd64012152bfb53fdf04b401193f.pdf</link>
-<guid isPermaLink="false">167869ab1bef</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>مطالعات شبه قاره</dc:creator>
-<description>مطالعات شبه قاره — journal-article — One of the important issues facing the Islamic world today which is essential to be discussed and critiqued is how to communicate and coexist with non- Muslims, concerning various aspects: political, cultural, economic, legal and so on. For example, from among the four countries which are Islamic republics (Iran, Pakistan, Afghanistan and Mauritania), it seems that the investigation of the attitude of the constitutions of the two countries of Iran and Pakistan- whose laws are in accordance and in coordination with Islam more than others- towards this issue is necessary. The constitutions of…</description>
-<category>عدالة</category>
-</item>
-<item>
-<title>دراسة علمية تحذر من ظاهرة خفية تهدد تنوع أفكار أنظمة الذكاء الاصطناعي</title>
-<link>https://alwiam.info/ar/53935</link>
-<guid isPermaLink="false">aa34ba6de9f0</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — دخل المنتخب الموريتاني لكرة القدم للسيدات، للمرة الأولى في تاريخه، التصنيف العالمي للاتحاد الدولي لكرة القدم (فيفا)، محتلاً المركز 166 عالمياً، وفق التصنيف الصادر في 7 ديسمبر 2026. وأعلن الاتحاد الموريتاني لكرة القدم دخول المنتخب التصنيف الدولي، في خطوة تمثل محطة جديدة في مسار تطوير كرة القدم النسائية في موريتانيا، وتعكس الجهود المبذولة لتعزيز حضور […] The post منتخب السيدات يدخل تصنيف الفيفا لأول مرة appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
 </item>
 <item>
 <title>موريتانيا: توقعات بارتفاع عائدات الموارد الطبيعية إلى 43.38 مليار أوقية في 2027</title>
@@ -715,13 +861,21 @@
 <category>عدالة</category>
 </item>
 <item>
-<title>منتخب السيدات يدخل تصنيف الفيفا لأول مرة</title>
-<link>https://ar.taqadoumy.mr/archives/91342</link>
-<guid isPermaLink="false">a524c6ad90ac</guid>
+<title>دراسة علمية تحذر من ظاهرة خفية تهدد تنوع أفكار أنظمة الذكاء الاصطناعي</title>
+<link>https://alwiam.info/ar/53935</link>
+<guid isPermaLink="false">aa34ba6de9f0</guid>
 <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — دخل المنتخب الموريتاني لكرة القدم للسيدات، للمرة الأولى في تاريخه، التصنيف العالمي للاتحاد الدولي لكرة القدم (فيفا)، محتلاً المركز 166 عالمياً، وفق التصنيف الصادر في 7 ديسمبر 2026. وأعلن الاتحاد الموريتاني لكرة القدم دخول المنتخب التصنيف الدولي، في خطوة تمثل محطة جديدة في مسار تطوير كرة القدم النسائية في موريتانيا، وتعكس الجهود المبذولة لتعزيز حضور […] The post منتخب السيدات يدخل تصنيف الفيفا لأول مرة appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+</item>
+<item>
+<title>A Comparative Investigation on the Rights of Non- Muslims in the Constitutions of Iran and Pakistan</title>
+<link>https://jsr.usb.ac.ir/article_622_3871bd64012152bfb53fdf04b401193f.pdf</link>
+<guid isPermaLink="false">167869ab1bef</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>مطالعات شبه قاره</dc:creator>
+<description>مطالعات شبه قاره — journal-article — One of the important issues facing the Islamic world today which is essential to be discussed and critiqued is how to communicate and coexist with non- Muslims, concerning various aspects: political, cultural, economic, legal and so on. For example, from among the four countries which are Islamic republics (Iran, Pakistan, Afghanistan and Mauritania), it seems that the investigation of the attitude of the constitutions of the two countries of Iran and Pakistan- whose laws are in accordance and in coordination with Islam more than others- towards this issue is necessary. The constitutions of…</description>
+<category>عدالة</category>
 </item>
 <item>
 <title>Arab Countries’ Progress Toward the SDGs: A Cluster-Based Assessment (2016–2024)</title>
@@ -732,12 +886,13 @@
 <description>Review of Futures Markets — article</description>
 </item>
 <item>
-<title>سحل النخبة الموريتاني 1957-2026 Registre des élites mauritaniennes, 1957–2026 . Mauritanian Elite Register, 1957–2026</title>
-<link>https://doi.org/10.5281/zenodo.24863189</link>
-<guid isPermaLink="false">f53d23f6436f</guid>
+<title>Final Environmental and Social Systems Assessment (ESSA) - Mauritania Public Spending Efficiency - P506443</title>
+<link>http://documents.worldbank.org/curated/en/099120826191638671</link>
+<guid isPermaLink="false">2dc3690e46d7</guid>
 <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — dataset</description>
+<dc:creator>World Bank</dc:creator>
+<description>البنك الدولي — Program-for-Results Environmental and Social Systems Assessment</description>
+<enclosure url="https://documents.worldbank.org/curated/en/099120826191638671/pdf/P506443-6882da2b-e910-4a14-9d3c-3976bea29675.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
 <title>UNHCR Mauritania - Hodh Chargui Operational Update, Quarter 3 2026 | Bassikounou Sub-Office and Néma Field Unit</title>
@@ -754,55 +909,45 @@
 <enclosure url="https://reliefweb.int/attachments/27aa7361-d748-5184-88d9-e08e5879f4a2/Operational%20Update%20Q3%20-%20HEC%20-%20Revised.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Final Environmental and Social Systems Assessment (ESSA) - Mauritania Public Spending Efficiency - P506443</title>
-<link>http://documents.worldbank.org/curated/en/099120826191638671</link>
-<guid isPermaLink="false">2dc3690e46d7</guid>
+<title>سحل النخبة الموريتاني 1957-2026 Registre des élites mauritaniennes, 1957–2026 . Mauritanian Elite Register, 1957–2026</title>
+<link>https://doi.org/10.5281/zenodo.24863189</link>
+<guid isPermaLink="false">f53d23f6436f</guid>
 <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Bank</dc:creator>
-<description>البنك الدولي — Program-for-Results Environmental and Social Systems Assessment</description>
-<enclosure url="https://documents.worldbank.org/curated/en/099120826191638671/pdf/P506443-6882da2b-e910-4a14-9d3c-3976bea29675.pdf" type="application/pdf" length="0"/>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — dataset</description>
 </item>
 <item>
-<title>Mauritania: MSF calls for the expansion of safe and legal migration pathways along the Atlantic route</title>
-<link>https://reliefweb.int/report/mauritania/msf-calls-expansion-safe-and-legal-migration-pathways-along-atlantic-route</link>
-<guid isPermaLink="false">3a7e4da217e8</guid>
+<title>Report of the 2026 meeting of the Joint Scientific Committee to the EU-Mauritania Sustainable Fisheries Partnership Agreement (in French)</title>
+<link>https://oceans-and-fisheries.ec.europa.eu/publications/report-2026-meeting-joint-scientific-committee-eu-mauritania-sustainable-fisheries-partnership_en</link>
+<guid isPermaLink="false">89c13c9c1427</guid>
 <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Médecins Sans Frontières</dc:creator>
-<description>Médecins Sans Frontières — People continue to disembark in Mauritania and Senegal, after attempting to cross the Atlantic migration route to Canary Islands. Our teams are assisting people as they arrive on land, oftentimes after having been stranded at sea for days. States must prioritise safe and legal alternatives for migration, so that lives and respect for human dignity are at the heart of their migration response. Nouakchott — Since 1 October till the end of November 2026, Médecins Sans Frontières (MSF) teams have assisted more than 12,000 survivors from boats in distress in Dakar, Senegal , and in Nouadhibou, Maur…</description>
+<dc:creator>European Commission DG MARE</dc:creator>
+<description>المفوضية الأوروبية — المديرية العامة للشؤون البحرية ومصايد الأسماك</description>
+</item>
+<item>
+<title>UNHCR Mauritania - Hodh Chargui Operational Update | Q3 2026</title>
+<link>https://data.unhcr.org/en/documents/details/125179</link>
+<guid isPermaLink="false">3c327dfb845a</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>UNHCR</dc:creator>
+<description>المفوضية السامية للأمم المتحدة لشؤون اللاجئين — Hodh Chargui hosts over 290,000 refugees from Mali, living alongside Mauritanian communities and sharing the same services and resources. Almost fifteen years on, the response is shifting from emergen...</description>
+</item>
+<item>
+<title>Test publication Hermes</title>
+<link>https://bo.bcm.mr/fr/jsonapi/node/actualites/88fa28ae-06f6-4e7b-a8bc-22ece3c815f5?resourceVersion=id%3A2447</link>
+<guid isPermaLink="false">a93eb8dca0ff</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Banque Centrale de Mauritanie</dc:creator>
+<description>البنك المركزي الموريتاني — actualité</description>
+</item>
+<item>
+<title>لجنة فنية تصادق على خطة لإدراج حقوق الإنسان في المناهج التربوية</title>
+<link>https://alwiam.info/ar/53908</link>
+<guid isPermaLink="false">8d874e968f9c</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
 <category>حقوق الإنسان</category>
-<category>صحة</category>
-<category>هجرة</category>
-<category>عدالة</category>
-</item>
-<item>
-<title>Algeria: Desert Locust Bulletin 578 (7 December 2026)</title>
-<link>https://reliefweb.int/report/algeria/desert-locust-bulletin-578-7-december-2026</link>
-<guid isPermaLink="false">9302b554f747</guid>
-<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
-<description>Food and Agriculture Organization of the United Nations — OUTBREAK DEVELOPS IN NORTHWESTERN AFRICA In November, an outbreak developed in western Mauritania, where hopper bands and groups formed and fledging led to the formation of several immature groups, some of which started to mature. Breeding also occurred in Western Sahara, where mature adult groups were copulating and laying, and hopper groups formed. Solitarious adults were present in northwestern Mauritania, southern Algeria and Niger, while no locusts were seen in Libya and Tunisia. No surveys were carried out in Mali and Chad. During the forecast period, a second generation of breeding is l…</description>
-<category>تعليم</category>
-<category>بيئة</category>
-<enclosure url="https://reliefweb.int/attachments/8aef5ce2-09c2-43bb-9ea5-f3cd7a9576d2/DL578e.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>وزير الاقتصاد: سياسة الحكومة تقوم على الحد من آثار التضخم</title>
-<link>https://www.alakhbar.info/6b1803668901950001afd9fa/</link>
-<guid isPermaLink="false">6418df9975e4</guid>
-<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار(نواكشوط) - قال وزير الشؤون الاقتصادية والتنمية محمدو</description>
-<category>اقتصاد</category>
-<category>تنمية</category>
-</item>
-<item>
-<title>تقرير أمني: موريتانيا تخشى التحول إلى ساحة مواجهة بين المغرب والبوليساريو</title>
-<link>https://ar.taqadoumy.mr/archives/91239</link>
-<guid isPermaLink="false">5c526781ae2d</guid>
-<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — قالت منصة «Digital Shield» الإسبانية، المتخصصة في الأمن والدفاع والتكنولوجيا، إن موريتانيا تواجه مخاطر متزايدة من تداعيات التوتر بين المغرب وجبهة البوليساريو، محذرة من احتمال تحول أراضيها إلى ساحة خلفية للمواجهة بين الطرفين. وأشارت المنصة، في تقرير نشرته اليوم الثلاثاء، أعده رامون كويردا ريفا، وهو ضابط عسكري سابق وخبير أمني بحسب تعريف الموقع، إلى أن […] The post تقرير أمني: موريتانيا تخشى التحول إلى ساحة مواجهة بين المغرب والبوليساريو appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
 </item>
 <item>
 <title>دراسة أوروبية: موريتانيا تمثل عائقاً جغرافياً أمام وصول دول تحالف الساحل إلى المحيط الأطلسي عبر المغرب</title>
@@ -816,37 +961,46 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>لجنة فنية تصادق على خطة لإدراج حقوق الإنسان في المناهج التربوية</title>
-<link>https://alwiam.info/ar/53908</link>
-<guid isPermaLink="false">8d874e968f9c</guid>
+<title>تقرير أمني: موريتانيا تخشى التحول إلى ساحة مواجهة بين المغرب والبوليساريو</title>
+<link>https://ar.taqadoumy.mr/archives/91239</link>
+<guid isPermaLink="false">5c526781ae2d</guid>
 <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — قالت منصة «Digital Shield» الإسبانية، المتخصصة في الأمن والدفاع والتكنولوجيا، إن موريتانيا تواجه مخاطر متزايدة من تداعيات التوتر بين المغرب وجبهة البوليساريو، محذرة من احتمال تحول أراضيها إلى ساحة خلفية للمواجهة بين الطرفين. وأشارت المنصة، في تقرير نشرته اليوم الثلاثاء، أعده رامون كويردا ريفا، وهو ضابط عسكري سابق وخبير أمني بحسب تعريف الموقع، إلى أن […] The post تقرير أمني: موريتانيا تخشى التحول إلى ساحة مواجهة بين المغرب والبوليساريو appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+</item>
+<item>
+<title>وزير الاقتصاد: سياسة الحكومة تقوم على الحد من آثار التضخم</title>
+<link>https://www.alakhbar.info/6b1803668901950001afd9fa/</link>
+<guid isPermaLink="false">6418df9975e4</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار(نواكشوط) - قال وزير الشؤون الاقتصادية والتنمية محمدو</description>
+<category>اقتصاد</category>
+<category>تنمية</category>
+</item>
+<item>
+<title>Algeria: Desert Locust Bulletin 578 (7 December 2026)</title>
+<link>https://reliefweb.int/report/algeria/desert-locust-bulletin-578-7-december-2026</link>
+<guid isPermaLink="false">9302b554f747</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
+<description>Food and Agriculture Organization of the United Nations — OUTBREAK DEVELOPS IN NORTHWESTERN AFRICA In November, an outbreak developed in western Mauritania, where hopper bands and groups formed and fledging led to the formation of several immature groups, some of which started to mature. Breeding also occurred in Western Sahara, where mature adult groups were copulating and laying, and hopper groups formed. Solitarious adults were present in northwestern Mauritania, southern Algeria and Niger, while no locusts were seen in Libya and Tunisia. No surveys were carried out in Mali and Chad. During the forecast period, a second generation of breeding is l…</description>
+<category>تعليم</category>
+<category>بيئة</category>
+<enclosure url="https://reliefweb.int/attachments/8aef5ce2-09c2-43bb-9ea5-f3cd7a9576d2/DL578e.pdf" type="application/pdf" length="0"/>
+</item>
+<item>
+<title>Mauritania: MSF calls for the expansion of safe and legal migration pathways along the Atlantic route</title>
+<link>https://reliefweb.int/report/mauritania/msf-calls-expansion-safe-and-legal-migration-pathways-along-atlantic-route</link>
+<guid isPermaLink="false">3a7e4da217e8</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Médecins Sans Frontières</dc:creator>
+<description>Médecins Sans Frontières — People continue to disembark in Mauritania and Senegal, after attempting to cross the Atlantic migration route to Canary Islands. Our teams are assisting people as they arrive on land, oftentimes after having been stranded at sea for days. States must prioritise safe and legal alternatives for migration, so that lives and respect for human dignity are at the heart of their migration response. Nouakchott — Since 1 October till the end of November 2026, Médecins Sans Frontières (MSF) teams have assisted more than 12,000 survivors from boats in distress in Dakar, Senegal , and in Nouadhibou, Maur…</description>
 <category>حقوق الإنسان</category>
-</item>
-<item>
-<title>Test publication Hermes</title>
-<link>https://bo.bcm.mr/fr/jsonapi/node/actualites/88fa28ae-06f6-4e7b-a8bc-22ece3c815f5?resourceVersion=id%3A2447</link>
-<guid isPermaLink="false">a93eb8dca0ff</guid>
-<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Banque Centrale de Mauritanie</dc:creator>
-<description>البنك المركزي الموريتاني — actualité</description>
-</item>
-<item>
-<title>UNHCR Mauritania - Hodh Chargui Operational Update | Q3 2026</title>
-<link>https://data.unhcr.org/en/documents/details/125179</link>
-<guid isPermaLink="false">3c327dfb845a</guid>
-<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UNHCR</dc:creator>
-<description>المفوضية السامية للأمم المتحدة لشؤون اللاجئين — Hodh Chargui hosts over 290,000 refugees from Mali, living alongside Mauritanian communities and sharing the same services and resources. Almost fifteen years on, the response is shifting from emergen...</description>
-</item>
-<item>
-<title>Report of the 2026 meeting of the Joint Scientific Committee to the EU-Mauritania Sustainable Fisheries Partnership Agreement (in French)</title>
-<link>https://oceans-and-fisheries.ec.europa.eu/publications/report-2026-meeting-joint-scientific-committee-eu-mauritania-sustainable-fisheries-partnership_en</link>
-<guid isPermaLink="false">89c13c9c1427</guid>
-<pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>European Commission DG MARE</dc:creator>
-<description>المفوضية الأوروبية — المديرية العامة للشؤون البحرية ومصايد الأسماك</description>
+<category>صحة</category>
+<category>هجرة</category>
+<category>عدالة</category>
 </item>
 <item>
 <title>La francophonie algérienne : le statut du français après la colonisation</title>
@@ -867,17 +1021,20 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>UNHCR Mauritania - Multi-Year Strategy 2027–2030</title>
-<link>https://reliefweb.int/report/mauritania/unhcr-mauritania-multi-year-strategy-2027-2030</link>
-<guid isPermaLink="false">a734c8b2adbd</guid>
+<title>Bayesian Hierarchical Multinomial Modeling of the Timing of the First Antenatal Care Visit across 33 Sub-Saharan African Countries</title>
+<link>https://doi.org/10.5281/zenodo.24932345</link>
+<guid isPermaLink="false">11131846bfb5</guid>
 <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UN High Commissioner for Refugees</dc:creator>
-<description>UN High Commissioner for Refugees — UNHCR Mauritania’s 2027–2030 Multi-Year Strategy translates the 50by35 ambition into a nationally anchored approach centred on protection, inclusion, self-reliance and solutions. For Mauritania, 50by35 provides a framework for translating this global ambition into a nationally owned transition. The priority is to progressively move from parallel humanitarian assistance towards sustainable inclusion in Mauritanian systems, expanding access to documentation, education, health, social protection, financial services and economic opportunities. This means working with the Government and development…</description>
-<category>حقوق الإنسان</category>
-<category>تنمية</category>
-<category>صحة</category>
-<category>تعليم</category>
-<enclosure url="https://reliefweb.int/attachments/bf80f243-dc62-5e5c-a120-5711e528c15a/UNHCR%20Mauritania%20-%20Multi-year%20strategy%202027-2030.pdf" type="application/pdf" length="0"/>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+</item>
+<item>
+<title>Nurses' knowledge of palliative care in Africa: a systematic review and meta-analysis</title>
+<link>https://doi.org/10.17605/osf.io/mdcqu</link>
+<guid isPermaLink="false">3308e28a6a32</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Open Science Framework</dc:creator>
+<description>Open Science Framework — study-registration</description>
 </item>
 <item>
 <title>World: CERF’s approach to El Niño 2026-2027, a forward-leaning approach – as of November 2026</title>
@@ -891,20 +1048,17 @@
 <enclosure url="https://reliefweb.int/attachments/9e8a9b3d-87b3-4b14-8398-4e72e3f0be83/Infographic%20-%20CERF%E2%80%99s%20Approach%20to%20El%20Ni%C3%B1o%202026-2027.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Nurses' knowledge of palliative care in Africa: a systematic review and meta-analysis</title>
-<link>https://doi.org/10.17605/osf.io/mdcqu</link>
-<guid isPermaLink="false">3308e28a6a32</guid>
+<title>UNHCR Mauritania - Multi-Year Strategy 2027–2030</title>
+<link>https://reliefweb.int/report/mauritania/unhcr-mauritania-multi-year-strategy-2027-2030</link>
+<guid isPermaLink="false">a734c8b2adbd</guid>
 <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Open Science Framework</dc:creator>
-<description>Open Science Framework — study-registration</description>
-</item>
-<item>
-<title>Bayesian Hierarchical Multinomial Modeling of the Timing of the First Antenatal Care Visit across 33 Sub-Saharan African Countries</title>
-<link>https://doi.org/10.5281/zenodo.24932345</link>
-<guid isPermaLink="false">11131846bfb5</guid>
-<pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+<dc:creator>UN High Commissioner for Refugees</dc:creator>
+<description>UN High Commissioner for Refugees — UNHCR Mauritania’s 2027–2030 Multi-Year Strategy translates the 50by35 ambition into a nationally anchored approach centred on protection, inclusion, self-reliance and solutions. For Mauritania, 50by35 provides a framework for translating this global ambition into a nationally owned transition. The priority is to progressively move from parallel humanitarian assistance towards sustainable inclusion in Mauritanian systems, expanding access to documentation, education, health, social protection, financial services and economic opportunities. This means working with the Government and development…</description>
+<category>حقوق الإنسان</category>
+<category>تنمية</category>
+<category>صحة</category>
+<category>تعليم</category>
+<enclosure url="https://reliefweb.int/attachments/bf80f243-dc62-5e5c-a120-5711e528c15a/UNHCR%20Mauritania%20-%20Multi-year%20strategy%202027-2030.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
 <title>نواذيبو تحتضن نقاش تقرير مبادرة الشفافية للصناعات الاستخراجية 2025</title>
@@ -924,21 +1078,21 @@
 <description>Zenodo (CERN European Organization for Nuclear Research) — other</description>
 </item>
 <item>
-<title>Mauritania: Administrative Division with Aggregated Population</title>
-<link>https://data.humdata.org/dataset/kontur-boundaries-mauritania</link>
-<guid isPermaLink="false">ae7c57f0f299</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Kontur</dc:creator>
-<description>Kontur — dataset — Mauritania administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata. Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://data.humdata.org/dataset/kontur-boundaries)</description>
-<category>مجتمع</category>
-</item>
-<item>
 <title>Mauritania: Population Density for 400m H3 Hexagons</title>
 <link>https://data.humdata.org/dataset/kontur-population-mauritania</link>
 <guid isPermaLink="false">1fafb5377748</guid>
 <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
 <dc:creator>Kontur</dc:creator>
 <description>Kontur — dataset — Mauritania population density for 400m H3 hexagons. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) Vector H3 hexagons with population counts at 400m resolution. Fixed up fusion of GHSL, Facebook, Microsoft Buildings, Copernicus Global Land Service Land Cover, Land Information New Zealand, and OpenStreetMap data.</description>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Mauritania: Administrative Division with Aggregated Population</title>
+<link>https://data.humdata.org/dataset/kontur-boundaries-mauritania</link>
+<guid isPermaLink="false">ae7c57f0f299</guid>
+<pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Kontur</dc:creator>
+<description>Kontur — dataset — Mauritania administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata. Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://data.humdata.org/dataset/kontur-boundaries)</description>
 <category>مجتمع</category>
 </item>
 <item>
@@ -952,23 +1106,14 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>Odette du Puigaudeau et Rachid le guépard</title>
-<link>https://journals.openedition.org/photographica/7353</link>
-<guid isPermaLink="false">5c8131073f85</guid>
+<title>ES procedures and Screening Checklist for the Mauritania equipment and goods acquisition Senegal-Mauritania Accelerating Gas Resources for Economic Transformation Project - Phase 1 (P516520)</title>
+<link>http://documents.worldbank.org/curated/en/099120426122527040</link>
+<guid isPermaLink="false">f8225fe816cd</guid>
 <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Photographica</dc:creator>
-<description>Photographica — journal-article — The Société de géographie preserves the correspondence and photographs of Odette du Puigaudeau, a woman who travelled through the African continent with her partner, Marion Sénones, between the 1930s and 1940s. Known for her reports, conferences and works, she became a professional traveller collaborating with different media outlets and scientific instances and thus making a place on the then booming photojournalistic and ethnographic scenes. The Société de géographie retains a photographic album entirely dedicated to Rachid, a cheetah the two women captured in Mauritania in 1938, adopted…</description>
-<category>صحة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>الموجز الإخباري #موريتانيا</title>
-<link>https://ar.taqadoumy.mr/archives/91071</link>
-<guid isPermaLink="false">90f86445eff3</guid>
-<pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري #موريتانيا appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
+<dc:creator>World Bank</dc:creator>
+<description>البنك الدولي — Procedure and Checklist</description>
+<category>تعدين وطاقة</category>
+<enclosure url="https://documents.worldbank.org/curated/en/099120426122527040/pdf/P516520-a04b7186-7e65-419d-9ae5-d26733246ac8.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
 <title>Mali: Rapport trimestriel du suivi des flux (avril - juin 2026)</title>
@@ -981,14 +1126,23 @@
 <enclosure url="https://reliefweb.int/attachments/be765183-7a1c-5530-8b1c-dd69194eda9b/MLI_WCA_FM_Quarterly_Dashboard_FR%20-%20Q2.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>ES procedures and Screening Checklist for the Mauritania equipment and goods acquisition Senegal-Mauritania Accelerating Gas Resources for Economic Transformation Project - Phase 1 (P516520)</title>
-<link>http://documents.worldbank.org/curated/en/099120426122527040</link>
-<guid isPermaLink="false">f8225fe816cd</guid>
+<title>الموجز الإخباري #موريتانيا</title>
+<link>https://ar.taqadoumy.mr/archives/91071</link>
+<guid isPermaLink="false">90f86445eff3</guid>
 <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Bank</dc:creator>
-<description>البنك الدولي — Procedure and Checklist</description>
-<category>تعدين وطاقة</category>
-<enclosure url="https://documents.worldbank.org/curated/en/099120426122527040/pdf/P516520-a04b7186-7e65-419d-9ae5-d26733246ac8.pdf" type="application/pdf" length="0"/>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — The post الموجز الإخباري #موريتانيا appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+</item>
+<item>
+<title>Odette du Puigaudeau et Rachid le guépard</title>
+<link>https://journals.openedition.org/photographica/7353</link>
+<guid isPermaLink="false">5c8131073f85</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Photographica</dc:creator>
+<description>Photographica — journal-article — The Société de géographie preserves the correspondence and photographs of Odette du Puigaudeau, a woman who travelled through the African continent with her partner, Marion Sénones, between the 1930s and 1940s. Known for her reports, conferences and works, she became a professional traveller collaborating with different media outlets and scientific instances and thus making a place on the then booming photojournalistic and ethnographic scenes. The Société de géographie retains a photographic album entirely dedicated to Rachid, a cheetah the two women captured in Mauritania in 1938, adopted…</description>
+<category>صحة</category>
+<category>مجتمع</category>
 </item>
 <item>
 <title>Mauritanie; Traitement réservé par les autorités nationales à leurs ressortissants de retour dans le pays</title>
@@ -998,35 +1152,6 @@
 <dc:creator>CGRS-CEDOCA – Office of the Commissioner General for Refugees and Stateless Persons (Belgium), COI unit</dc:creator>
 <description>CGRS-CEDOCA – Office of the Commissioner General for Refugees and Stateless Persons (Belgium), COI unit — CGRS-CEDOCA – Office of the Commissioner General for Refugees and Stateless Persons (Belgium), COI unit (Author) Mauritania Report on the treatment of returnees by authorities</description>
 <category>هجرة</category>
-</item>
-<item>
-<title>Contribution de l'inclusion financière à l'autonomisation des féminines entrepreneures en Mauritanie</title>
-<link>https://doi.org/10.5281/zenodo.24781438</link>
-<guid isPermaLink="false">5c904d9a71b8</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
-<enclosure url="https://zenodo.org/records/24781439/files/RRS.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Nursing Education in International Surgical Missions</title>
-<link>https://doi.org/10.17605/osf.io/d2cs4</link>
-<guid isPermaLink="false">0fe8b5ce00ff</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Open Science Framework</dc:creator>
-<description>Open Science Framework — study-registration</description>
-<category>تعليم</category>
-</item>
-<item>
-<title>World: Bi-monthly pastoral surveillance bulletin in the Sahel (N°40 / Août – Septembre 2026)</title>
-<link>https://reliefweb.int/report/world/bi-monthly-pastoral-surveillance-bulletin-sahel-ndeg40-aout-septembre-2026</link>
-<guid isPermaLink="false">1386d09d4d27</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Action contre la Faim France</dc:creator>
-<description>Action contre la Faim France — Please refer to the attached Infographic. The August–September 2026 period corresponds to the peak of the rainy season across most monitored areas. Overall, pastoral resources and water availability improved, although significant spatial disparities persisted. Pasture and water deficits remained in Niger’s pastoral belt, particularly in Diffa, Agadez, northern Tahoua and Maradi, as well as in northern Mali. In Burkina Faso, localized forage and water deficits were also reported. Livestock body condition generally improved, although concerning conditions persisted in Dodel and Balla in Senegal,…</description>
-<category>تنمية</category>
-<category>بيئة</category>
-<enclosure url="https://reliefweb.int/attachments/5ea60d6f-eaf6-410a-8533-a27f52f74050/ACF_Pastoral_Surveillance_Bulletin_Sahel_August-September_2026.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
 <title>World: Bimestriel de la surveillance pastorale au Sahel (N°40 / Août – Septembre 2026)</title>
@@ -1040,36 +1165,46 @@
 <enclosure url="https://reliefweb.int/attachments/e1d4aa19-83ec-49ee-b038-e517c84d8b13/ACF_Bulletin_surveillance_pastorale_Sahel_Aout-Septembre_2026.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Vulnérabilité des personnes en Mauritanie . Une analyse à partir des données du RGPH-5</title>
-<link>https://admin.ansade.mr/publications/vulnerabilite-des-personnes-en-mauritanie-une-analyse-a-partir-des-donnees-du-rgph-5/</link>
-<guid isPermaLink="false">67f677980213</guid>
+<title>World: Bi-monthly pastoral surveillance bulletin in the Sahel (N°40 / Août – Septembre 2026)</title>
+<link>https://reliefweb.int/report/world/bi-monthly-pastoral-surveillance-bulletin-sahel-ndeg40-aout-septembre-2026</link>
+<guid isPermaLink="false">1386d09d4d27</guid>
 <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>ANSADE</dc:creator>
-<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
-</item>
-<item>
-<title>Pauvreté non monétaire en Mauritanie</title>
-<link>https://admin.ansade.mr/publications/pauvrete-non-monetaire-en-mauritanie/</link>
-<guid isPermaLink="false">bb708e34cc9a</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>ANSADE</dc:creator>
-<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
-<category>اقتصاد</category>
-</item>
-<item>
-<title>Mise à jour des indicateurs de politique de population et des agendas internationaux (ODD)</title>
-<link>https://admin.ansade.mr/publications/mise-a-jour-des-indicateurs-de-politique-de-population-et-des-agendas-internationaux-odd/</link>
-<guid isPermaLink="false">134b544ba42f</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>ANSADE</dc:creator>
-<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
+<dc:creator>Action contre la Faim France</dc:creator>
+<description>Action contre la Faim France — Please refer to the attached Infographic. The August–September 2026 period corresponds to the peak of the rainy season across most monitored areas. Overall, pastoral resources and water availability improved, although significant spatial disparities persisted. Pasture and water deficits remained in Niger’s pastoral belt, particularly in Diffa, Agadez, northern Tahoua and Maradi, as well as in northern Mali. In Burkina Faso, localized forage and water deficits were also reported. Livestock body condition generally improved, although concerning conditions persisted in Dodel and Balla in Senegal,…</description>
 <category>تنمية</category>
-<category>مجتمع</category>
+<category>بيئة</category>
+<enclosure url="https://reliefweb.int/attachments/5ea60d6f-eaf6-410a-8533-a27f52f74050/ACF_Pastoral_Surveillance_Bulletin_Sahel_August-September_2026.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Analyse des écarts de genre basée sur les donnéess du RGPH5</title>
-<link>https://admin.ansade.mr/publications/analyse-des-ecarts-de-genre-basee-sur-les-donneess-du-rgph5/</link>
-<guid isPermaLink="false">050de17b069b</guid>
+<title>Nursing Education in International Surgical Missions</title>
+<link>https://doi.org/10.17605/osf.io/d2cs4</link>
+<guid isPermaLink="false">0fe8b5ce00ff</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Open Science Framework</dc:creator>
+<description>Open Science Framework — study-registration</description>
+<category>تعليم</category>
+</item>
+<item>
+<title>Contribution de l'inclusion financière à l'autonomisation des féminines entrepreneures en Mauritanie</title>
+<link>https://doi.org/10.5281/zenodo.24781438</link>
+<guid isPermaLink="false">5c904d9a71b8</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+<enclosure url="https://zenodo.org/records/24781439/files/RRS.pdf" type="application/pdf" length="0"/>
+</item>
+<item>
+<title>التآزر: إنجازات حافلة في حصيلة 2026 وآفاق واعدة في 2027/ الحسين ولد محنض</title>
+<link>https://alwiam.info/ar/53791</link>
+<guid isPermaLink="false">4a6dc5c13303</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+</item>
+<item>
+<title>Bulletin des statistiques de genre Mauritanie 2026</title>
+<link>https://admin.ansade.mr/publications/bulletin-des-statistiques-de-genre-mauritanie-2026/</link>
+<guid isPermaLink="false">8e2723f97fd0</guid>
 <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
 <dc:creator>ANSADE</dc:creator>
 <description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
@@ -1085,21 +1220,40 @@
 <category>تنمية</category>
 </item>
 <item>
-<title>Bulletin des statistiques de genre Mauritanie 2026</title>
-<link>https://admin.ansade.mr/publications/bulletin-des-statistiques-de-genre-mauritanie-2026/</link>
-<guid isPermaLink="false">8e2723f97fd0</guid>
+<title>Analyse des écarts de genre basée sur les donnéess du RGPH5</title>
+<link>https://admin.ansade.mr/publications/analyse-des-ecarts-de-genre-basee-sur-les-donneess-du-rgph5/</link>
+<guid isPermaLink="false">050de17b069b</guid>
 <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
 <dc:creator>ANSADE</dc:creator>
 <description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
 <category>مجتمع</category>
 </item>
 <item>
-<title>التآزر: إنجازات حافلة في حصيلة 2026 وآفاق واعدة في 2027/ الحسين ولد محنض</title>
-<link>https://alwiam.info/ar/53791</link>
-<guid isPermaLink="false">4a6dc5c13303</guid>
+<title>Mise à jour des indicateurs de politique de population et des agendas internationaux (ODD)</title>
+<link>https://admin.ansade.mr/publications/mise-a-jour-des-indicateurs-de-politique-de-population-et-des-agendas-internationaux-odd/</link>
+<guid isPermaLink="false">134b544ba42f</guid>
 <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
+<dc:creator>ANSADE</dc:creator>
+<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
+<category>تنمية</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Pauvreté non monétaire en Mauritanie</title>
+<link>https://admin.ansade.mr/publications/pauvrete-non-monetaire-en-mauritanie/</link>
+<guid isPermaLink="false">bb708e34cc9a</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>ANSADE</dc:creator>
+<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
+<category>اقتصاد</category>
+</item>
+<item>
+<title>Vulnérabilité des personnes en Mauritanie . Une analyse à partir des données du RGPH-5</title>
+<link>https://admin.ansade.mr/publications/vulnerabilite-des-personnes-en-mauritanie-une-analyse-a-partir-des-donnees-du-rgph-5/</link>
+<guid isPermaLink="false">67f677980213</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>ANSADE</dc:creator>
+<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
 </item>
 <item>
 <title>La presencia de la banca española, francesa e italiana en el norte de Africa tras la primavera árabe</title>
@@ -1118,60 +1272,27 @@
 <description>Conflict and Society — book-review</description>
 </item>
 <item>
-<title>متقدمة على القاهرة والدار البيضاء.. الرباط تتصدر تصنيف المدن الإفريقية الأكثر جاذبية</title>
-<link>https://alwiam.info/ar/53771</link>
-<guid isPermaLink="false">456dc00ac3ce</guid>
+<title>Disclosable Version of the ISR - West Africa Regional Electricity Market Program (WA-REMP) MPA Phase 1 - Mauritania Transmission Corridor Project - P505173 - Sequence No : 4</title>
+<link>http://documents.worldbank.org/curated/en/099120226172015571</link>
+<guid isPermaLink="false">020f0811e7e5</guid>
 <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
+<dc:creator>World Bank</dc:creator>
+<description>البنك الدولي — Implementation Status and Results Report</description>
+<category>اقتصاد</category>
+<category>تعدين وطاقة</category>
+<enclosure url="https://documents.worldbank.org/curated/en/099120226172015571/pdf/P505173-2910845b-21b8-4a2e-ae48-a3480258765a.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Aux portes du Sahara : comment la Mauritanie peut préserver sa souveraineté sans rompre ses équilibres régionaux. Par Ahmed Mohamed Hamada, écrivain et analyste politique</title>
-<link>https://lecalame.info/?q=node/19220</link>
-<guid isPermaLink="false">7f4882d31451</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Le Calame</dc:creator>
-<description>لو كالام</description>
-</item>
-<item>
-<title>Litige autour du navire Castelo de Zmar : des avocats et le député Youssouf Sylla dénoncent des « faux documents et des pressions sur la justice&quot;</title>
-<link>https://lecalame.info/?q=node/19222</link>
-<guid isPermaLink="false">0ad715941c00</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Le Calame</dc:creator>
-<description>لو كالام</description>
-<category>عدالة</category>
-</item>
-<item>
-<title>Senegal: Sénégal : Rapport trimestriel du suivi des flux (Période de collecte des données : 01 avril au 30 juin 2026)</title>
-<link>https://reliefweb.int/report/senegal/senegal-rapport-trimestriel-du-suivi-des-flux-periode-de-collecte-des-donnees-01-avril-au-30-juin-2026</link>
-<guid isPermaLink="false">894b3343139c</guid>
+<title>Mauritania: Plus de 100 personnes présumées mortes dans un naufrage au large de la Mauritanie : l'OIM appelle à renforcer la coopération</title>
+<link>https://reliefweb.int/report/mauritania/plus-de-100-personnes-presumees-mortes-dans-un-naufrage-au-large-de-la-mauritanie-loim-appelle-renforcer-la-cooperation</link>
+<guid isPermaLink="false">7a120ab8b08e</guid>
 <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
 <dc:creator>International Organization for Migration</dc:creator>
-<description>International Organization for Migration — Please refer to the attached Infographic.</description>
-<category>حقوق الإنسان</category>
-<enclosure url="https://reliefweb.int/attachments/ecf6427b-3c5d-57d5-9594-17c788db0357/FM_Quarterly_Dashboard_FR%20Q2.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Senegal: Stories of Migration and Resilience: Western African Atlantic Route</title>
-<link>https://reliefweb.int/report/senegal/stories-migration-and-resilience-western-african-atlantic-route</link>
-<guid isPermaLink="false">79920685f8c0</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>International Organization for Migration</dc:creator>
-<description>International Organization for Migration — The photobook Stories of Migration and Resilience is the first output of DTM’s new route-based research initiative on migration dynamics along the Western African Atlantic Route, funded by the Ministry of Foreign Affairs of Denmark through the Climate Change and Data Programme (CCMD). Through photographs taken in June 2026, it highlights stories from Mbour and Saint-Louis, two departure hubs on the Senegalese coastline, as well as Rosso, a town on the Senegal-Mauritania border where stranded migrants featured in this book were interviewed. The photobook also draws on testimonies collected thro…</description>
+<description>International Organization for Migration — Dakar/Genève, 2 décembre 2026 – Plus de 100 personnes sont présumées mortes après le naufrage d'une embarcation au large de la Mauritanie, ce qui conduit l'Organisation internationale pour les migrations (OIM) à appeler à un renforcement de la coopération entre les pays pour sauver des vies le long de la route atlantique de l'Afrique de l'Ouest. Selon les premiers témoignages de survivants, l'embarcation aurait manqué de nourriture et d'eau six jours après son départ. L'embarcation aurait atteint les côtes mauritaniennes avec 176 personnes à bord. Un enfant de deux ans est décédé à l'arrivée, …</description>
 <category>حقوق الإنسان</category>
 <category>هجرة</category>
+<category>مجتمع</category>
 <category>بيئة</category>
-<enclosure url="https://reliefweb.int/attachments/41b688cc-459d-4907-8239-d8a39aaf6819/IOM%20DTM_WAAR_Photobook_Stories%20of%20Migration%20and%20Resilience.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Se teme que más de 100 personas hayan muerto en un naufragio frente a las costas de Mauritania; la OIM pide una mayor cooperación</title>
-<link>https://reliefweb.int/report/mauritania/se-teme-que-mas-de-100-personas-hayan-muerto-en-un-naufragio-frente-las-costas-de-mauritania-la-oim-pide-una-mayor-cooperacion</link>
-<guid isPermaLink="false">a663202e08ce</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>International Organization for Migration</dc:creator>
-<description>International Organization for Migration — Dakar/Ginebra, 2 de diciembre de 2026 – Se teme que más de 100 personas hayan muerto tras el naufragio de una embarcación frente a las costas de Mauritania, lo que ha llevado a la Organización Internacional para las Migraciones (OIM) a hacer un llamamiento a una mayor cooperación entre los países para salvar vidas a lo largo de la Ruta Atlántica de África Occidental. Según los testimonios preliminares de los supervivientes, la embarcación se habría quedado sin alimentos ni agua seis días después de su partida. Según la información disponible, la embarcación llegó a Mauritania con 176 personas …</description>
-<category>حقوق الإنسان</category>
 </item>
 <item>
 <title>More than 100 Feared Dead in Shipwreck off the Coast of Mauritania, IOM Urges Stronger Cooperation</title>
@@ -1187,27 +1308,69 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>Mauritania: Plus de 100 personnes présumées mortes dans un naufrage au large de la Mauritanie : l'OIM appelle à renforcer la coopération</title>
-<link>https://reliefweb.int/report/mauritania/plus-de-100-personnes-presumees-mortes-dans-un-naufrage-au-large-de-la-mauritanie-loim-appelle-renforcer-la-cooperation</link>
-<guid isPermaLink="false">7a120ab8b08e</guid>
+<title>Se teme que más de 100 personas hayan muerto en un naufragio frente a las costas de Mauritania; la OIM pide una mayor cooperación</title>
+<link>https://reliefweb.int/report/mauritania/se-teme-que-mas-de-100-personas-hayan-muerto-en-un-naufragio-frente-las-costas-de-mauritania-la-oim-pide-una-mayor-cooperacion</link>
+<guid isPermaLink="false">a663202e08ce</guid>
 <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
 <dc:creator>International Organization for Migration</dc:creator>
-<description>International Organization for Migration — Dakar/Genève, 2 décembre 2026 – Plus de 100 personnes sont présumées mortes après le naufrage d'une embarcation au large de la Mauritanie, ce qui conduit l'Organisation internationale pour les migrations (OIM) à appeler à un renforcement de la coopération entre les pays pour sauver des vies le long de la route atlantique de l'Afrique de l'Ouest. Selon les premiers témoignages de survivants, l'embarcation aurait manqué de nourriture et d'eau six jours après son départ. L'embarcation aurait atteint les côtes mauritaniennes avec 176 personnes à bord. Un enfant de deux ans est décédé à l'arrivée, …</description>
+<description>International Organization for Migration — Dakar/Ginebra, 2 de diciembre de 2026 – Se teme que más de 100 personas hayan muerto tras el naufragio de una embarcación frente a las costas de Mauritania, lo que ha llevado a la Organización Internacional para las Migraciones (OIM) a hacer un llamamiento a una mayor cooperación entre los países para salvar vidas a lo largo de la Ruta Atlántica de África Occidental. Según los testimonios preliminares de los supervivientes, la embarcación se habría quedado sin alimentos ni agua seis días después de su partida. Según la información disponible, la embarcación llegó a Mauritania con 176 personas …</description>
 <category>حقوق الإنسان</category>
-<category>هجرة</category>
-<category>مجتمع</category>
-<category>بيئة</category>
 </item>
 <item>
-<title>Disclosable Version of the ISR - West Africa Regional Electricity Market Program (WA-REMP) MPA Phase 1 - Mauritania Transmission Corridor Project - P505173 - Sequence No : 4</title>
-<link>http://documents.worldbank.org/curated/en/099120226172015571</link>
-<guid isPermaLink="false">020f0811e7e5</guid>
+<title>Senegal: Stories of Migration and Resilience: Western African Atlantic Route</title>
+<link>https://reliefweb.int/report/senegal/stories-migration-and-resilience-western-african-atlantic-route</link>
+<guid isPermaLink="false">79920685f8c0</guid>
 <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Bank</dc:creator>
-<description>البنك الدولي — Implementation Status and Results Report</description>
-<category>اقتصاد</category>
-<category>تعدين وطاقة</category>
-<enclosure url="https://documents.worldbank.org/curated/en/099120226172015571/pdf/P505173-2910845b-21b8-4a2e-ae48-a3480258765a.pdf" type="application/pdf" length="0"/>
+<dc:creator>International Organization for Migration</dc:creator>
+<description>International Organization for Migration — The photobook Stories of Migration and Resilience is the first output of DTM’s new route-based research initiative on migration dynamics along the Western African Atlantic Route, funded by the Ministry of Foreign Affairs of Denmark through the Climate Change and Data Programme (CCMD). Through photographs taken in June 2026, it highlights stories from Mbour and Saint-Louis, two departure hubs on the Senegalese coastline, as well as Rosso, a town on the Senegal-Mauritania border where stranded migrants featured in this book were interviewed. The photobook also draws on testimonies collected thro…</description>
+<category>حقوق الإنسان</category>
+<category>هجرة</category>
+<category>بيئة</category>
+<enclosure url="https://reliefweb.int/attachments/41b688cc-459d-4907-8239-d8a39aaf6819/IOM%20DTM_WAAR_Photobook_Stories%20of%20Migration%20and%20Resilience.pdf" type="application/pdf" length="0"/>
+</item>
+<item>
+<title>Senegal: Sénégal : Rapport trimestriel du suivi des flux (Période de collecte des données : 01 avril au 30 juin 2026)</title>
+<link>https://reliefweb.int/report/senegal/senegal-rapport-trimestriel-du-suivi-des-flux-periode-de-collecte-des-donnees-01-avril-au-30-juin-2026</link>
+<guid isPermaLink="false">894b3343139c</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>International Organization for Migration</dc:creator>
+<description>International Organization for Migration — Please refer to the attached Infographic.</description>
+<category>حقوق الإنسان</category>
+<enclosure url="https://reliefweb.int/attachments/ecf6427b-3c5d-57d5-9594-17c788db0357/FM_Quarterly_Dashboard_FR%20Q2.pdf" type="application/pdf" length="0"/>
+</item>
+<item>
+<title>Litige autour du navire Castelo de Zmar : des avocats et le député Youssouf Sylla dénoncent des « faux documents et des pressions sur la justice&quot;</title>
+<link>https://lecalame.info/?q=node/19222</link>
+<guid isPermaLink="false">0ad715941c00</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Le Calame</dc:creator>
+<description>لو كالام</description>
+<category>عدالة</category>
+</item>
+<item>
+<title>Aux portes du Sahara : comment la Mauritanie peut préserver sa souveraineté sans rompre ses équilibres régionaux. Par Ahmed Mohamed Hamada, écrivain et analyste politique</title>
+<link>https://lecalame.info/?q=node/19220</link>
+<guid isPermaLink="false">7f4882d31451</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Le Calame</dc:creator>
+<description>لو كالام</description>
+</item>
+<item>
+<title>متقدمة على القاهرة والدار البيضاء.. الرباط تتصدر تصنيف المدن الإفريقية الأكثر جاذبية</title>
+<link>https://alwiam.info/ar/53771</link>
+<guid isPermaLink="false">456dc00ac3ce</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+</item>
+<item>
+<title>Rapport sur l'État de la population mondiale 2026</title>
+<link>https://mauritania.unfpa.org/fr/publications/rapport-sur-l%C3%A9tat-de-la-population-mondiale-2entity26</link>
+<guid isPermaLink="false">2e7ea0cb9f2c</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>UNFPA Mauritania</dc:creator>
+<description>صندوق الأمم المتحدة للسكان في موريتانيا</description>
+<category>مجتمع</category>
 </item>
 <item>
 <title>Press Release - Shared water for a shared future: Switzerland and UNHCR back water for peace in Mauritania</title>
@@ -1221,13 +1384,13 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>Rapport sur l'État de la population mondiale 2026</title>
-<link>https://mauritania.unfpa.org/fr/publications/rapport-sur-l%C3%A9tat-de-la-population-mondiale-2entity26</link>
-<guid isPermaLink="false">2e7ea0cb9f2c</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>UNFPA Mauritania</dc:creator>
-<description>صندوق الأمم المتحدة للسكان في موريتانيا</description>
-<category>مجتمع</category>
+<title>Insecticide-Treated Nets Utilization Disparities and Associated Factors Among Children Under Five Years in Sub-Saharan Africa: A Spatial and Multilevel Analysis</title>
+<link>https://doi.org/10.1177/11786302261517685</link>
+<guid isPermaLink="false">6915fd8aa22b</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Environmental Health Insights</dc:creator>
+<description>Environmental Health Insights — article — Introduction Malaria is a significant public health problem in low- and middle-income countries, particularly in sub-Saharan Africa (SSA). Insecticide-treated bed nets (ITNs) are a core intervention for reducing malaria transmission and associated deaths. However, ITN use among children under 5 in SSA remains below the WHO target and varies significantly. This study assessed spatial disparities and factors associated with ITN use among under-five children in SSA. Method We used a community-based cross-sectional design with a weighted sample of 119,547 under-five children. We used spatial…</description>
+<category>صحة</category>
 </item>
 <item>
 <title>Population health outcomes across 22 countries in the Arab region, 1990–2023: a systematic analysis from the Global Burden of Disease Study 2023</title>
@@ -1260,14 +1423,6 @@
 <category>صحة</category>
 </item>
 <item>
-<title>Landmine Monitor 2026</title>
-<link>https://www.ecoi.net/en/document/2147586.html</link>
-<guid isPermaLink="false">7f4c251d36b1</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>ICBL – International Campaign to Ban Landmines</dc:creator>
-<description>ICBL – International Campaign to Ban Landmines — ICBL – International Campaign to Ban Landmines (Author) Afghanistan, Albania, Algeria, Angola, Armenia, Azerbaijan, Bangladesh, Bhutan, Bosnia and Herzegovina, Bulgaria, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Chad, Chile, China, Colombia, Congo, Congo, Democratic Republic, Costa Rica, Croatia, Cyprus, Denmark, Djibouti, Ecuador, Egypt, Eritrea, Eswatini, Ethiopia, France, Gambia, Georgia, Germany, Greece, Guatemala, Guinea-Bissau, Honduras, Hungary, India, Iran, Iraq, Israel, Jordan, Korea, Democratic People's Republic, Korea, Republic, Kosovo, Kyrgyzstan, Lao…</description>
-</item>
-<item>
 <title>التحصين الدستوري للأحكام المتعلقة بالمأموريات الرئاسية في موريتانيا</title>
 <link>https://doi.org/10.63585/kcma8006</link>
 <guid isPermaLink="false">1ef6d37565bb</guid>
@@ -1277,21 +1432,12 @@
 <enclosure url="https://ijlessjournal.com/wp-content/uploads/ijless14/IJLESS14_article23_pp331-346.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>الضوابط الدستورية لتثمين أصول المرفق العام في موريتانيا: من الشراكة بين القطاعين إلى إطار عام للتثمين (دراسة في القانونين الدستوري والإداري)</title>
-<link>https://doi.org/10.63585/tjke9570</link>
-<guid isPermaLink="false">d27bd6a4dcd0</guid>
+<title>Landmine Monitor 2026</title>
+<link>https://www.ecoi.net/en/document/2147586.html</link>
+<guid isPermaLink="false">7f4c251d36b1</guid>
 <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>مجلة القانون والأعمال الدولية</dc:creator>
-<description>مجلة القانون والأعمال الدولية — article</description>
-<category>عدالة</category>
-</item>
-<item>
-<title>التعديل الدستوري عبر الاستفتاء المباشر خارج إجراءات المراجعة: التجربة الموريتانية في ضوء النماذج المغاربية</title>
-<link>https://doi.org/10.63585/flyw6216</link>
-<guid isPermaLink="false">3fa125c6f666</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>مجلة القانون والأعمال الدولية</dc:creator>
-<description>مجلة القانون والأعمال الدولية — article</description>
+<dc:creator>ICBL – International Campaign to Ban Landmines</dc:creator>
+<description>ICBL – International Campaign to Ban Landmines — ICBL – International Campaign to Ban Landmines (Author) Afghanistan, Albania, Algeria, Angola, Armenia, Azerbaijan, Bangladesh, Bhutan, Bosnia and Herzegovina, Bulgaria, Burkina Faso, Burundi, Cambodia, Cameroon, Central African Republic, Chad, Chile, China, Colombia, Congo, Congo, Democratic Republic, Costa Rica, Croatia, Cyprus, Denmark, Djibouti, Ecuador, Egypt, Eritrea, Eswatini, Ethiopia, France, Gambia, Georgia, Germany, Greece, Guatemala, Guinea-Bissau, Honduras, Hungary, India, Iran, Iraq, Israel, Jordan, Korea, Democratic People's Republic, Korea, Republic, Kosovo, Kyrgyzstan, Lao…</description>
 </item>
 <item>
 <title>مكانة البرلمان في النظام الدستوري الموريتاني</title>
@@ -1303,23 +1449,29 @@
 <category>حوكمة وشفافية</category>
 </item>
 <item>
-<title>ارتفاع حصيلة غرق قارب مهاجرين قبالة موريتانيا</title>
-<link>https://ar.taqadoumy.mr/archives/90854</link>
-<guid isPermaLink="false">15daa76ff8eb</guid>
+<title>التعديل الدستوري عبر الاستفتاء المباشر خارج إجراءات المراجعة: التجربة الموريتانية في ضوء النماذج المغاربية</title>
+<link>https://doi.org/10.63585/flyw6216</link>
+<guid isPermaLink="false">3fa125c6f666</guid>
 <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — قالت وكالة رويترز اليوم الثلاثاء، إن أكثر من 100 شخص لقوا حتفهم في غرق قارب مهاجرين قبالة السواحل الموريتانية، نقلاً عن مصادر محلية وحقوقية، فيما قالت وكالة أسوشيتد برس إن عدد الوفيات بلغ 50 شخصاً على الأقل، نقلاً عن السلطات. وتحدثت وسائل إعلام سنغالية وفرنكوفونية عن نحو 150 مفقوداً، استناداً إلى تقديرات أولية، في ظل […] The post ارتفاع حصيلة غرق قارب مهاجرين قبالة موريتانيا appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-<category>هجرة</category>
+<dc:creator>مجلة القانون والأعمال الدولية</dc:creator>
+<description>مجلة القانون والأعمال الدولية — article</description>
 </item>
 <item>
-<title>توقيع اتفاقية تعاون بين المعهد العالي للدراسات والبحوث الإسلامية ومعهد الإمام ورش لتحفيظ القرآن الكريم وتدريس العلوم الشرعية</title>
-<link>https://alwiam.info/ar/53741</link>
-<guid isPermaLink="false">738af1c8770b</guid>
+<title>الضوابط الدستورية لتثمين أصول المرفق العام في موريتانيا: من الشراكة بين القطاعين إلى إطار عام للتثمين (دراسة في القانونين الدستوري والإداري)</title>
+<link>https://doi.org/10.63585/tjke9570</link>
+<guid isPermaLink="false">d27bd6a4dcd0</guid>
 <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-<category>بيئة</category>
+<dc:creator>مجلة القانون والأعمال الدولية</dc:creator>
+<description>مجلة القانون والأعمال الدولية — article</description>
+<category>عدالة</category>
+</item>
+<item>
+<title>Are there Geostrategic Coherences Among the Southern States?</title>
+<link>https://www.cidob.org/en/publications/are-there-geostrategic-coherences-among-southern-states</link>
+<guid isPermaLink="false">bf860684fa66</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Revista CIDOB d'Afers Internacionals</dc:creator>
+<description>Revista CIDOB d'Afers Internacionals — journal-article — Baquer states that there are no strategic coherences among the Southwestern Mediterranean countries –the Maghreb– as a consequence of differences in their defense policies and political natures. However, the five countries –Morocco, Mauritania, Algeria, Tunisia and Libya– display commonalities in their respective strategies: resistance to Western values, and defense policies basically oriented towards domestic stability. The author reviews the relations between France, Spain and Italy, and the Maghreb from a historical viewpoint. The European interest in the political stability of the area…</description>
 </item>
 <item>
 <title>UNHCR Mauritania - Refugee Population Overview - As of 30 November 2026</title>
@@ -1332,12 +1484,23 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>Are there Geostrategic Coherences Among the Southern States?</title>
-<link>https://www.cidob.org/en/publications/are-there-geostrategic-coherences-among-southern-states</link>
-<guid isPermaLink="false">bf860684fa66</guid>
+<title>توقيع اتفاقية تعاون بين المعهد العالي للدراسات والبحوث الإسلامية ومعهد الإمام ورش لتحفيظ القرآن الكريم وتدريس العلوم الشرعية</title>
+<link>https://alwiam.info/ar/53741</link>
+<guid isPermaLink="false">738af1c8770b</guid>
 <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-<dc:creator>Revista CIDOB d'Afers Internacionals</dc:creator>
-<description>Revista CIDOB d'Afers Internacionals — journal-article — Baquer states that there are no strategic coherences among the Southwestern Mediterranean countries –the Maghreb– as a consequence of differences in their defense policies and political natures. However, the five countries –Morocco, Mauritania, Algeria, Tunisia and Libya– display commonalities in their respective strategies: resistance to Western values, and defense policies basically oriented towards domestic stability. The author reviews the relations between France, Spain and Italy, and the Maghreb from a historical viewpoint. The European interest in the political stability of the area…</description>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+<category>بيئة</category>
+</item>
+<item>
+<title>ارتفاع حصيلة غرق قارب مهاجرين قبالة موريتانيا</title>
+<link>https://ar.taqadoumy.mr/archives/90854</link>
+<guid isPermaLink="false">15daa76ff8eb</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — قالت وكالة رويترز اليوم الثلاثاء، إن أكثر من 100 شخص لقوا حتفهم في غرق قارب مهاجرين قبالة السواحل الموريتانية، نقلاً عن مصادر محلية وحقوقية، فيما قالت وكالة أسوشيتد برس إن عدد الوفيات بلغ 50 شخصاً على الأقل، نقلاً عن السلطات. وتحدثت وسائل إعلام سنغالية وفرنكوفونية عن نحو 150 مفقوداً، استناداً إلى تقديرات أولية، في ظل […] The post ارتفاع حصيلة غرق قارب مهاجرين قبالة موريتانيا appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+<category>هجرة</category>
 </item>
 <item>
 <title>CESAREAN DELIVERY AT KIFFA REGIONAL HOSPITAL, MAURITANIA: FREQUENCY, INDICATIONS AND MATERNAL-PERINATAL OUTCOMES IN A RETROSPECTIVE SERIES OF 353 CASES</title>
@@ -1360,29 +1523,13 @@
 <enclosure url="https://www.journalijar.com/uploads/2026/11/6b0807730fca0_IJAR-59508.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>Reviews and syntheses: From coccolith counts to quantitative carbonate fluxes: three decades of AI-assisted automated coccolith analysis</title>
-<link>https://doi.org/10.5194/bg-23-8655-2026</link>
-<guid isPermaLink="false">222e4f9c4453</guid>
+<title>زيارة معالي الدكتور حسام بن عبد المحسن العنقري، رئيس الديوان العام للمحاسبة في لمملكة العربية السعودية الشقيقة، لمحكمة الحسابات وتوقيع مذكرة تفاهم بين الجهازين</title>
+<link>https://www.courdescomptes.mr/ar/node/2631</link>
+<guid isPermaLink="false">b453f66d07b7</guid>
 <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Biogeosciences</dc:creator>
-<description>Biogeosciences — article</description>
-<enclosure url="https://bg.copernicus.org/articles/23/8655/2026/bg-23-8655-2026.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Português como Língua de Acolhimento e Integração de Imigrantes: uma trajetória de práticas extensionistas no IFRS - Campus Ibirubá</title>
-<link>https://doi.org/10.35819/viverifrs.v14.n.a8825</link>
-<guid isPermaLink="false">055517b3b090</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Revista Viver IFRS</dc:creator>
-<description>Revista Viver IFRS — article</description>
-</item>
-<item>
-<title>The Twin Basin Deluges: Reconstructing the Younger Dryas Cataclysms of Mesopotamia and the Eye of the Sahara</title>
-<link>https://doi.org/10.5281/zenodo.24693786</link>
-<guid isPermaLink="false">2acbb3069178</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
+<dc:creator>Cour des Comptes de Mauritanie</dc:creator>
+<description>محكمة الحسابات</description>
+<category>عدالة</category>
 </item>
 <item>
 <title>Country at a Glance North Africa Region 2026</title>
@@ -1393,39 +1540,75 @@
 <description>أوبن أليكس — report</description>
 </item>
 <item>
-<title>زيارة معالي الدكتور حسام بن عبد المحسن العنقري، رئيس الديوان العام للمحاسبة في لمملكة العربية السعودية الشقيقة، لمحكمة الحسابات وتوقيع مذكرة تفاهم بين الجهازين</title>
-<link>https://www.courdescomptes.mr/ar/node/2631</link>
-<guid isPermaLink="false">b453f66d07b7</guid>
+<title>The Twin Basin Deluges: Reconstructing the Younger Dryas Cataclysms of Mesopotamia and the Eye of the Sahara</title>
+<link>https://doi.org/10.5281/zenodo.24693786</link>
+<guid isPermaLink="false">2acbb3069178</guid>
 <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Cour des Comptes de Mauritanie</dc:creator>
-<description>محكمة الحسابات</description>
-<category>عدالة</category>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — article</description>
 </item>
 <item>
-<title>Intervention d`urgence intégrée face aux invasions de criquets pèlerins et de fièvre de la vallée du Rift en Mauritanie</title>
-<link>https://openknowledge.fao.org/handle/20.500.14283/ce2801fr</link>
-<guid isPermaLink="false">45abea4fe720</guid>
+<title>Português como Língua de Acolhimento e Integração de Imigrantes: uma trajetória de práticas extensionistas no IFRS - Campus Ibirubá</title>
+<link>https://doi.org/10.35819/viverifrs.v14.n.a8825</link>
+<guid isPermaLink="false">055517b3b090</guid>
 <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
-<description>منظمة الأغذية والزراعة للأمم المتحدة (الفاو) — document</description>
+<dc:creator>Revista Viver IFRS</dc:creator>
+<description>Revista Viver IFRS — article</description>
 </item>
 <item>
-<title>دراسة طبية: دواء تجريبي يخفض ضغط الدم بنسبة ملموسة لدى مرضى الكلى المزمن</title>
-<link>https://alwiam.info/ar/53697</link>
-<guid isPermaLink="false">32b96a41d142</guid>
+<title>Reviews and syntheses: From coccolith counts to quantitative carbonate fluxes: three decades of AI-assisted automated coccolith analysis</title>
+<link>https://doi.org/10.5194/bg-23-8655-2026</link>
+<guid isPermaLink="false">222e4f9c4453</guid>
 <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-<category>صحة</category>
+<dc:creator>Biogeosciences</dc:creator>
+<description>Biogeosciences — article</description>
+<enclosure url="https://bg.copernicus.org/articles/23/8655/2026/bg-23-8655-2026.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>افتتاح ورشة للمصادقة على دراسة سلاسل القيمة لقطاع الصيد في موريتانيا</title>
-<link>https://alwiam.info/ar/53701</link>
-<guid isPermaLink="false">fe427046c780</guid>
+<title>Geo-environmental and Hydrogeological Assessment of the Boulanouar Aquifer (Mauritania) under Conditions of Climate Aridification and Groundwater Over-Abstraction</title>
+<link>https://doi.org/10.46717/igj.2026.59.2e.4</link>
+<guid isPermaLink="false">915d3b97e3e3</guid>
 <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
+<dc:creator>Union of Iraqi Geologists (UIG)</dc:creator>
+<description>Union of Iraqi Geologists (UIG) — journal-article — The Boulanouar aquifer constitutes the sole source of freshwater for the city of Nouadhibou, the economic capital of Mauritania. This study aims to determine the relative weights of hydroclimatic aridification and intensified groundwater abstraction in the hydrodynamic imbalance of this coastal system. The methodology combines long-term climate data (1969-2021) with hydrogeological data processed using Principal Component Analysis. The results obtained reveal a persistent decline in groundwater levels, with a total drop of 1.8 m, reflecting an annual depletion rate that raises serious…</description>
 <category>بيئة</category>
+</item>
+<item>
+<title>Note trimestrielle de conjoncture 3T 2026</title>
+<link>https://admin.ansade.mr/publications/note-trimestrielle-de-conjoncture-3t-2026/</link>
+<guid isPermaLink="false">7137cfa867b1</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>ANSADE</dc:creator>
+<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
+</item>
+<item>
+<title>INDICE DE LA PRODUCTION INDUSTRIELLE (IPI) 3T 2026</title>
+<link>https://admin.ansade.mr/publications/indice-de-la-production-industrielle-ipi-t3-2026/</link>
+<guid isPermaLink="false">24a3be06c279</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>ANSADE</dc:creator>
+<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
+</item>
+<item>
+<title>المرصد الوطني لحقوق المرأة والفتاة يطلق حملة لمناهضة العنف ضد النساء والفتيات</title>
+<link>https://ar.taqadoumy.mr/archives/90738</link>
+<guid isPermaLink="false">c3593f781211</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — أطلق المرصد الوطني لحقوق المرأة والفتاة، الاثنين في نواكشوط، حملة توعوية لمناهضة العنف ضد النساء والفتيات، بالتعاون مع مشروع دعم قانون المرأة التابع للتعاون الألماني (GIZ)، وذلك تحت شعار «متحدون لإنهاء العنف ضد النساء والفتيات: ضمان العدالة وحماية الناجيات وإنهاء الإفلات من العقاب». وتتضمن الحملة، التي تستمر 16 يوما، تنظيم قافلة تحسيسية تجوب ولايات نواكشوط […] The post المرصد الوطني لحقوق المرأة والفتاة يطلق حملة لمناهضة العنف ضد النساء والفتيات appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+<category>عدالة</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>تغطيات: المرصد الوطني لحقوق المرأة والفتاة يطلق حملة لمناهضة العنف ضد النساء في موريتانيا</title>
+<link>https://ar.taqadoumy.mr/archives/90732</link>
+<guid isPermaLink="false">aed357848f21</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — The post تغطيات: المرصد الوطني لحقوق المرأة والفتاة يطلق حملة لمناهضة العنف ضد النساء في موريتانيا appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
+<category>مجتمع</category>
 </item>
 <item>
 <title>موريتانيا تناقش دراسة لتطوير سلاسل القيمة في قطاع الصيد</title>
@@ -1441,50 +1624,30 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>تغطيات: المرصد الوطني لحقوق المرأة والفتاة يطلق حملة لمناهضة العنف ضد النساء في موريتانيا</title>
-<link>https://ar.taqadoumy.mr/archives/90732</link>
-<guid isPermaLink="false">aed357848f21</guid>
+<title>افتتاح ورشة للمصادقة على دراسة سلاسل القيمة لقطاع الصيد في موريتانيا</title>
+<link>https://alwiam.info/ar/53701</link>
+<guid isPermaLink="false">fe427046c780</guid>
 <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — The post تغطيات: المرصد الوطني لحقوق المرأة والفتاة يطلق حملة لمناهضة العنف ضد النساء في موريتانيا appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>المرصد الوطني لحقوق المرأة والفتاة يطلق حملة لمناهضة العنف ضد النساء والفتيات</title>
-<link>https://ar.taqadoumy.mr/archives/90738</link>
-<guid isPermaLink="false">c3593f781211</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — أطلق المرصد الوطني لحقوق المرأة والفتاة، الاثنين في نواكشوط، حملة توعوية لمناهضة العنف ضد النساء والفتيات، بالتعاون مع مشروع دعم قانون المرأة التابع للتعاون الألماني (GIZ)، وذلك تحت شعار «متحدون لإنهاء العنف ضد النساء والفتيات: ضمان العدالة وحماية الناجيات وإنهاء الإفلات من العقاب». وتتضمن الحملة، التي تستمر 16 يوما، تنظيم قافلة تحسيسية تجوب ولايات نواكشوط […] The post المرصد الوطني لحقوق المرأة والفتاة يطلق حملة لمناهضة العنف ضد النساء والفتيات appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-<category>عدالة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>INDICE DE LA PRODUCTION INDUSTRIELLE (IPI) 3T 2026</title>
-<link>https://admin.ansade.mr/publications/indice-de-la-production-industrielle-ipi-t3-2026/</link>
-<guid isPermaLink="false">24a3be06c279</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>ANSADE</dc:creator>
-<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
-</item>
-<item>
-<title>Note trimestrielle de conjoncture 3T 2026</title>
-<link>https://admin.ansade.mr/publications/note-trimestrielle-de-conjoncture-3t-2026/</link>
-<guid isPermaLink="false">7137cfa867b1</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>ANSADE</dc:creator>
-<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
-</item>
-<item>
-<title>Geo-environmental and Hydrogeological Assessment of the Boulanouar Aquifer (Mauritania) under Conditions of Climate Aridification and Groundwater Over-Abstraction</title>
-<link>https://doi.org/10.46717/igj.2026.59.2e.4</link>
-<guid isPermaLink="false">915d3b97e3e3</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Union of Iraqi Geologists (UIG)</dc:creator>
-<description>Union of Iraqi Geologists (UIG) — journal-article — The Boulanouar aquifer constitutes the sole source of freshwater for the city of Nouadhibou, the economic capital of Mauritania. This study aims to determine the relative weights of hydroclimatic aridification and intensified groundwater abstraction in the hydrodynamic imbalance of this coastal system. The methodology combines long-term climate data (1969-2021) with hydrogeological data processed using Principal Component Analysis. The results obtained reveal a persistent decline in groundwater levels, with a total drop of 1.8 m, reflecting an annual depletion rate that raises serious…</description>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
 <category>بيئة</category>
+</item>
+<item>
+<title>دراسة طبية: دواء تجريبي يخفض ضغط الدم بنسبة ملموسة لدى مرضى الكلى المزمن</title>
+<link>https://alwiam.info/ar/53697</link>
+<guid isPermaLink="false">32b96a41d142</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+<category>صحة</category>
+</item>
+<item>
+<title>Intervention d`urgence intégrée face aux invasions de criquets pèlerins et de fièvre de la vallée du Rift en Mauritanie</title>
+<link>https://openknowledge.fao.org/handle/20.500.14283/ce2801fr</link>
+<guid isPermaLink="false">45abea4fe720</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
+<description>منظمة الأغذية والزراعة للأمم المتحدة (الفاو) — document</description>
 </item>
 <item>
 <title>Replication package: Do Solar Power Plants Generate Local Development in the Deserts of the Middle East and North Africa? Night-Time Light Evidence with a Focus on Algeria</title>
@@ -1507,13 +1670,13 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>Herd scale, production performance and market participation of Moorish zebu (Bos indicus) dairy systems in three Mauritanian regions: a cross-sectional diagnostic study</title>
-<link>https://doi.org/10.5281/zenodo.24633816</link>
-<guid isPermaLink="false">499f1ff2983d</guid>
+<title>مذكرة تفاهم بين محكمة الحسابات والديوان العام للمحاسبة بالسعودية</title>
+<link>https://www.alakhbar.info/6b0b4cd343e3f40001c90022/</link>
+<guid isPermaLink="false">b9dbfbd8cc0d</guid>
 <pubDate>Sat, 28 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
-<description>Zenodo (CERN European Organization for Nuclear Research) — dataset</description>
-<category>اقتصاد</category>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) - وقعت محكمة الحسابات الموريتانية أمس الجمع</description>
+<category>عدالة</category>
 </item>
 <item>
 <title>MASEF - CADRE DE DEPENSES A MOYEN TERME MINISTERIEL CDMT-M 2026-2028</title>
@@ -1526,21 +1689,13 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>مذكرة تفاهم بين محكمة الحسابات والديوان العام للمحاسبة بالسعودية</title>
-<link>https://www.alakhbar.info/6b0b4cd343e3f40001c90022/</link>
-<guid isPermaLink="false">b9dbfbd8cc0d</guid>
+<title>Herd scale, production performance and market participation of Moorish zebu (Bos indicus) dairy systems in three Mauritanian regions: a cross-sectional diagnostic study</title>
+<link>https://doi.org/10.5281/zenodo.24633816</link>
+<guid isPermaLink="false">499f1ff2983d</guid>
 <pubDate>Sat, 28 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) - وقعت محكمة الحسابات الموريتانية أمس الجمع</description>
-<category>عدالة</category>
-</item>
-<item>
-<title>غزواني: الصمود يتطلب السرعة في تعديل السياسات وترتيب الأولويات</title>
-<link>https://www.alakhbar.info/6b0a01e743e3f40001c8ff01/</link>
-<guid isPermaLink="false">36d04127f39f</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) - شدد الرئيس محمد ولد الغزواني، الليلة، على أ</description>
+<dc:creator>Zenodo (CERN European Organization for Nuclear Research)</dc:creator>
+<description>Zenodo (CERN European Organization for Nuclear Research) — dataset</description>
+<category>اقتصاد</category>
 </item>
 <item>
 <title>Spatial exposure of Mauritanian cold-water coral ecosystems to fishing, hydrocarbon activities, and marine litter: implications for conservation</title>
@@ -1553,24 +1708,50 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>The Desert Locust Outbreak Develops in Mauritania - 26 November 2026</title>
-<link>https://reliefweb.int/report/mauritania/desert-locust-outbreak-develops-mauritania-26-november-2026</link>
-<guid isPermaLink="false">092ca27ddd6d</guid>
+<title>غزواني: الصمود يتطلب السرعة في تعديل السياسات وترتيب الأولويات</title>
+<link>https://www.alakhbar.info/6b0a01e743e3f40001c8ff01/</link>
+<guid isPermaLink="false">36d04127f39f</guid>
 <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
-<description>Food and Agriculture Organization of the United Nations — OVERVIEW. The outbreak in northwest Mauritania developed in November, with hopper groups and bands southeast of Akjoujt and hopper groups in northern Trarza. Fledging continued, forming more immature groups, some of which started to mature. Breeding started in Western Sahara, where hatching occurred and adult groups were laying. Survey and control operations must continue. Isolated adults were also reported in Algeria, Niger and Egypt; none in India. WHY IT MATTERS. With recent rains in northwest Mauritania, new adult groups could mature and lay eggs, producing a new generation of hopper group…</description>
-<category>حقوق الإنسان</category>
-<category>بيئة</category>
-<enclosure url="https://reliefweb.int/attachments/7b3ccbf4-c31e-4342-b39f-529c018ce118/20261126updateEN.pdf" type="application/pdf" length="0"/>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) - شدد الرئيس محمد ولد الغزواني، الليلة، على أ</description>
 </item>
 <item>
-<title>Enquête Nationale Trimestrielle sur l’Emploi (ENTE) – Résultats clés du troisième trimestre 2026</title>
-<link>https://admin.ansade.mr/publications/enquete-nationale-trimestrielle-sur-lemploi-ente-resultats-cles-du-troisieme-trimestre-2026/</link>
-<guid isPermaLink="false">9d908362fae0</guid>
+<title>Desert Locust Update: Desert Locust Outbreak Develops in Mauritania</title>
+<link>https://openknowledge.fao.org/handle/20.500.14283/ce2777en</link>
+<guid isPermaLink="false">02a5fee10976</guid>
 <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>ANSADE</dc:creator>
-<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
+<dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
+<description>منظمة الأغذية والزراعة للأمم المتحدة (الفاو) — document</description>
+<category>بيئة</category>
+</item>
+<item>
+<title>شركة العوج للتعدين تتيح تقرير دراسة الأثر البيئي والاجتماعي لمشروع العوج للاطلاع العام</title>
+<link>https://alwiam.info/ar/53638</link>
+<guid isPermaLink="false">1af0848b86ca</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+<category>مالية عامة</category>
+<category>تعدين وطاقة</category>
 <category>مجتمع</category>
+</item>
+<item>
+<title>محكمة الحسابات الموريتانية توقع مذكرة تفاهم مع نظيرتها السعودية</title>
+<link>https://alwiam.info/ar/53641</link>
+<guid isPermaLink="false">a5639d897d42</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Alwiam.info</dc:creator>
+<description>وكالة الوئام الوطني للأنباء</description>
+<category>عدالة</category>
+</item>
+<item>
+<title>جبهة تحرير أزواد ترفض اتهامات عطاف وتدعو لتقييم مواقفها بأفعالها</title>
+<link>https://ar.taqadoumy.mr/archives/90542</link>
+<guid isPermaLink="false">71e450792fc3</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Taqadoumy</dc:creator>
+<description>صحيفة تقدمي الإلكترونية — رفض الناطق الرسمي باسم جبهة تحرير أزواد، محمد المولود رمضان، الاتهامات التي وجهها وزير الخارجية الجزائري أحمد عطاف إلى الحركات الأزوادية، معرباً عن استغراب الجبهة من تصريحاته، ومؤكداً رفضها لها جملة وتفصيلاً. وكان عطاف قد تحدث، الخميس 26 نوفمبر، عن وجود خلافين رئيسيين بين الجزائر والحركات الأزوادية، يتعلق أولهما بما وصفه باتخاذ هذه الحركات «قراراً […] The post جبهة تحرير أزواد ترفض اتهامات عطاف وتدعو لتقييم مواقفها بأفعالها appeared first on صحيفة تقدمي الألكترونية .</description>
+<category>صحة</category>
 </item>
 <item>
 <title>إسبانيا تطلق حملة علمية لتقييم الثروة السمكية في المياه الموريتانية</title>
@@ -1586,50 +1767,24 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>جبهة تحرير أزواد ترفض اتهامات عطاف وتدعو لتقييم مواقفها بأفعالها</title>
-<link>https://ar.taqadoumy.mr/archives/90542</link>
-<guid isPermaLink="false">71e450792fc3</guid>
+<title>Enquête Nationale Trimestrielle sur l’Emploi (ENTE) – Résultats clés du troisième trimestre 2026</title>
+<link>https://admin.ansade.mr/publications/enquete-nationale-trimestrielle-sur-lemploi-ente-resultats-cles-du-troisieme-trimestre-2026/</link>
+<guid isPermaLink="false">9d908362fae0</guid>
 <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — رفض الناطق الرسمي باسم جبهة تحرير أزواد، محمد المولود رمضان، الاتهامات التي وجهها وزير الخارجية الجزائري أحمد عطاف إلى الحركات الأزوادية، معرباً عن استغراب الجبهة من تصريحاته، ومؤكداً رفضها لها جملة وتفصيلاً. وكان عطاف قد تحدث، الخميس 26 نوفمبر، عن وجود خلافين رئيسيين بين الجزائر والحركات الأزوادية، يتعلق أولهما بما وصفه باتخاذ هذه الحركات «قراراً […] The post جبهة تحرير أزواد ترفض اتهامات عطاف وتدعو لتقييم مواقفها بأفعالها appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>صحة</category>
-</item>
-<item>
-<title>محكمة الحسابات الموريتانية توقع مذكرة تفاهم مع نظيرتها السعودية</title>
-<link>https://alwiam.info/ar/53641</link>
-<guid isPermaLink="false">a5639d897d42</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-<category>عدالة</category>
-</item>
-<item>
-<title>شركة العوج للتعدين تتيح تقرير دراسة الأثر البيئي والاجتماعي لمشروع العوج للاطلاع العام</title>
-<link>https://alwiam.info/ar/53638</link>
-<guid isPermaLink="false">1af0848b86ca</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-<category>مالية عامة</category>
-<category>تعدين وطاقة</category>
+<dc:creator>ANSADE</dc:creator>
+<description>الوكالة الوطنية للإحصاء والتحليل الديمغرافي والاقتصادي — publication</description>
 <category>مجتمع</category>
 </item>
 <item>
-<title>Desert Locust Update: Desert Locust Outbreak Develops in Mauritania</title>
-<link>https://openknowledge.fao.org/handle/20.500.14283/ce2777en</link>
-<guid isPermaLink="false">02a5fee10976</guid>
+<title>The Desert Locust Outbreak Develops in Mauritania - 26 November 2026</title>
+<link>https://reliefweb.int/report/mauritania/desert-locust-outbreak-develops-mauritania-26-november-2026</link>
+<guid isPermaLink="false">092ca27ddd6d</guid>
 <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
 <dc:creator>Food and Agriculture Organization of the United Nations</dc:creator>
-<description>منظمة الأغذية والزراعة للأمم المتحدة (الفاو) — document</description>
+<description>Food and Agriculture Organization of the United Nations — OVERVIEW. The outbreak in northwest Mauritania developed in November, with hopper groups and bands southeast of Akjoujt and hopper groups in northern Trarza. Fledging continued, forming more immature groups, some of which started to mature. Breeding started in Western Sahara, where hatching occurred and adult groups were laying. Survey and control operations must continue. Isolated adults were also reported in Algeria, Niger and Egypt; none in India. WHY IT MATTERS. With recent rains in northwest Mauritania, new adult groups could mature and lay eggs, producing a new generation of hopper group…</description>
+<category>حقوق الإنسان</category>
 <category>بيئة</category>
-</item>
-<item>
-<title>Isolation and Characterization of Two Ngari Virus Strains from Engorged Ixodid Ticks Collected from Cattle in Guinea</title>
-<link>https://doi.org/10.3390/microorganisms14122751</link>
-<guid isPermaLink="false">d2907d0034bd</guid>
-<pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Microorganisms</dc:creator>
-<description>Microorganisms — article</description>
+<enclosure url="https://reliefweb.int/attachments/7b3ccbf4-c31e-4342-b39f-529c018ce118/20261126updateEN.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
 <title>Économie: ‘’L’économie est dominée par une vingtaine de grandes familles’’, selon une étude publiée par l’AFD</title>
@@ -1640,22 +1795,20 @@
 <description>لو كالام</description>
 </item>
 <item>
+<title>Isolation and Characterization of Two Ngari Virus Strains from Engorged Ixodid Ticks Collected from Cattle in Guinea</title>
+<link>https://doi.org/10.3390/microorganisms14122751</link>
+<guid isPermaLink="false">d2907d0034bd</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Microorganisms</dc:creator>
+<description>Microorganisms — article</description>
+</item>
+<item>
 <title>الحكومة تلغي رخصتي بحث معدني لـ&quot; تطهير السجل العقاري للمعادن&quot;</title>
 <link>https://www.alakhbar.info/6b0816ef43e3f40001c8fceb/</link>
 <guid isPermaLink="false">b29de806d92e</guid>
 <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
 <dc:creator>Alakhbar.info</dc:creator>
 <description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) أقر مجلس الوزراء خلال اجتماعه الأسبوعي الم</description>
-</item>
-<item>
-<title>بيـــــان بمنــاسبــة اليــوم الدولــي للقضــاء علــى العنف ضد النســاء والفتيـــات</title>
-<link>https://cndh.mr/reports/1085</link>
-<guid isPermaLink="false">12dd84c0aaf0</guid>
-<pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Commission Nationale des Droits de l'Homme (Mauritanie)</dc:creator>
-<description>اللجنة الوطنية لحقوق الإنسان — report — Déclaration à l’occasion de la Journée internationale pour l’élimination de la violence à l’égard des femmes et des filles</description>
-<category>عدالة</category>
-<category>مجتمع</category>
 </item>
 <item>
 <title>Herd scale, production performance and market integration of Moorish zebu (Bos indicus) dairy systems in three Mauritanian regions: a cross-sectional diagnostic study</title>
@@ -1668,12 +1821,30 @@
 <enclosure url="https://www.researchsquare.com/article/rs-11563764/latest.pdf" type="application/pdf" length="0"/>
 </item>
 <item>
-<title>مالي: غويتا يرأس اجتماعا عسكريا لتقييم وضعية الجيش</title>
-<link>https://www.alakhbar.info/6b0686e143e3f40001c8fb49/</link>
-<guid isPermaLink="false">189da09495a9</guid>
+<title>بيـــــان بمنــاسبــة اليــوم الدولــي للقضــاء علــى العنف ضد النســاء والفتيـــات</title>
+<link>https://cndh.mr/reports/1085</link>
+<guid isPermaLink="false">12dd84c0aaf0</guid>
 <pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار (باماكو) - ترأس الرئيس الانتقالي المالي الجنرال عاصيم</description>
+<dc:creator>Commission Nationale des Droits de l'Homme (Mauritanie)</dc:creator>
+<description>اللجنة الوطنية لحقوق الإنسان — report — Déclaration à l’occasion de la Journée internationale pour l’élimination de la violence à l’égard des femmes et des filles</description>
+<category>عدالة</category>
+<category>مجتمع</category>
+</item>
+<item>
+<title>Fill the Nutrient Gap - Western Africa</title>
+<link>https://www.wfp.org/publications/fng-western-africa</link>
+<guid isPermaLink="false">c72f24c0891c</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>World Food Programme</dc:creator>
+<description>برنامج الأغذية العالمي</description>
+</item>
+<item>
+<title>Mauritanie : Résilience et consolidation macroéconomique, à l’épreuve de vulnérabilités structurelles</title>
+<link>https://www.afd.fr/fr/ressources/mauritanie-resilience-et-consolidation-macroeconomique-lepreuve-de-vulnerabilites</link>
+<guid isPermaLink="false">5a8a502544ad</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
+<dc:creator>Agence Française de Développement</dc:creator>
+<description>الوكالة الفرنسية للتنمية</description>
 </item>
 <item>
 <title>دراسة حديثة: ثلاثة أنماط بيولوجية للدماغ لدى الأطفال المصابين باضطراب فرط الحركة والقلق</title>
@@ -1685,20 +1856,12 @@
 <category>مجتمع</category>
 </item>
 <item>
-<title>Mauritanie : Résilience et consolidation macroéconomique, à l’épreuve de vulnérabilités structurelles</title>
-<link>https://www.afd.fr/fr/ressources/mauritanie-resilience-et-consolidation-macroeconomique-lepreuve-de-vulnerabilites</link>
-<guid isPermaLink="false">5a8a502544ad</guid>
+<title>مالي: غويتا يرأس اجتماعا عسكريا لتقييم وضعية الجيش</title>
+<link>https://www.alakhbar.info/6b0686e143e3f40001c8fb49/</link>
+<guid isPermaLink="false">189da09495a9</guid>
 <pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Agence Française de Développement</dc:creator>
-<description>الوكالة الفرنسية للتنمية</description>
-</item>
-<item>
-<title>Fill the Nutrient Gap - Western Africa</title>
-<link>https://www.wfp.org/publications/fng-western-africa</link>
-<guid isPermaLink="false">c72f24c0891c</guid>
-<pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Food Programme</dc:creator>
-<description>برنامج الأغذية العالمي</description>
+<dc:creator>Alakhbar.info</dc:creator>
+<description>وكالة الأخبار المستقلة — الأخبار (باماكو) - ترأس الرئيس الانتقالي المالي الجنرال عاصيم</description>
 </item>
 <item>
 <title>Plastic pollution and marine fauna in Atlantic West Africa: A systematic review and evidence gap map with emphasis on Senegambia.</title>
@@ -1710,14 +1873,6 @@
 <category>بيئة</category>
 </item>
 <item>
-<title>Crop Gains in West Africa Track Hydroclimate Recovery and Monsoon Changes</title>
-<link>https://doi.org/10.1002/joc.70661</link>
-<guid isPermaLink="false">6c0a8aad09f4</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>International Journal of Climatology</dc:creator>
-<description>International Journal of Climatology — article</description>
-</item>
-<item>
 <title>Revenue Statistics in Africa 2026</title>
 <link>https://doi.org/10.1787/16257e2b-en</link>
 <guid isPermaLink="false">18ba6464d391</guid>
@@ -1726,183 +1881,6 @@
 <description>Revenue statistics in Africa — book</description>
 <category>مالية عامة</category>
 <enclosure url="https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/revenue-statistics-in-africa-2026_a52a8a2a/16257e2b-en.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Appraisal Environmental and Social Review Summary (ESRS) - Senegal-Mauritania Accelerating gas Resources for Economic Transformation Project - Phase 1 - P516520</title>
-<link>http://documents.worldbank.org/curated/en/099112426102034192</link>
-<guid isPermaLink="false">c755bc4a829c</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Bank</dc:creator>
-<description>البنك الدولي — Environmental and Social Review Summary</description>
-<category>تعدين وطاقة</category>
-<enclosure url="https://documents.worldbank.org/curated/en/099112426102034192/pdf/P516520-f70a56db-d030-4944-a667-6965294f8249.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Stakeholder Engagement Plan (SEP) - Senegal-Mauritania Accelerating gas Resources for Economic Transformation Project - Phase 1 - P516520</title>
-<link>http://documents.worldbank.org/curated/en/099112426102012790</link>
-<guid isPermaLink="false">5f8cd855f197</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Bank</dc:creator>
-<description>البنك الدولي — Stakeholder Engagement Plan</description>
-<category>تعدين وطاقة</category>
-<enclosure url="https://documents.worldbank.org/curated/en/099112426102012790/pdf/P516520-decd7dc3-1c4c-4112-9595-4fb16ac3d18a.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Environmental and Social Commitment Plan (ESCP) - Senegal-Mauritania Accelerating gas Resources for Economic Transformation Project - Phase 1 - P516520</title>
-<link>http://documents.worldbank.org/curated/en/099112426102024076</link>
-<guid isPermaLink="false">553af5428efb</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Bank</dc:creator>
-<description>البنك الدولي — Environmental and Social Commitment Plan</description>
-<category>تعدين وطاقة</category>
-<enclosure url="https://documents.worldbank.org/curated/en/099112426102024076/pdf/P516520-92c3468c-fea4-49d6-bbe3-fd3419ea9e6b.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Commentary: Drug shortage: causes, impact, and mitigation strategies</title>
-<link>https://doi.org/10.3389/fphar.2026.1981611</link>
-<guid isPermaLink="false">c56066529e11</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Frontiers in Pharmacology</dc:creator>
-<description>Frontiers in Pharmacology — editorial</description>
-</item>
-<item>
-<title>مدخل إلى اللهجة الحسَّانيَّة</title>
-<link>https://turath.crasc.dz/en/article/mdkhl-ila-allhja-alhsanya</link>
-<guid isPermaLink="false">91b4143efdec</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Turath</dc:creator>
-<description>Turath — journal-article — An Introduction to the Hassaniya Dialect Hassaniya is an Arabic dialect that developed in the Western Sahara, Mauritania, southwestern Algeria, and southern Morocco, extending further into northern Mali, Niger, and Senegal. The Hassaniya dialect emerged because of the blending of the languages of the Arab tribes specifically the Banu Hassan branch of the Maqil Arabs with the Berber language of the Sanhaja, in addition to various African linguistic influences. This fusion produced a rich dialect characterized by linguistic, phonetic, and structural features drawn from multiple sources, while…</description>
-</item>
-<item>
-<title>رئيس حزب اتحاد قوى التغيير ينتقد السياسات الاقتصادية ويحذر من تفاقم الأزمات المعيشية</title>
-<link>https://ar.taqadoumy.mr/archives/90261</link>
-<guid isPermaLink="false">7d6de2dd2240</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — قال رئيس حزب اتحاد قوى التغيير، المختار الشيخ، إن موريتانيا تواجه أزمات اقتصادية وسياسية واجتماعية متعددة، رغم تضاعف الميزانية العامة خلال السنوات الأخيرة، معتبرا أن هذه الزيادة لم تنعكس على حياة المواطنين أو تحسن أوضاعهم المعيشية. وأضاف ولد الشيخ، خلال مؤتمر صحفي نظمه الحزب اليوم الثلاثاء بمقره في نواكشوط، أن المواطنين يعانون من ارتفاع كبير […] The post رئيس حزب اتحاد قوى التغيير ينتقد السياسات الاقتصادية ويحذر من تفاقم الأزمات المعيشية appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>اقتصاد</category>
-<category>مالية عامة</category>
-<category>صحة</category>
-</item>
-<item>
-<title>دراسة فرنسية: الساحل الإفريقي بات بؤرة رئيسية للعنف المسلح</title>
-<link>https://www.alakhbar.info/6b0578ebb86ffd000184251d/</link>
-<guid isPermaLink="false">c799124d295a</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alakhbar.info</dc:creator>
-<description>وكالة الأخبار المستقلة — الأخبار (نواكشوط) حذرت دراسة صادرة عن &quot;معهد البحوث الاستراتي</description>
-</item>
-<item>
-<title>Mauritania Global Multidimensional Poverty Index (Global MPI)</title>
-<link>https://data.humdata.org/dataset/mrt-mpi</link>
-<guid isPermaLink="false">509a43ecde01</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Oxford Poverty &amp; Human Development Initiative</dc:creator>
-<description>Oxford Poverty &amp; Human Development Initiative — dataset — The global Multidimensional Poverty Index provides the only comprehensive measure available for non-income poverty, which has become a critical underpinning of the SDGs. The global Multidimensional Poverty Index (MPI) measures multidimensional poverty in over 100 developing countries, using internationally comparable datasets and is updated annually. The measure captures the acute deprivations that each person faces at the same time using information from 10 indicators, which are grouped into three equally weighted dimensions: health, education, and living standards. Critically, the MPI…</description>
-<category>تنمية</category>
-<category>صحة</category>
-<category>تعليم</category>
-<category>بيئة</category>
-</item>
-<item>
-<title>Mauritania - Data on forcibly displaced populations and stateless persons</title>
-<link>https://data.humdata.org/dataset/unhcr-population-data-for-mrt</link>
-<guid isPermaLink="false">f789b0f03dc5</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>UNHCR - The UN Refugee Agency</dc:creator>
-<description>UNHCR - The UN Refugee Agency — dataset — Data collated by UNHCR, containing information about forcibly displaced populations and stateless persons, spanning across more than 70 years of statistical activities. The data includes the countries / territories of asylum and origin. Specific resources are available for end-year population totals, demographics, asylum applications, decisions, and solutions availed by refugees and IDPs (resettlement, naturalisation or returns).</description>
-<category>تعدين وطاقة</category>
-<category>هجرة</category>
-<category>مجتمع</category>
-</item>
-<item>
-<title>Revised Terms of reference for the update of the 2024 Strategic Environmental and Social Assessment (SESA) of the oil and gas sector Senegal-Mauritania Accelerating gas Resources for Economic Transformation Project - Phase 1 (P516520)</title>
-<link>http://documents.worldbank.org/curated/en/099112426054539148</link>
-<guid isPermaLink="false">5ab63d0e473e</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Bank</dc:creator>
-<description>البنك الدولي — Environmental and Social Assessment</description>
-<category>تعدين وطاقة</category>
-<enclosure url="https://documents.worldbank.org/curated/en/099112426054539148/pdf/P516520-759238d7-1e66-4d07-bb2d-b9de80a96e1a.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>WFP Mauritania Country Brief, November 2026</title>
-<link>https://reliefweb.int/report/mauritania/wfp-mauritania-country-brief-november-2026</link>
-<guid isPermaLink="false">69492719282c</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>World Food Programme</dc:creator>
-<description>World Food Programme — SITUATION OVERVIEW • Mauritania hosts the largest number of Malian refugees in West Africa; 305,000 refugees and asylum seekers are estimated in the country in which about 178,500 registered refugees reside in Hodh Chargui (HEC). WFP continues to adapt its life-saving food and nutrition assistance for refugees and host communities amid rising needs and reduced resources. • Mauritania’s import dependence has heightened its exposure to the Middle East and Gulf crisis, contributing to a fourth fuel price hike since March and rising transport and commodity costs, with WFP monitoring impacts on mar…</description>
-<category>تنمية</category>
-<category>تعليم</category>
-<category>هجرة</category>
-<enclosure url="https://reliefweb.int/attachments/0176a038-dcc7-4843-84a2-3ad6aabca8b2/WFP_Mauritania_CountryBrief_Nov2026.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>CORE Sudan: Sudanese Returns from Abroad - 15 November 2026</title>
-<link>https://reliefweb.int/report/sudan/core-sudan-sudanese-returns-abroad-15-november-2026</link>
-<guid isPermaLink="false">fd17e4d14552</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>UN High Commissioner for Refugees</dc:creator>
-<description>UN High Commissioner for Refugees — Please refer to the attached Infographic.</description>
-<category>حقوق الإنسان</category>
-<enclosure url="https://reliefweb.int/attachments/c1290725-50f3-572e-9d24-094706702733/CORE%20Return%20Sudan%20v3%2015%2011%202026.pdf" type="application/pdf" length="0"/>
-</item>
-<item>
-<title>Statistiques des recettes publiques en Afrique 2026</title>
-<link>https://doi.org/10.1787/cfab5661-fr</link>
-<guid isPermaLink="false">20c227722157</guid>
-<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>OpenAlex</dc:creator>
-<description>أوبن أليكس — book</description>
-<category>مالية عامة</category>
-</item>
-<item>
-<title>Mauritania - Subnational Population Statistics</title>
-<link>https://data.humdata.org/dataset/cod-ps-mrt</link>
-<guid isPermaLink="false">35cb19819072</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>UNFPA</dc:creator>
-<description>UNFPA — dataset — Mauritania administrative level 0-1 sex and age disaggregated 2022 projected population statistics REFERENCE YEAR: 2022 This dataset has NOT been updated to link to the new [Mali - Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-mli). The administrative level 1 boundaries and P-codes no longer match.</description>
-<category>مجتمع</category>
-</item>
-<item>
-<title>توقعات بأمطار خفيفة على خمس ولايات موريتانية</title>
-<link>https://ar.taqadoumy.mr/archives/90184</link>
-<guid isPermaLink="false">449136cb92ca</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — توقعت الحالة الجوية خلال الأيام المقبلة هبوب رياح شرقية إلى شمالية شرقية، تتراوح بين الضعيفة والمعتدلة، مع انخفاض طفيف في درجات الحرارة على عموم البلاد. وأشارت التوقعات إلى احتمال تساقط أمطار خفيفة على جنوب ولاية اترارزة، وولايات لبراكنة وكوركول وتكانت ولعصابة، خلال أيام 26 و27 و28 نوفمبر. ومن المنتظر أن تظل الرؤية جيدة بشكل عام، […] The post توقعات بأمطار خفيفة على خمس ولايات موريتانية appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>تعدين وطاقة</category>
-<category>صحة</category>
-<category>بيئة</category>
-</item>
-<item>
-<title>موريتانيا توسّع استكشافاتها الجيولوجية بمسح 20 ألف كلم²</title>
-<link>https://ar.taqadoumy.mr/archives/90174</link>
-<guid isPermaLink="false">d1e9d2c2ddf3</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Taqadoumy</dc:creator>
-<description>صحيفة تقدمي الإلكترونية — قال وزير المعادن والصناعة الدي ولد الزين إن الوكالة الوطنية للبحوث الجيولوجية والأملاك المعدنية أنجزت أكثر من عشر خرائط جيولوجية ضمن مشروع تحديث الخريطة الجيولوجية للبلاد، الذي انطلق عام 2024، وفق مقياس 1 إلى 50 ألف بدلا من المقياس السابق البالغ 1 إلى 200 ألف. وأضاف، خلال تدشين منجم الذهب في غابو، أن الوكالة تعاقدت […] The post موريتانيا توسّع استكشافاتها الجيولوجية بمسح 20 ألف كلم² appeared first on صحيفة تقدمي الألكترونية .</description>
-<category>اقتصاد</category>
-<category>تعدين وطاقة</category>
-<category>صحة</category>
-</item>
-<item>
-<title>ورشة للمصادقة على استراتيجية وطنية لتنظيم هجرة اليد العاملة</title>
-<link>https://alwiam.info/ar/53548</link>
-<guid isPermaLink="false">47a84b08ddde</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
-<category>هجرة</category>
-</item>
-<item>
-<title>المفتشية العامة للمالية تنظم دورة حول مؤشرات الأداء الذكية</title>
-<link>https://alwiam.info/ar/53542</link>
-<guid isPermaLink="false">6d1a72265468</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-<dc:creator>Alwiam.info</dc:creator>
-<description>وكالة الوئام الوطني للأنباء</description>
 </item>
 </channel>
 </rss>
