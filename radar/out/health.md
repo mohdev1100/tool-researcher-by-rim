@@ -1,18 +1,18 @@
 # صحة المصادر — رادار التقارير
 
-_فحص 2026-12-22_
+_فحص 2026-12-23_
 
 | المصدر | الحالة | HTTP | عناصر | مقبول | أحدث تاريخ | ملاحظة |
 |---|---|---|---|---|---|---|
 | `world-bank-documents` — World Bank — Documents & Reports (Mauritania) | ok | 200 | 100 | 60 | 2026-12-18 |  |
-| `reliefweb-mauritania-primary` — ReliefWeb — updates with Mauritania as primary country | ok | 200 | 20 | 20 | 2026-12-18 |  |
-| `reliefweb-mauritania-any` — ReliefWeb — updates tagged with Mauritania among other countries (regional documents) | ok | 200 | 20 | 20 | 2026-12-21 |  |
+| `reliefweb-mauritania-primary` — ReliefWeb — updates with Mauritania as primary country | ok | 200 | 20 | 20 | 2026-12-22 |  |
+| `reliefweb-mauritania-any` — ReliefWeb — updates tagged with Mauritania among other countries (regional documents) | ok | 200 | 20 | 20 | 2026-12-22 |  |
 | `openalex-mauritania` — OpenAlex — scholarly works mentioning Mauritania | ok | 200 | 100 | 81 | 2026-12-31 |  |
 | `openalex-mauritanie` — OpenAlex — travaux mentionnant la Mauritanie (French) | ok | 200 | 100 | 100 | 2026-12-17 |  |
 | `crossref-mauritania` — Crossref — publications with Mauritania in the title | ok | 200 | 100 | 100 | 2027-02-01 |  |
-| `hdx-mauritania` — HDX — Humanitarian Data Exchange datasets for Mauritania | ok | 200 | 100 | 100 | 2026-12-22 |  |
+| `hdx-mauritania` — HDX — Humanitarian Data Exchange datasets for Mauritania | ok | 200 | 100 | 100 | 2026-12-23 |  |
 | `amnesty-mauritania` — Amnesty International — Mauritania | ok | 200 | 12 | 0 | 2026-12-16 |  |
-| `crisis-group` — International Crisis Group — all publications | ok | 200 | 10 | 0 | 2026-12-18 |  |
+| `crisis-group` — International Crisis Group — all publications | not-modified | 304 | 0 | 0 |  |  |
 | `ansade-publications-rss` — ANSADE — publications feed | ok | 200 | 10 | 10 | 2026-12-10 |  |
 | `mauritania-finance-ministry-rss` — Ministère des Finances (Mauritanie) — feed | ok | 200 | 10 | 10 | 2026-12-18 |  |
 | `mauritania-economy-ministry-rss` — Ministère de l'Économie (Mauritanie) — feed | ok | 200 | 1 | 1 | 2026-08-12 |  |
@@ -22,51 +22,51 @@ _فحص 2026-12-22_
 | `un-mauritania-rss` — UN Mauritania country team — feed | ok | 200 | 10 | 2 | 2026-09-18 |  |
 | `hrw-news-rss` — Human Rights Watch — news and reports feed | ok | 200 | 20 | 0 | 2026-12-22 |  |
 | `amnesty-research-rss` — Amnesty International — research (reports) feed | ok | 200 | 12 | 0 | 2026-12-18 |  |
-| `freedom-house-rss` — Freedom House — feed | ok | 200 | 10 | 0 | 2026-12-18 |  |
+| `freedom-house-rss` — Freedom House — feed | ok | 200 | 10 | 0 | 2026-12-22 |  |
 | `rsf-mauritania-rss-en` — Reporters Without Borders — Mauritania (EN) | ok | 200 | 50 | 1 | 2026-04-22 |  |
 | `rsf-mauritania-rss-fr` — Reporters sans frontières — Mauritanie (FR) | ok | 200 | 50 | 1 | 2026-04-22 |  |
-| `anti-slavery-international-rss` — Anti-Slavery International — feed | not-modified | 304 | 0 | 0 |  |  |
-| `cpj-rss` — Committee to Protect Journalists — feed | ok | 200 | 10 | 0 | 2026-12-21 |  |
-| `crisis-group-mauritania-rss` — International Crisis Group — Mauritania feed | ok | 200 | 7 | 4 | 2026-11-20 |  |
-| `crisis-group-sahel-rss` — International Crisis Group — Sahel feed | ok | 200 | 10 | 7 | 2026-11-20 |  |
-| `crisis-group-africa-rss` — International Crisis Group — Africa feed | ok | 200 | 10 | 0 | 2026-12-18 |  |
-| `gitoc-analysis-rss` — Global Initiative Against Transnational Organized Crime — analysis feed | ok | 200 | 12 | 0 | 2026-12-22 |  |
+| `anti-slavery-international-rss` — Anti-Slavery International — feed | ok | 200 | 10 | 1 | 2026-12-15 |  |
+| `cpj-rss` — Committee to Protect Journalists — feed | ok | 200 | 10 | 0 | 2026-12-23 |  |
+| `crisis-group-mauritania-rss` — International Crisis Group — Mauritania feed | not-modified | 304 | 0 | 0 |  |  |
+| `crisis-group-sahel-rss` — International Crisis Group — Sahel feed | not-modified | 304 | 0 | 0 |  |  |
+| `crisis-group-africa-rss` — International Crisis Group — Africa feed | not-modified | 304 | 0 | 0 |  |  |
+| `gitoc-analysis-rss` — Global Initiative Against Transnational Organized Crime — analysis feed | ok | 200 | 12 | 0 | 2026-12-23 |  |
 | `africa-center-spotlights-rss` — Africa Center for Strategic Studies — spotlights feed | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
-| `sipri-combined-rss` — SIPRI — combined feed | ok | 200 | 10 | 0 | 2026-12-18 |  |
+| `sipri-combined-rss` — SIPRI — combined feed | ok | 200 | 10 | 0 | 2026-12-22 |  |
 | `aljazeera-studies-ar-rss` — Al Jazeera Centre for Studies — Arabic feed | ok | 200 | 30 | 1 | 2026-12-21 |  |
 | `eu-iss-rss` — EU Institute for Security Studies — feed | ok | 200 | 10 | 0 | 2026-12-18 |  |
 | `wathi-rss` — WATHI — West Africa citizen think tank feed | ok | 200 | 10 | 1 | 2026-12-21 |  |
 | `jamestown-foundation-rss` — Jamestown Foundation — feed | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
 | `iep-vision-of-humanity-rss` — Institute for Economics & Peace — Vision of Humanity feed | not-modified | 304 | 0 | 0 |  |  |
-| `ipss-addis-rss` — Institute for Peace and Security Studies (Addis Ababa) — feed | not-modified | 304 | 0 | 0 |  |  |
-| `ids-sussex-rss` — Institute of Development Studies — feed | not-modified | 304 | 0 | 0 |  |  |
-| `rand-new-publications-atom` — RAND — new publications feed | ok | 200 | 20 | 0 | 2026-12-21 |  |
+| `ipss-addis-rss` — Institute for Peace and Security Studies (Addis Ababa) — feed | ok | 200 | 10 | 1 | 2026-12-11 |  |
+| `ids-sussex-rss` — Institute of Development Studies — feed | ok | 200 | 10 | 0 | 2026-12-15 |  |
+| `rand-new-publications-atom` — RAND — new publications feed | ok | 200 | 20 | 0 | 2026-12-22 |  |
 | `courdescomptes-mr-rss` — Cour des Comptes RSS (ar) | ok | 200 | 10 | 2 | 2026-11-30 |  |
 | `ami-ar-rss` — AMI Arabic RSS | error | 404 |  | 0 |  | no usable response (fetch:browser-ua 404) |
 | `ami-fr-rss` — AMI French RSS | error | 404 |  | 0 |  | no usable response (fetch:browser-ua 404) |
 | `aprm-au-rss` — APRM (African Peer Review Mechanism) RSS | ok | 200 | 10 | 3 | 2026-12-03 |  |
-| `ecowas-mauritania-search-rss` — ECOWAS site search feed for 'mauritania' | ok | 200 | 20 | 4 | 2026-12-10 |  |
+| `ecowas-mauritania-search-rss` — ECOWAS site search feed for 'mauritania' | not-modified | 304 | 0 | 0 |  |  |
 | `arab-barometer-rss` — Arab Barometer RSS | not-modified | 304 | 0 | 0 |  |  |
 | `ira-mauritanie-rss` — IRA Mauritanie RSS | ok | 200 | 10 | 1 | 2026-12-15 |  |
 | `saharamedias-report-search-rss` — Sahara Media search feed for تقرير | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
-| `alakhbar-rss` — Al Akhbar RSS | ok | 200 | 15 | 0 | 2026-12-22 |  |
-| `lecalame-rss` — Le Calame RSS | ok | 200 | 10 | 0 | 2026-12-22 |  |
-| `taqadoumy-ar-rss` — Taqadoumy Arabic RSS | ok | 200 | 10 | 2 | 2026-12-22 |  |
-| `alwiam-rss` — Alwiam RSS | ok | 200 | 10 | 0 | 2026-12-22 |  |
+| `alakhbar-rss` — Al Akhbar RSS | ok | 200 | 15 | 1 | 2026-12-23 |  |
+| `lecalame-rss` — Le Calame RSS | ok | 200 | 10 | 1 | 2026-12-23 |  |
+| `taqadoumy-ar-rss` — Taqadoumy Arabic RSS | ok | 200 | 10 | 2 | 2026-12-23 |  |
+| `alwiam-rss` — Alwiam RSS | ok | 200 | 10 | 0 | 2026-12-23 |  |
 | `mauriweb-rss` — Mauriweb RSS | ok | 200 | 10 | 1 | 2026-11-06 |  |
-| `caminando-fronteras-rss` — Caminando Fronteras – RSS | error |  |  | 0 |  | no usable response (fetch fetch failed; fetch:browser-ua fetch failed; curl curl: curl: (28) Connection timed out after 40000 milliseconds) |
-| `equality-now-rss` — Equality Now – RSS | error | 200 |  | 0 |  | no usable response (fetch 200 text/html 123161 chars; fetch:browser-ua 200 text/html 123161 chars; curl 200 text/html 123161 chars) |
+| `caminando-fronteras-rss` — Caminando Fronteras – RSS | ok | 200 | 50 | 1 | 2026-12-22 |  |
+| `equality-now-rss` — Equality Now – RSS | error | 200 |  | 0 |  | no usable response (fetch 200 text/html 123183 chars; fetch:browser-ua 200 text/html 123183 chars; curl 200 text/html 123183 chars) |
 | `world-bank-documents-api` — World Bank — Documents & Reports API (Mauritania) | ok | 200 | 100 | 45 | 2026-12-18 |  |
 | `world-bank-projects-api` — World Bank — Projects API (Mauritania) | ok | 200 | 50 | 0 | 2024-12-13 |  |
-| `bcm-news-jsonapi` — Banque Centrale de Mauritanie — actualités (Drupal JSON:API) | ok | 200 | 29 | 10 | 2026-11-28 |  |
-| `bcm-documents-jsonapi` — Banque Centrale de Mauritanie — uploaded documents (JSON:API media) | ok | 200 | 30 | 22 | 2026-08-06 |  |
+| `bcm-news-jsonapi` — Banque Centrale de Mauritanie — actualités (Drupal JSON:API) | not-modified | 304 | 0 | 0 |  |  |
+| `bcm-documents-jsonapi` — Banque Centrale de Mauritanie — uploaded documents (JSON:API media) | not-modified | 304 | 0 | 0 |  |  |
 | `ansade-publications-api` — ANSADE — publications (WordPress REST) | ok | 200 | 50 | 50 | 2026-12-10 |  |
 | `openalex-mauritania-works` — OpenAlex — reports and books mentioning Mauritania | ok | 200 | 30 | 30 | 2026-11-30 |  |
 | `isdb-mauritania-country-page` — Islamic Development Bank — Mauritania country page (news) | ok | 200 | 4 | 0 | 2024-04-29 |  |
 | `afd-mauritanie-publications` — AFD — publications filtered to Mauritanie | ok | 200 | 19 | 3 | 2026-07-22 |  |
 | `imf-press-apo-newsroom` — IMF Africa press releases mirrored on APO Africa Newsroom | ok | 200 | 10 | 0 | 2026-11-26 |  |
 | `coface-mauritania-country-risk` — Coface — Mauritania country risk file | ok | 200 | 1 | 0 | 2025-11-01 | عبر curl |
-| `reliefweb-mauritania-updates` — ReliefWeb — Mauritania updates (HTML river, any country tag) | ok | 200 | 20 | 20 | 2026-12-18 | عبر curl |
+| `reliefweb-mauritania-updates` — ReliefWeb — Mauritania updates (HTML river, any country tag) | ok | 200 | 20 | 20 | 2026-12-22 | عبر curl |
 | `unhcr-odp-mauritania-documents` — UNHCR Operational Data Portal — Mauritania documents | ok | 200 | 10 | 10 | 2026-12-10 |  |
 | `who-afro-mauritania-publications` — WHO Regional Office for Africa — Mauritania publications | ok | 200 | 5 | 2 | 2026-07-21 |  |
 | `fao-giews-country-brief-mauritania` — FAO GIEWS — Country Brief Mauritania (single page, new issue per reference date) | ok | 200 | 0 | 0 |  |  |
@@ -81,9 +81,9 @@ _فحص 2026-12-22_
 | `wfp-mauritania-country-page` — WFP Mauritania – country page publications | ok | 200 | 6 | 5 | 2026-11-25 |  |
 | `eu-mauritania-sfpa-page` — European Commission DG MARE — EU-Mauritania SFPA page (Joint Scientific Committee reports) | ok | 200 | 8 | 7 | 2024-11-01 |  |
 | `global-hunger-index-mauritania` — Global Hunger Index — Mauritania country page | ok | 200 | 0 | 0 |  |  |
-| `fsin-global-report-food-crises` — Global Network Against Food Crises / FSIN — Knowledge Hub (GRFC editions, country profiles, Hunger Hotspots) | ok | 200 | 16 | 0 | 2026-11-27 |  |
+| `fsin-global-report-food-crises` — Global Network Against Food Crises / FSIN — Knowledge Hub (GRFC editions, country profiles, Hunger Hotspots) | ok | 202 | 0 | 0 |  |  |
 | `fewsnet-mauritania-rss` — FEWS NET — items tagged Mauritania (feed) | ok | 200 | 10 | 1 | 2026-07-23 |  |
-| `agrhymet-cilss-rss` — AGRHYMET / CILSS regional climate centre — news, bulletins and advisories (feed) | ok | 200 | 10 | 6 | 2026-12-21 |  |
+| `agrhymet-cilss-rss` — AGRHYMET / CILSS regional climate centre — news, bulletins and advisories (feed) | not-modified | 304 | 0 | 0 |  |  |
 | `kosmos-energy-news-rss` — Kosmos Energy — news feed (GTA gas project operator) | not-modified | 304 | 0 | 0 |  |  |
 | `mauritania-environment-ministry-rss` — Ministère de l'Environnement et du Développement Durable (Mauritanie) — Arabic news feed | ok | 200 | 3 | 1 | 2026-08-12 |  |
 | `world-weather-attribution-rss` — World Weather Attribution — studies feed | not-modified | 304 | 0 | 0 |  |  |
@@ -94,16 +94,16 @@ _فحص 2026-12-22_
 | `gcf-projects-api` — Green Climate Fund — operational documents for Mauritania | ok | 200 | 24 | 6 | 2026-07-23 |  |
 | `sea-around-us-mauritania-eez-api` — Sea Around Us — Mauritania EEZ catch-reconstruction documents | ok | 200 | 2 | 0 | 2021-03-31 |  |
 | `ansade-press-releases-api` — ANSADE — press releases / communiqués (custom WP REST) | ok | 200 | 8 | 6 | 2026-12-10 |  |
-| `bcm-revue-economique-jsonapi` — BCM — Revue économique / Cahiers d'études (Drupal JSON:API) | ok | 200 | 1 | 1 | 2026-04-07 |  |
+| `bcm-revue-economique-jsonapi` — BCM — Revue économique / Cahiers d'études (Drupal JSON:API) | not-modified | 304 | 0 | 0 |  |  |
 | `cndh-mr-content-api` — CNDH Mauritania — reports & statements (site API) | error | 404 |  | 0 |  | no usable response (fetch 404) |
 | `ami-ar-wp-search-api` — AMI (Arabic) — WP REST search for «تقرير» | error | 404 |  | 0 |  | no usable response (fetch:browser-ua 404) |
 | `arab-barometer-mauritania-page` — Arab Barometer Mauritania country page | ok | 200 | 16 | 2 | 2026-11-18 |  |
 | `repec-oecd-west-african-papers` — OECD/SWAC West African Papers via IDEAS/RePEc | ok | 200 | 4 | 4 |  |  |
 | `hal-api-mauritanie` — HAL open archive — works on Mauritania (API) | ok | 200 | 30 | 30 | 2026-09-06 |  |
-| `doaj-api-mauritania` — DOAJ — open-access journal articles on Mauritania | ok | 200 | 49 | 49 | 2026-12-22 |  |
+| `doaj-api-mauritania` — DOAJ — open-access journal articles on Mauritania | ok | 200 | 49 | 49 | 2026-12-23 |  |
 | `semantic-scholar-api-mauritania` — Semantic Scholar — papers on Mauritania | ok | 200 | 50 | 50 | 2026-12-16 |  |
 | `nber-working-papers-mauritania` — NBER working papers mentioning Mauritania | ok | 200 | 2 | 0 | 2025-01-01 |  |
-| `core-api-mauritania` — CORE — open-access research on Mauritania | ok | 200 | 50 | 50 | 2026-12-18 |  |
+| `core-api-mauritania` — CORE — open-access research on Mauritania | ok | 200 | 50 | 50 | 2026-12-18 | عبر curl |
 | `africa-youth-portal-saiia-rss` — Africa Youth Portal (ex-Africa Portal, SAIIA) – search feed 'Mauritania' | ok | 200 | 10 | 0 | 2025-12-05 | عبر curl |
 | `the-conversation-mauritanie-atom` — The Conversation (Africa/France) – topic 'Mauritanie' Atom feed | ok | 200 | 25 | 0 | 2026-09-02 |  |
 | `mixed-migration-centre-mauritania-search` — Mixed Migration Centre – resources tagged Mauritania (4Mi West Africa) | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
@@ -148,7 +148,7 @@ _فحص 2026-12-22_
 | `pomeps-search-api` — POMEPS — posts matching Mauritania (POMEPS Studies chapters, memos; WordPress REST) | ok | 200 | 20 | 6 | 2026-05-11 |  |
 | `egmont-institute-posts-api` — Egmont Institute — publications matching Sahel (papers, policy briefs, commentaries; WordPress REST) | ok | 200 | 20 | 5 | 2026-12-03 |  |
 | `csis-africa-program` — CSIS — Africa Program analysis (commentaries, reports; keyword-filtered) | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
-| `brookings-africa-region` — Brookings — Africa region page (featured articles; keyword-filtered) | ok | 200 | 3 | 0 | 2026-12-17 |  |
+| `brookings-africa-region` — Brookings — Africa region page (featured articles; keyword-filtered) | ok | 200 | 3 | 0 | 2026-12-22 |  |
 | `small-arms-survey-resources` — Small Arms Survey — resources tagged Mauritania (region facet) | not-modified | 304 | 0 | 0 |  |  |
 | `timbuktu-institute-publications` — Timbuktu Institute — Publications (PDF reports, Météo Sahel bulletins, Observatory letters) | ok | 200 | 78 | 33 | 2026-11-27 |  |
 | `kas-sahel-publications` — KAS — SIPODI West / Sahel regional programme publications (Länderberichte, études) | ok | 200 | 10 | 2 | 2026-10-25 |  |
