@@ -1,16 +1,16 @@
 # صحة المصادر — رادار التقارير
 
-_فحص 2026-12-25_
+_فحص 2026-12-26_
 
 | المصدر | الحالة | HTTP | عناصر | مقبول | أحدث تاريخ | ملاحظة |
 |---|---|---|---|---|---|---|
 | `world-bank-documents` — World Bank — Documents & Reports (Mauritania) | ok | 200 | 100 | 62 | 2026-12-24 |  |
 | `reliefweb-mauritania-primary` — ReliefWeb — updates with Mauritania as primary country | ok | 200 | 20 | 20 | 2026-12-22 |  |
 | `reliefweb-mauritania-any` — ReliefWeb — updates tagged with Mauritania among other countries (regional documents) | ok | 200 | 20 | 20 | 2026-12-22 |  |
-| `openalex-mauritania` — OpenAlex — scholarly works mentioning Mauritania | ok | 200 | 100 | 81 | 2026-12-31 |  |
+| `openalex-mauritania` — OpenAlex — scholarly works mentioning Mauritania | ok | 200 | 100 | 83 | 2026-12-31 |  |
 | `openalex-mauritanie` — OpenAlex — travaux mentionnant la Mauritanie (French) | ok | 200 | 100 | 100 | 2026-12-23 |  |
 | `crossref-mauritania` — Crossref — publications with Mauritania in the title | ok | 200 | 100 | 100 | 2027-02-01 |  |
-| `hdx-mauritania` — HDX — Humanitarian Data Exchange datasets for Mauritania | ok | 200 | 100 | 100 | 2026-12-25 |  |
+| `hdx-mauritania` — HDX — Humanitarian Data Exchange datasets for Mauritania | ok | 200 | 100 | 100 | 2026-12-26 |  |
 | `amnesty-mauritania` — Amnesty International — Mauritania | not-modified | 304 | 0 | 0 |  |  |
 | `crisis-group` — International Crisis Group — all publications | not-modified | 304 | 0 | 0 |  |  |
 | `ansade-publications-rss` — ANSADE — publications feed | ok | 200 | 10 | 10 | 2026-12-10 |  |
@@ -33,14 +33,14 @@ _فحص 2026-12-25_
 | `gitoc-analysis-rss` — Global Initiative Against Transnational Organized Crime — analysis feed | not-modified | 304 | 0 | 0 |  |  |
 | `africa-center-spotlights-rss` — Africa Center for Strategic Studies — spotlights feed | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
 | `sipri-combined-rss` — SIPRI — combined feed | ok | 200 | 10 | 0 | 2026-12-22 |  |
-| `aljazeera-studies-ar-rss` — Al Jazeera Centre for Studies — Arabic feed | ok | 200 | 30 | 1 | 2026-12-21 |  |
+| `aljazeera-studies-ar-rss` — Al Jazeera Centre for Studies — Arabic feed | ok | 200 | 30 | 1 | 2026-12-23 |  |
 | `eu-iss-rss` — EU Institute for Security Studies — feed | ok | 200 | 10 | 0 | 2026-12-18 |  |
 | `wathi-rss` — WATHI — West Africa citizen think tank feed | ok | 200 | 10 | 1 | 2026-12-21 |  |
 | `jamestown-foundation-rss` — Jamestown Foundation — feed | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
 | `iep-vision-of-humanity-rss` — Institute for Economics & Peace — Vision of Humanity feed | not-modified | 304 | 0 | 0 |  |  |
 | `ipss-addis-rss` — Institute for Peace and Security Studies (Addis Ababa) — feed | not-modified | 304 | 0 | 0 |  |  |
 | `ids-sussex-rss` — Institute of Development Studies — feed | not-modified | 304 | 0 | 0 |  |  |
-| `rand-new-publications-atom` — RAND — new publications feed | ok | 200 | 20 | 0 | 2026-12-22 |  |
+| `rand-new-publications-atom` — RAND — new publications feed | not-modified | 304 | 0 | 0 |  |  |
 | `courdescomptes-mr-rss` — Cour des Comptes RSS (ar) | ok | 200 | 10 | 2 | 2026-11-30 |  |
 | `ami-ar-rss` — AMI Arabic RSS | error | 404 |  | 0 |  | no usable response (fetch:browser-ua 404) |
 | `ami-fr-rss` — AMI French RSS | error | 404 |  | 0 |  | no usable response (fetch:browser-ua 404) |
@@ -49,17 +49,17 @@ _فحص 2026-12-25_
 | `arab-barometer-rss` — Arab Barometer RSS | not-modified | 304 | 0 | 0 |  |  |
 | `ira-mauritanie-rss` — IRA Mauritanie RSS | ok | 200 | 10 | 1 | 2026-12-15 |  |
 | `saharamedias-report-search-rss` — Sahara Media search feed for تقرير | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
-| `alakhbar-rss` — Al Akhbar RSS | ok | 200 | 15 | 1 | 2026-12-25 |  |
-| `lecalame-rss` — Le Calame RSS | ok | 200 | 10 | 1 | 2026-12-24 |  |
-| `taqadoumy-ar-rss` — Taqadoumy Arabic RSS | ok | 200 | 10 | 2 | 2026-12-24 |  |
-| `alwiam-rss` — Alwiam RSS | ok | 200 | 10 | 0 | 2026-12-25 |  |
+| `alakhbar-rss` — Al Akhbar RSS | ok | 200 | 15 | 2 | 2026-12-26 |  |
+| `lecalame-rss` — Le Calame RSS | ok | 200 | 10 | 1 | 2026-12-25 |  |
+| `taqadoumy-ar-rss` — Taqadoumy Arabic RSS | ok | 200 | 10 | 0 | 2026-12-26 |  |
+| `alwiam-rss` — Alwiam RSS | ok | 200 | 10 | 2 | 2026-12-26 |  |
 | `mauriweb-rss` — Mauriweb RSS | ok | 200 | 10 | 1 | 2026-11-06 |  |
 | `caminando-fronteras-rss` — Caminando Fronteras – RSS | ok | 200 | 50 | 1 | 2026-12-22 |  |
 | `equality-now-rss` — Equality Now – RSS | error | 200 |  | 0 |  | no usable response (fetch 200 text/html 123161 chars; fetch:browser-ua 200 text/html 123161 chars; curl 200 text/html 123161 chars) |
 | `world-bank-documents-api` — World Bank — Documents & Reports API (Mauritania) | ok | 200 | 100 | 47 | 2026-12-24 |  |
 | `world-bank-projects-api` — World Bank — Projects API (Mauritania) | ok | 200 | 50 | 0 | 2024-12-13 |  |
-| `bcm-news-jsonapi` — Banque Centrale de Mauritanie — actualités (Drupal JSON:API) | ok | 200 | 29 | 10 | 2026-12-25 |  |
-| `bcm-documents-jsonapi` — Banque Centrale de Mauritanie — uploaded documents (JSON:API media) | ok | 200 | 30 | 22 | 2026-08-06 |  |
+| `bcm-news-jsonapi` — Banque Centrale de Mauritanie — actualités (Drupal JSON:API) | not-modified | 304 | 0 | 0 |  |  |
+| `bcm-documents-jsonapi` — Banque Centrale de Mauritanie — uploaded documents (JSON:API media) | not-modified | 304 | 0 | 0 |  |  |
 | `ansade-publications-api` — ANSADE — publications (WordPress REST) | ok | 200 | 50 | 50 | 2026-12-10 |  |
 | `openalex-mauritania-works` — OpenAlex — reports and books mentioning Mauritania | ok | 200 | 28 | 28 | 2026-11-30 |  |
 | `isdb-mauritania-country-page` — Islamic Development Bank — Mauritania country page (news) | ok | 200 | 4 | 0 | 2024-04-29 |  |
@@ -94,7 +94,7 @@ _فحص 2026-12-25_
 | `gcf-projects-api` — Green Climate Fund — operational documents for Mauritania | ok | 200 | 24 | 6 | 2026-07-23 |  |
 | `sea-around-us-mauritania-eez-api` — Sea Around Us — Mauritania EEZ catch-reconstruction documents | ok | 200 | 2 | 0 | 2021-03-31 |  |
 | `ansade-press-releases-api` — ANSADE — press releases / communiqués (custom WP REST) | ok | 200 | 8 | 6 | 2026-12-10 |  |
-| `bcm-revue-economique-jsonapi` — BCM — Revue économique / Cahiers d'études (Drupal JSON:API) | ok | 200 | 1 | 1 | 2026-04-07 |  |
+| `bcm-revue-economique-jsonapi` — BCM — Revue économique / Cahiers d'études (Drupal JSON:API) | not-modified | 304 | 0 | 0 |  |  |
 | `cndh-mr-content-api` — CNDH Mauritania — reports & statements (site API) | ok | 200 | 12 | 1 | 2026-12-02 |  |
 | `ami-ar-wp-search-api` — AMI (Arabic) — WP REST search for «تقرير» | error | 404 |  | 0 |  | no usable response (fetch:browser-ua 404) |
 | `arab-barometer-mauritania-page` — Arab Barometer Mauritania country page | ok | 200 | 16 | 2 | 2026-11-18 |  |
@@ -149,7 +149,7 @@ _فحص 2026-12-25_
 | `egmont-institute-posts-api` — Egmont Institute — publications matching Sahel (papers, policy briefs, commentaries; WordPress REST) | ok | 200 | 20 | 5 | 2026-12-03 |  |
 | `csis-africa-program` — CSIS — Africa Program analysis (commentaries, reports; keyword-filtered) | error | 403 |  | 0 |  | no usable response (fetch 403; fetch:browser-ua 403; curl 403) |
 | `brookings-africa-region` — Brookings — Africa region page (featured articles; keyword-filtered) | ok | 200 | 3 | 0 | 2026-12-22 |  |
-| `small-arms-survey-resources` — Small Arms Survey — resources tagged Mauritania (region facet) | not-modified | 304 | 0 | 0 |  |  |
+| `small-arms-survey-resources` — Small Arms Survey — resources tagged Mauritania (region facet) | ok | 200 | 2 | 0 | 2018-06-03 |  |
 | `timbuktu-institute-publications` — Timbuktu Institute — Publications (PDF reports, Météo Sahel bulletins, Observatory letters) | ok | 200 | 78 | 33 | 2026-11-27 |  |
 | `kas-sahel-publications` — KAS — SIPODI West / Sahel regional programme publications (Länderberichte, études) | ok | 200 | 10 | 2 | 2026-10-25 |  |
 | `afdb-news-rss` — African Development Bank — news and publications feed | skipped |  |  | 0 |  | not run on github — covered by the local run |
